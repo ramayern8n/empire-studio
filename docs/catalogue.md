@@ -1,5 +1,7 @@
 # Catalogue: what the engine has
 
+Updated 2026-12-08: set `hibachi`, effects `fireColumn` and `ceilingBurst`, `scaleKeys` on `flame`, prop `bottle`, accessory `bib`.
+
 Contents: 1. Characters · 2. Expressions · 3. Gestures (clips) · 4. Sets · 5. Looks · 6. Effects · 7. Sound · 8. Camera recipes
 
 Units are studs (a classic avatar is 5.2 tall; the detailed Brian about 5.8 with his cap). Colours are `#rrggbb`.
@@ -27,7 +29,7 @@ Keys are lowercase names you choose; shots refer to them.
 | `torso.kind` | `plain` {color} · `stripes` {color, color2, bands} · `plaid` {color, color2} · `varsity` {color, strip, trim, buttons, ribbing, letters, backLetters}: an open jacket over a shirt, `strip` is the shirt colour; optional `buttons` = snap colour on both edges, `ribbing: true` = trim-coloured collar and hem bands with stripes, `letters` / `backLetters` = `{ text, color, outline }` serif monogram on the left chest / big on the back · `coat` {color, trim}: a buttoned, belted coat with collar and pockets, `trim` = buttons and buckle | · `overshirt` {color, strip, trim?}: an open short-sleeved shirt over a tee (detailed model; Josh's): `strip` = tee colour, `trim` = buttons; two chest pockets with flaps, folded collar · `baker` {color, apron, trim?}: a white double-breasted jacket under a bib apron with straps, pocket and flour dust (detailed model; the baker's; `trim` = buttons) · `bomber` {color, color2, strip, trim}: a colour-block jacket open over a tee (detailed model; Kyle's): `color` = upper part, `color2` = lower part (cut on a slant in front, level behind), `strip` = tee, `trim` = metal of the studs and zip; the sleeves split the same way (`sleeves.lower` = lower arm colour), with black shoulder patches and studs
 | `sleeves` | `color`; `length` 0 to 1 (0.4 = short sleeves, rest is skin); `cuff` = a striped cuff colour, at the end of the sleeve; `lower` = colour of the lower arm for a two-tone sleeve (bomber). Omit for sleeves matching the torso |
 | `legs` | `color`; `length` below 1 = shorts; `shoes`; `shoeStripes` = up to 3 colours, slanted stripes on the shoes; `sole` = sole colour; `cargo: true` = cargo trousers with a bellowed thigh pocket and flapped back pockets (detailed model) |
-| `accessories` | `headphones` = a colour: over-ear headphones hung round the neck · `pendant` = the gem colour: a silver-framed gem on a cord, hanging on the chest (detailed model only) |
+| `accessories` | `headphones` = a colour: over-ear headphones hung round the neck · `pendant` = the gem colour: a silver-framed gem on a cord, hanging on the chest (detailed model only) · `bib` = the bib colour: a baby bib over the chest (pad with trim, neck strap, round print; detailed model only) |
 
 Design notes: classic avatars are flat-coloured and matte, with no hands, neck, elbows or knees. Identity comes from outfit colour and hair shape, because the faces are too simple to tell people apart. Give the main character a colour nobody else wears, and check it against both the day and night looks (warm night light turns yellow to orange). Purple is Brian's: no other character or crowd wears it.
 
@@ -138,6 +140,7 @@ To check gestures and faces in motion without writing a story: `.venv/Scripts/py
 | `fireCourtyard` | castle courtyard in dark red stone: high wall with a barred gate and battlements, corner towers, red carpet, red banners, torches | ceremonies, crowds, announcements | seen under `FIRE_WARM` only; not scored |
 | `waterCourtyard` | the same courtyard in pale stone with teal carpet and banners, no torches | the rival town's ceremonies | seen under `PEACH_HIGHKEY` only; not scored |
 | `volcano` | a huge ridged cone with glowing cracks over a plain, small houses at its foot; can erupt | the looming threat, the final image | seen under `DAY_SUN` and `NIGHT_EMBER`; not scored |
+| `hibachi` | a Japanese steakhouse (added 2026-12-08, refined in two rounds): carpet, damask walls with shoji screens, framed prints, beams, lanterns and recessed lights, a granite table with a brushed-steel griddle and an extractor hood above it, place settings, a soy bottle, chairs with cushions, diners at other tables, sconces, a bonsai. The ceiling can break open | fire shows, family dinners, a restaurant scene | `INTERIOR_NEUTRAL` with a warm override (see `projects/funny-fiyaa-pilot/make_final.py`) |
 
 Useful `setParams`:
 - `fireStreet` / `waterStreet`: `{ "flames": false }` puts the bowls out; `houses`: `{ "lit": 0 to 1 }` fraction of lit windows, `"sides": ["left", "right"]`, `"rightX"`, `"rightZ0"` for a far row, `"height"`, `"wall"`, `"roofColor"`; `ground`: `{ "stone", "stoneDark", "gap" }`; `"bowls": null` removes them. The kerb is at x = -9.5, houses start at x = -17, bowls stand at x = -7.6 every 16 studs from z = -4. The open street is x > -9.5.
@@ -146,6 +149,7 @@ Useful `setParams`:
 - `tabletPlaza`: the wall is at z = -29; stand actors near the origin and put the camera on +Z.
 - `fireCourtyard` / `waterCourtyard`: the wall is at z = -22 (`wallZ`), 20 high, 70 wide; the carpet runs along x = 0 toward the camera. Stand actors near the origin, crowds either side of the carpet. `"carpet": null` removes it; `"torches": false`; colours: `stone`, `stoneDark`, `floor`, `banner`, `emblem`, `roof`. Use `"shadow": { "focus": [0, 0, -8], "extent": 50 }`.
 - `volcano`: the cone's base centre is 260 studs away (`distance`), 170 high. `"erupt": true` adds a fire column, flying embers, lava bombs and dark smoke; `"lavaGlow"` (1.6; use 3 at night) brightens the cracks; `"houses": null` removes the houses or `{ "lit": 0 to 1 }` lights their windows. Put the camera near the origin looking up at about [0, 60, -240]; an actor at the origin with `yaw: 180` is seen from behind, looking at it. Use `"shadow": { "focus": [0, 0, -200], "extent": 260 }` by day.
+- `hibachi`: `width` 60, `depth` 40, `height` 14, `wall`, `wainscot`, `ceiling`, `floor` colours; `hole` `[x, z, half]` or `null` cuts a hole in the ceiling (pair with the `ceilingBurst` effect and `"hood": false`); `hood` (default true); `condiments` (bottle and shakers: keep them off the camera lines in portrait); `seats` `[[x, z, yaw], ...]`; `background` (other tables and diners). The griddle table is near the origin: flame base about `[3.6, 3.12, 1.7]`, the chef stands at about `[3, 5.3]` facing -Z (`yaw` 180), diners sit at `y` -0.8 on both sides (`z` about 5.8 and -5.8). In portrait the horizontal view is only about 10 studs wide at 20 studs from the subject.
 - `aerialKingdoms`: camera about 180 studs up looking down the canal (-Z); use `"shadow": { "focus": [0, 0, -600], "extent": 700 }`. No actors (they would be invisible at that height).
 
 ## 5. Looks
@@ -169,7 +173,7 @@ All positions are in studs.
 | Type | Main parameters (defaults) | Notes |
 |---|---|---|
 | `embers` | `count` (450), `box` [w, h, d] (60, 30, 60), `centre` [x, y, z], `size` (0.34), `gain` (2.2), `rise`, `wind` | rising sparks. Use `size` 0.15 when they are far from the camera, 0.34 when some drift close to the lens |
-| `flame` | `pos`, `size` (1.2), `light` (9) | a fire: torch, bowl, hand |
+| `flame` | `pos`, `size` (1.2), `light` (9) | a fire: torch, bowl, hand. `scaleKeys` [{ f, s }] grows or shrinks the whole flame, glow and light over the shot |
 | `jet` | `from`, `dir`, `length` (10), `start` (local frame it ignites) | flame thrown from a hand; pair with the `castForward` clip and start it about 10 frames after the clip |
 | `fireballs` | `count` (6), `from`, `velocity` per frame, `spread`, `size` (3.2), `every` (frames between launches) | glowing balls with trails crossing the sky; keep them 40+ studs from the camera |
 | `rain` | `count` (3200), `box`, `centre`, `length`, `opacity` | streaks, different every frame; keep the box a few studs in front of the camera, not around it |
@@ -182,8 +186,13 @@ All positions are in studs.
 | `critters` | `kind` `"frog"` or `"dog"`, `count` (5), `area` [x0, z0, x1, z1], `toward` [x, z] or `facing` (degrees), `stop` (3), `ring` (3), `appear`, `stagger`, `size` (1), `y`, `glow`, `speed`, `hop` {length, height, period, air}, `colors` (dog fur) | blocky animals that hop or trot, up to thousands. Keep frogs back from the lens; give dogs `appear` 0 |
 | `rocks` | `count` (10), `from` [x, y, z], `spread`, `velocity` per frame, `velocitySpread`, `size` [min, max], `every` (7), `start`, `gravity` (0.034), `bounce` (0.42), `friction` (0.8), `ground`, `color`, `glow`, `hot` | boulders that fly, bounce and roll |
 | `mound` | `pos` [x, z], `top` [width, depth], `height` (6), `slope` (0.9), `color`, `dark`, `ramps` [{from: [x, y, z], to: [x, y, z], width}] | a craggy hill with a flat top and stone paths; stand actors on it with `y` = height. It looks blocky and plain: dress it |
+| `fireColumn` | `pos`, `radius` (1.8), `puffs`, `gain`, `coreFrac`, `light`, `reach`, `heightKeys` [{ f, h }] | an additive puff column that grows and shrinks with `heightKeys`; a big fireball or a fire reaching the ceiling. Reads as glow, not as flames: the known weak effect (see the refinement notes) |
+| `ceilingBurst` | `pos` [x, z], `y` (ceiling height), `half` (hole half-size), `t0` (frame it breaks; negative = already broken), `hood` { y, size, pos } | ceiling tiles and the extractor hood sit still until `t0`, then fly up and out; sky behind. Use the set's `hole` param and `"hood": false` in `setParams` |
 
 **Singing on screen:** build note shapes from `props` (a flat cylinder head, a stem, a flag) with `glow`: pale gold for a good voice, green for a croak, and add rising `embers` with `hot` and `cool` in the same colour. Helpers `notes`, `motes` and `split_note` are in `template/projects/mountain-lullaby/make_story.py`.
+
+
+Actor `prop`: `"spear"` or `"bottle"` (a ribbed squeeze bottle with a red label and a gold nozzle held along the forearm; use the `reachForward` clip). `propColor` tints it.
 
 ## 7. Sound
 | What | How |

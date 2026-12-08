@@ -39,6 +39,11 @@ Learned while making the first full video (December 2026).
 - Keep free space on `C:` in mind (it had under 4 GB).
 - After the first video they said it was a good start with much to improve: raise sets, characters and expressions (see `lab/reports/`).
 
+- **Quality comes from refinement rounds, not from one pass** (learned 2026-12-08 on the funny-remix pilot: the first version was "very good for a first version" but the set was "muito pobre"; two sheet rounds made it "MUITO melhor"). Every new or changed character, set, hero object or effect goes through `references/refinement-loop.md`: build with the detail checklist, render a review sheet of the item alone, look at it yourself, show it, ask "good, or refine?", repeat until the user says good (2 to 4 rounds). Never mark an item finished yourself.
+- **Search before you build:** `npx tsx scripts/registry.ts search <word>` finds existing characters, sets, effects, clips and objects (and their aliases); add new items to `data/registry_items.json`, then `npx tsx scripts/registry.ts gen`.
+- **Log each stage in `docs/cost_log.md`:** wall time, rounds, and the 5-hour and weekly plan percent before and after (`get_usage`). Their weekly plan is the real limit.
+- Their GPU is a 1 GB card: render with `render_parts.py --concurrency 1` when a shot has fire or many particles (Chrome runs out of memory at 2).
+
 At the start of every session in the studio, read `lab/lessons.md`. It overrides the defaults in this skill where they differ.
 
 ## The pipeline
@@ -86,9 +91,9 @@ For a close look at one character (front, side, back, other side), render the tu
 npx tsx scripts/sheet-props.ts projects/<name> sheet.turn character=<key>
 npx remotion still src/index.ts TurnSheet out/<name>_<key>_turn.png --props=projects/<name>/sheet.json --gl=angle
 ```
-The cast sheet shows about five characters in a row; with more, write two `sheet.json` files (main cast, supporting cast) and render two sheets, or the back row is hidden. Before showing them, compare them with the target's characters using the checklist in `references/qa-and-learning.md` (section 1) and fix what fails: in particular, no character may wear the target hero's outfit (red jacket, white sleeves, brown trousers), and no two characters may share a colour once the warm night light is on them (yellow turns orange). Show the user the sheets with one line per character.
+The cast sheet shows about five characters in a row; with more, write two `sheet.json` files (main cast, supporting cast) and render two sheets, or the back row is hidden. Before showing them, compare them with the target's characters using the checklist in `references/qa-and-learning.md` (section 1) and fix what fails: in particular, no character may wear the target hero's outfit (red jacket, white sleeves, brown trousers), and no two characters may share a colour once the warm night light is on them (yellow turns orange). Show the user the sheets with one line per character. **This is a refinement loop, not a single showing** (`references/refinement-loop.md`): list what you still see as weak, ask "good, or refine?", and repeat until the user says good. Characters that were never refined (Nana, the baker, the guard) need their own round before a story relies on their faces.
 
-Also list what the script needs that the engine does not have (a prop, an effect, a set). Small things are data: the `props` effect makes boxes and cylinders, and `cloud` makes a personal rain cloud (`references/catalogue.md`). Anything bigger is engine work (`references/extending.md`): say so before the storyboard, not after.
+Run `npx tsx scripts/registry.ts search <word>` for every item first. Also list what the script needs that the engine does not have (a prop, an effect, a set). Small things are data: the `props` effect makes boxes and cylinders, and `cloud` makes a personal rain cloud (`references/catalogue.md`). Anything bigger is engine work (`references/extending.md`): say so before the storyboard, not after.
 
 ### 5. Beats and storyboard ✋
 Three rules the user set after watching the first video; they apply to every shot:
@@ -98,7 +103,7 @@ Three rules the user set after watching the first video; they apply to every sho
 
 A storyboard shows one frame per shot, so it cannot show any of this. For every shot with travel, a tracking camera or a restaged scene, also render stills at about 15 % and 85 % of the shot from `final.json` and check both.
 
-Write `projects/<name>/story.json` (`references/story-format.md`, `references/catalogue.md`), applying every open lesson. Then:
+Any set, prop or effect that is new or changed for this story goes through the refinement loop first (a review sheet of 8 views for a set, `scripts/remix_sheet.sh`; an effect sheet for an effect), before the storyboard. Write `projects/<name>/story.json` (`references/story-format.md`, `references/catalogue.md`), applying every open lesson. Then:
 ```
 npx tsx scripts/build-video.ts projects/<name>
 npx tsx scripts/storyboard.ts projects/<name>
@@ -157,8 +162,14 @@ While `lab/config.json` has `"self_improve": true`: write `lab/reports/<name>.md
 - Only two transitions exist: a hard cut and a whip pan.
 - Every claim you make to the user about quality comes from a file you rendered and looked at, or a number a script printed. If a check was skipped, say so.
 
+## Known weak points (offer them as refinement rounds)
+- **Fire:** `flame` is a thin tongue and `fireColumn` reads as a glow, not as flames. Build real tongue-shaped flames (noise-driven, yellow-white core, orange-red edge, dark smoke) and show an effect sheet before a story's key shot depends on fire. The user flagged it as the one thing they disliked in the refined pilot.
+- Nana, the baker and the guard are not refined; the "sooty" look is only a darker skin colour.
+- No animals except the `critters` frog and dog; no baby model.
+- This skill has NOT yet been run end to end with the new cast, hair v3, torsos and the refinement loop: the first story made with it is its test. Expect to find and record faults in `lab/lessons.md`.
+
 ## What this skill cannot do
-- 9 sets and 8 lighting looks exist (`references/catalogue.md`); a story has to be staged in those, dressed with props and effects, or the engine extended (`references/extending.md`).
+- 10 sets and 8 lighting looks exist (`references/catalogue.md`); a story has to be staged in those, dressed with props and effects, or the engine extended (`references/extending.md`).
 - Three looks are calibrated against the target; the others may need per-shot `lookOverrides`.
 - The narration is recorded by the user. Sound effects are the synthesised hit and whoosh plus the recordings in `sfx/`; the music is a plain synthesised pad unless the user gives a file.
 - The score measures style statistics plus a visual review. It is evidence, not proof of likeness.
@@ -176,5 +187,6 @@ While `lab/config.json` has `"self_improve": true`: write `lab/reports/<name>.md
 | `references/catalogue.md` | stages 4 and 5: characters, expressions, gestures, sets, looks, effects, sound, camera recipes |
 | `references/story-format.md` | stage 5 |
 | `references/qa-and-learning.md` | stages 4, 5, 8 and 9 |
+| `references/refinement-loop.md` | stages 4 and 5, for every new or changed character, set, object or effect: the loop and its detail checklists |
 | `references/troubleshooting.md` | first-time setup; a command fails; a shot looks wrong |
 | `references/extending.md` | the story needs something the engine lacks; building a lesson into the engine |

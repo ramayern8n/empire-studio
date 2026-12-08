@@ -1,5 +1,9 @@
 # The refinement loop (mandatory for everything new)
 
+Shared by the story skill and the funny-remix skill (the same file is in both). Origin: the user's hair work on a character (about four rounds) and the funny-remix pilot, where two rounds on the set made the video "MUITO melhor".
+
+**In a story video** it applies at stage 4 (characters: turnaround and face sheets; sets and props that are new or changed: review sheet) and stage 5 (effects, and any shot that depends on something new). Do the rounds BEFORE the storyboard, never after the render.
+
 **Why it exists.** In the pilot the first full video used a set built in one pass. The user said it was "very good for a first version" but the scenery and objects were "muito pobre, pouco refinado", and asked for the same loop used earlier on a character's hair: bring the model, ask "good, or refine?", repeat about four times, quality "a melhor possível". After two rounds on the set (and a re-render) the user called the refined video "MUITO melhor" than the first. The step that was missing was not skill in building: it was **showing the thing alone, judging it against a checklist, and asking, before it went into a render.**
 
 ## The rule
@@ -8,7 +12,7 @@ For every new or heavily changed **set, hero object, character, or effect**:
 1. **Build version 1 with the detail checklist below already applied.** Do not build the bare minimum and wait to be told.
 2. **Back up the previous version** before rewriting (`out/<item>_v1_backup.ts`), so a refinement can be undone.
 3. **Render a review sheet of the item alone** (not buried in a shot):
-   - set or hero object: `scripts/remix_sheet.sh projects/<name> projects/<name>/views.json` (8 views: establishing, wide, close on the surface people eat/stand at, the main prop, the ceiling/hood, the back of the room, furniture and extras, the hero prop). See `template/example/funny-fiyaa-pilot/views.json`. About 70 s.
+   - set or hero object: `scripts/remix_sheet.sh projects/<name> projects/<name>/views.json` (it works for any project: it takes the first shot of `final.json`, so for a story build a one-shot scratch project with the set and cast) (8 views: establishing, wide, close on the surface people eat/stand at, the main prop, the ceiling/hood, the back of the room, furniture and extras, the hero prop). See `template/example/funny-fiyaa-pilot/views.json`. About 70 s.
    - character: the studio's turnaround and face sheets (`references/` of `empire-studios-story-video`, `sheet-props.ts`).
    - effect: a sheet with the effect at three sizes and two backgrounds (dark room, sky), 3 frames in time. Build it the same way as the set sheet.
 4. **Look at the sheet yourself first** against the checklist. Fix what you can already see is weak, re-render, and only then show the user. Do not show a sheet you would not approve.

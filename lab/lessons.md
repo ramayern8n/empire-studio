@@ -102,3 +102,7 @@ Earlier:
 
 - **Scenes are too still / frames too empty** (first two tests): push-ins of 15-25 %, crowds and effects in every shot. Camera rose from 48 to 78 and detail from 50-56 to 75 on rain-liars. Now the default in the story helpers (`projects/rain-liars/make_story.py`).
 - **Pauses too long:** `scripts/tighten_pauses.py` shortens them in the recording.
+
+- **Refine in rounds, with a sheet, before the render** (funny-remix pilot, 2026-12-08). A set built in one pass was "muito pobre"; two review-sheet rounds (8 views, ask "good or refine?") made the video "MUITO melhor". Applies to every new or changed character, set, object and effect: `references/refinement-loop.md` in both skills. Never mark an item done yourself.
+- **Fire is the weak effect** (`flame` too thin, `fireColumn` reads as a glow): build real flames and show an effect sheet before a key shot depends on it.
+- **Render fire shots with `--concurrency 1`** on the 1 GB card.

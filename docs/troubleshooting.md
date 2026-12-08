@@ -21,6 +21,7 @@ python -m venv .venv
 | First render seems to hang | it is downloading the headless browser (about 130 MB). Let it finish; do not cut its output short |
 | A warning about the zod version | harmless; the build uses zod 3 |
 | Render fails with a path error | the project path has spaces: use relative paths for `--props` and the output |
+| Render fails with "Chrome ran out of memory" (a shot with fire or hundreds of embers, 1 GB GPU) | use `render_parts.py ... --concurrency 1` (it was stable and faster than 2 on the funny-remix pilot) |
 | Blank or black frames | always pass `--gl=angle`. Check the log for "SOFTWARE RENDERER": that means no GPU is being used |
 | Renders suddenly take 3 to 4 times longer | leftover `chrome-headless-shell` processes from an interrupted render. End them and try again |
 | Python cannot import `cv2` or `faster_whisper` | run the scripts with the project's `.venv` python, after `pip install -r requirements.txt` |

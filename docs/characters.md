@@ -8,8 +8,14 @@ The studio's own cast. Their definitions live in the studio's `data/cast.json`; 
 |---|---|---|---|---|
 | `brian` | Brian | narrator and main character of every story | purple backwards cap and purple varsity jacket with gold "ES", cream tee, charcoal trousers, cream sneakers | `characters/brian_reference_front.webp` and `brian_reference_turn.webp`, approved turnaround `characters/brian_turnaround.png` |
 | `kyle` | Kyle | Brian's rival | black backwards cap over messy black hair, cocky smirk (`cocky`), over-ear headphones round the neck, red-and-black colour-block bomber (`bomber`) with black shoulder patches and studs over a white tee, slate trousers with a turned cuff, black sneakers | `characters/kyle_reference.png`, approved turnaround `characters/kyle_turnaround.png` |
-
 | `josh` | Josh | Brian's friend | tousled chestnut hair with a swept fringe, teal open short-sleeved shirt over a white tee, silver-framed blue gem pendant, khaki cargo trousers, black sneakers with grey soles | `characters/josh_reference.webp`, approved turnaround `characters/josh_turnaround.png` |
+| `nana` | Nana | the grandmother; Brian's family, a recurring support character (the older woman in the funny-remix pilot) | grey-white hair in a bun, raspberry-and-pink striped top (`stripes`, 6 bands), dark trousers, white shoes | no reference image: built in the engine (hair v3 `bun`); check her on the turnaround sheet before a story that depends on her face |
+| `baker` | the baker | an adult worker role: bakery, kitchen | tall pleated white toque (`bakerHat`) over pale hair, white double-breasted jacket under a tan bib apron (`baker` torso, flour dust), slate trousers, brown shoes | no reference image; it is also the base for any cook or chef |
+| `guard` | the guard | a crowd or authority extra | dark side-parted hair, teal plaid shirt (`plaid`), near-black trousers | no reference image; a background role, not refined |
+
+**Role variants are the normal way to get new roles.** Copy an existing character into the project's `cast.json` and change what the role needs; do not add them to `data/cast.json` unless the user wants a permanent character. The funny-remix pilot did this: `chef` = `baker` with a white toque and a red apron; `chefBurnt` = the same chef with darker skin, a dark side-parted hair and a grey, soot-coloured jacket; `brianSoot` and `nanaSoot` = Brian and Nana with a darker skin. **Brian's definition is never changed**, only an accessory is added (`"accessories": {"bib": "#ffe066"}` for the baby role). The "sooty" look is only a darker skin colour so far: missing eyebrows and smudges would need engine work, so ask the user before promising more.
+
+**Refinement status.** Only Brian, Kyle and Josh were built from reference images and compared on turnaround sheets. Nana, the baker and the guard were built in the engine and were NOT put through the refinement loop (`references/refinement-loop.md`): do that, with a turnaround and face sheet, before a story relies on one of them for a close-up.
 
 New characters are added to this table and to `data/cast.json` after the user approves their turnaround.
 
