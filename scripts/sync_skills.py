@@ -3,10 +3,12 @@ The skills are used from  <parent of the studio>/.claude/skills/  (where Claude 
 The story skill's template/ (a copy of the engine) is NOT stored in the repository: the repository IS the engine.
 usage (from the studio folder):
   python scripts/sync_skills.py to-repo     # after changing a skill: copy .claude/skills/* into skills/  (then commit)
-  python scripts/sync_skills.py from-repo   # on a new PC after git clone: install skills/* into ../.claude/skills/"""
+  python scripts/sync_skills.py from-repo   # on a new PC after git clone: install skills/* into ../.claude/skills/ (open Claude Code in the PARENT of the studio folder)
+  python scripts/sync_skills.py from-repo --user   # or install them for the user (~/.claude/skills), so they work from any folder"""
 import os, sys, shutil
 here = os.path.dirname(os.path.abspath(__file__)); studio = os.path.dirname(here)
 repo_skills = os.path.join(studio, "skills"); live = os.path.join(os.path.dirname(studio), ".claude", "skills")
+if "--user" in sys.argv: live = os.path.join(os.path.expanduser("~"), ".claude", "skills"); sys.argv.remove("--user")
 SKIP = {"empire-studios-story-video": {"template"}}
 def copy(src, dst, skill):
     for name in os.listdir(src):

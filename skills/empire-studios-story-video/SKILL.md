@@ -5,6 +5,8 @@ description: Empire Studios' production pipeline for narrated, captioned story s
 
 # Empire Studios story video — production pipeline
 
+> **Status (2026-12-08): UNDER CONSTRUCTION, NOT FULLY TESTED.** Updated with the refinement loop, the full cast and the new catalogue, but no story has yet been produced with the new cast, hair v3, new torsos and the loop. Tell the user this at the start of a story, expect faults, and record each one in `lab/lessons.md`. For clip remixes use `empire-studios-funny-remix`, which is ready.
+
 Makes a portrait story short in a specific, measured style: rigid block characters with flat drawn faces, a textured hazy 3D town, one white word on screen at a time, a new shot on almost every sentence, and a story built on the measured shape of the user's 10 sample scripts. A code engine renders everything; you author **data files**, not code.
 
 Make **original** stories, characters and worlds in this style. Never re-create the target video's or the samples' story, characters or designs.

@@ -140,6 +140,7 @@ HAZE = {"fog": {"color": "#c4d2ec", "density": 0.0028}}
 INDOOR = {"lights": {"hemi": {"sky": "#e6ddd2", "ground": "#8a7a6a", "intensity": 1.9}, "key": {"color": "#fff0dc", "intensity": 1.8, "from": [0.5, 0.8, 0.7], "shadow": True}}}
 STREET = {"bowls": None, "houses": {"lit": 0.4}}
 street = lambda i, look, **kw: shot(i, "fireStreet", look, cam([4, 7, 14], [-3, 3.5, -20]), [who((-2, -6))], **kw)
+HIBACHI_LOOK = {"lights": {"hemi": {"sky": "#c4aedc", "ground": "#40303a", "intensity": 1.25}, "key": {"color": "#ffd9a8", "intensity": 1.5, "from": [0.5, 0.9, 0.4], "shadow": True}}, "fog": {"color": "#2a1e30", "density": 0.0006}}
 SETS = [  # (id, title, note, shot)
     ("set_plaza", "tabletPlaza", "pátio com muro, cidade ao fundo · DAY_COOL", shot("a", "tabletPlaza", "DAY_COOL", cam([4, 6, 17], [0, 3.8, -6]), [who((0, 0))])),
     ("set_street", "fireStreet", "rua de pedra com casas de telhado vermelho · DAY_SUN", street("b", "DAY_SUN", lookOverrides=HAZE)),
@@ -153,6 +154,7 @@ SETS = [  # (id, title, note, shot)
     ("set_watercourt", "waterCourtyard", "pátio da cidade rival · PEACH_HIGHKEY", shot("j", "waterCourtyard", "PEACH_HIGHKEY", cam([6, 8, 18], [0, 5, -14]), [who((0, 0), 10)], shadow=((0, 0, -8), 50))),
     ("set_volcano", "volcano (dia)", "DAY_SUN", shot("k", "volcano", "DAY_SUN", cam([0, 8, 20], [0, 55, -240]), [who((0, -22), 180)], shadow=((0, 0, -200), 260))),
     ("set_volcano_night", "volcano (noite)", "NIGHT_EMBER, brilho de lava 3", shot("l", "volcano", "NIGHT_EMBER", cam([0, 8, 20], [0, 55, -240]), [who((0, -22), 180)], setParams={"lavaGlow": 3}, shadow=((0, 0, -200), 260))),
+    ("set_hibachi", "hibachi", "restaurante japonês: chapa de aço, coifa, mesa de granito, cadeiras, clientes ao fundo; o teto pode abrir · INTERIOR_NEUTRAL com luz quente", shot("hib", "hibachi", "INTERIOR_NEUTRAL", cam([14.6, 4.0, 2.0], [2.5, 4.3, 3.4]), [{"character": STAR, "pos": [8.5, -5.8], "y": -0.8, "yaw": 0, "faces": [{"f": 0, "v": "amazed"}]}], lookOverrides=HIBACHI_LOOK, shadow=((0, 3, 0), 30))),
 ]
 LOOKS = [(f"look_{n}", n, "mesma rua, mesma câmera", shot(f"m{k}", "fireStreet", n, cam([2.5, 4.8, 6.5], [0, 3.8, -6]), [who()], setParams=STREET))
          for k, n in enumerate(["DAY_COOL", "DAY_SUN", "DUSK_MAGENTA", "NIGHT_EMBER", "RAIN_OVERCAST", "FIRE_WARM", "PEACH_HIGHKEY", "INTERIOR_NEUTRAL"])]
@@ -168,6 +170,8 @@ EFFECTS = [
     ("fx_flame", "flame", "fogo (tocha, braseiro)", fx("o", [{"type": "flame", "pos": [1.8, 2.6, -8], "size": 2, "light": 9}])),
     ("fx_jet", "jet", "lança-chamas da mão", fx("p", [{"type": "jet", "from": [-1, 4, -7], "dir": [1, 0.15, 0], "length": 8, "start": 0}], at=24)),
     ("fx_fireballs", "fireballs", "bolas de fogo no céu", fx("q", [{"type": "fireballs", "count": 6, "from": [-30, 22, -70], "velocity": [0.9, 0.2, 0.2], "spread": [20, 8, 10], "size": 3.2, "every": 5}], at=34, camera=cam([3, 6, 13], [0, 12, -30]))),
+    ("fx_firecolumn", "fireColumn", "coluna de fogo que cresce (bola de fogo até o teto)", fx("fc", [{"type": "fireColumn", "pos": [0, 0.5, -8], "radius": 1.8, "light": 30, "heightKeys": [{"f": 0, "h": 3}, {"f": 30, "h": 9}]}])),
+    ("fx_ceilingburst", "ceilingBurst", "o fogo fura o teto: telhas e coifa voam, entra o céu (set hibachi)", shot("cb", "hibachi", "INTERIOR_NEUTRAL", cam([17.0, 2.8, 5.5], [3.6, 12.0, 2.2], 56), [], at=40, lookOverrides=HIBACHI_LOOK, setParams={"hole": [3.6, 1.8, 4.5], "hood": False}, shadow=((0, 3, 0), 30), vfx=[{"type": "ceilingBurst", "pos": [3.6, 1.8], "y": 14, "half": 4.5, "t0": 22, "hood": {"y": 11, "size": [8.5, 2.6, 6.5], "pos": [3.6, 1.8]}}, {"type": "fireColumn", "pos": [3.6, 3.12, 1.7], "radius": 1.5, "puffs": 70, "gain": 0.42, "coreFrac": 0.12, "light": 45, "reach": 45, "heightKeys": [{"f": 0, "h": 11.5}, {"f": 22, "h": 12}, {"f": 34, "h": 40}, {"f": 74, "h": 60}]}])),
     ("fx_rain", "rain", "chuva", fx("r", [{"type": "rain", "count": 900, "box": [30, 22, 10], "centre": [0, 8, -10]}], look="RAIN_OVERCAST")),
     ("fx_cloud", "cloud", "nuvem pessoal com chuva", fx("s", [{"type": "cloud", "pos": [0, 7.4, -7], "size": 3, "dark": 0.5, "rain": 1.0, "appear": -60}], look="DAY_SUN", actors=[who((0, -7), 5, "deadpan")], camera=cam([0, 5, 5.5], [0, 4.4, -7]))),
     ("fx_steam", "steam", "vapor / fumaça", fx("t", [{"type": "steam", "pos": [1.5, 1, -9], "count": 18, "spread": 3, "rise": 8, "size": 3.2, "color": "#e8e4e0", "opacity": 0.6}], look="DAY_COOL", at=40)),

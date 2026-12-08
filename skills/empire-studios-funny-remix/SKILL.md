@@ -5,6 +5,8 @@ description: Empire Studios' "Funny Remix" format - a 13 to 20 second vertical S
 
 # Empire Studios Funny Remix: real clip, then our Roblox version with one escalation
 
+> **Status (2026-12-08): READY FOR USE.** Proven end to end on the FIYAA pilot and refined by the user's review; the user plans to use it on many clips. Known weak point: the fire effect (see the end of this file).
+
 Format measured on 14 Shorts (10 hits, 4 flops) and proven by one pilot (the hibachi fire clip, December 2026). A code engine renders the Roblox part; you author **data files and a small generator**, not engine code, unless something is missing from the registry.
 
 This skill is a **recipe**. The engine, the cast, the sets and the lessons live in the studio folder (the one with `lab/lessons.md`, `projects/`, `scripts/registry.ts`). It sits beside `empire-studios-story-video`, which owns the engine and its `template/`.
