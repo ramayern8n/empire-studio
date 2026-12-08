@@ -1,0 +1,992 @@
+[
+ {
+  "n": 1,
+  "id": "01_world",
+  "t": 0,
+  "dur": 1.03,
+  "line": "In this world,",
+  "look": "DAY_SUN",
+  "set": "volcano",
+  "camera": "very wide, whip-in, push-in 16 %, rising"
+ },
+ {
+  "n": 2,
+  "id": "02_sleeps",
+  "t": 1.03,
+  "dur": 1.27,
+  "line": "the mountain only sleeps",
+  "look": "DAY_SUN",
+  "set": "volcano",
+  "camera": "very wide, push-in 20 %, rising"
+ },
+ {
+  "n": 3,
+  "id": "03_sings",
+  "t": 2.3,
+  "dur": 1.83,
+  "line": "if somebody sings to it.",
+  "look": "DAY_SUN",
+  "set": "volcano",
+  "camera": "wide, push-in 18 %"
+ },
+ {
+  "n": 4,
+  "id": "04_yousee",
+  "t": 4.13,
+  "dur": 0.67,
+  "line": "You see,",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 26 %"
+ },
+ {
+  "n": 5,
+  "id": "05_baker",
+  "t": 4.8,
+  "dur": 1.27,
+  "line": "bakers sing to their bread,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 6,
+  "id": "06_barber",
+  "t": 6.07,
+  "dur": 1.17,
+  "line": "and barbers sing",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 7,
+  "id": "07_ears",
+  "t": 7.23,
+  "dur": 1.13,
+  "line": "into your ears.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 13 %"
+ },
+ {
+  "n": 8,
+  "id": "08_babies",
+  "t": 8.37,
+  "dur": 1.03,
+  "line": "Babies hum before",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 9,
+  "id": "09_crawl",
+  "t": 9.4,
+  "dur": 1.23,
+  "line": "they can crawl.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 10,
+  "id": "10_every8",
+  "t": 10.63,
+  "dur": 1.2,
+  "line": "Every night at 8,",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, whip-in, push-in 18 %"
+ },
+ {
+  "n": 11,
+  "id": "11_best",
+  "t": 11.83,
+  "dur": 1.13,
+  "line": "the best singer in town",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 12,
+  "id": "12_climbs",
+  "t": 12.97,
+  "dur": 0.9,
+  "line": "climbs the hill",
+  "look": "DUSK_MAGENTA",
+  "set": "volcano",
+  "camera": "wide, push-in 6 %, pan/whip, rising"
+ },
+ {
+  "n": 13,
+  "id": "13_tosleep",
+  "t": 13.87,
+  "dur": 1.9,
+  "line": "and sings the mountain to sleep.",
+  "look": "DUSK_MAGENTA",
+  "set": "volcano",
+  "camera": "very wide, push-in 20 %"
+ },
+ {
+  "n": 14,
+  "id": "14_onerule",
+  "t": 15.77,
+  "dur": 1.67,
+  "line": "And there's only one rule.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 42 %"
+ },
+ {
+  "n": 15,
+  "id": "15_nowrong",
+  "t": 17.43,
+  "dur": 1.5,
+  "line": "No wrong notes.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 8 %, shake"
+ },
+ {
+  "n": 16,
+  "id": "16_weird",
+  "t": 18.93,
+  "dur": 1.5,
+  "line": "But here's the weird part.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, whip-in, push-in 48 %"
+ },
+ {
+  "n": 17,
+  "id": "17_aftersong",
+  "t": 20.43,
+  "dur": 1.27,
+  "line": "After every song,",
+  "look": "DUSK_MAGENTA",
+  "set": "volcano",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 18,
+  "id": "18_tiny",
+  "t": 21.7,
+  "dur": 2.43,
+  "line": "the mountain makes one tiny noise.",
+  "look": "DUSK_MAGENTA",
+  "set": "volcano",
+  "camera": "very wide, push-in 22 %, rising"
+ },
+ {
+  "n": 19,
+  "id": "19_crrk",
+  "t": 24.13,
+  "dur": 0.8,
+  "line": "Crrk.",
+  "look": "DUSK_MAGENTA",
+  "set": "volcano",
+  "camera": "very wide, push-in 10 %, rising, shake"
+ },
+ {
+  "n": 20,
+  "id": "20_nobody",
+  "t": 24.93,
+  "dur": 1.43,
+  "line": "Nobody knows why.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 21,
+  "id": "21_andme",
+  "t": 26.37,
+  "dur": 0.8,
+  "line": "And me,",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 39 %"
+ },
+ {
+  "n": 22,
+  "id": "22_frog",
+  "t": 27.17,
+  "dur": 1.67,
+  "line": "I sound like a frog with a cold.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 23,
+  "id": "23_whensing",
+  "t": 28.83,
+  "dur": 1.3,
+  "line": "When I sing,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 24,
+  "id": "24_windows",
+  "t": 30.13,
+  "dur": 1.1,
+  "line": "windows rattle,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %, shake"
+ },
+ {
+  "n": 25,
+  "id": "25_dogsleave",
+  "t": 31.23,
+  "dur": 0.9,
+  "line": "dogs leave",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 11 %"
+ },
+ {
+  "n": 26,
+  "id": "26_frogsanswer",
+  "t": 32.13,
+  "dur": 1.83,
+  "line": "and real frogs answer me.",
+  "look": "DAY_SUN",
+  "set": "fireStreet",
+  "camera": "medium, push-in 13 %"
+ },
+ {
+  "n": 27,
+  "id": "27_cora",
+  "t": 33.97,
+  "dur": 1,
+  "line": "A girl called Cora",
+  "look": "DAY_SUN",
+  "set": "waterCourtyard",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 28,
+  "id": "28_sweetest",
+  "t": 34.97,
+  "dur": 2.2,
+  "line": "has the sweetest voice in town.",
+  "look": "DAY_SUN",
+  "set": "waterCourtyard",
+  "camera": "medium, push-in 7 %"
+ },
+ {
+  "n": 29,
+  "id": "29_callsme",
+  "t": 37.17,
+  "dur": 1.2,
+  "line": "She calls me Frog.",
+  "look": "DAY_SUN",
+  "set": "waterCourtyard",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 30,
+  "id": "30_everyone",
+  "t": 38.37,
+  "dur": 1.93,
+  "line": "Now everyone calls me Frog.",
+  "look": "DAY_SUN",
+  "set": "waterCourtyard",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 31,
+  "id": "31_class",
+  "t": 40.3,
+  "dur": 1,
+  "line": "In music class,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 19 %"
+ },
+ {
+  "n": 32,
+  "id": "32_thedoor",
+  "t": 41.3,
+  "dur": 2,
+  "line": "my only job is opening the door.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 15 %"
+ },
+ {
+  "n": 33,
+  "id": "33_nanasays",
+  "t": 43.3,
+  "dur": 2.23,
+  "line": "But Nana always says one thing.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 35 %"
+ },
+ {
+  "n": 34,
+  "id": "34_nobodylikes",
+  "t": 45.53,
+  "dur": 1.97,
+  "line": "\"Nobody likes to sing alone.\"",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 35,
+  "id": "35_neverknew",
+  "t": 47.5,
+  "dur": 2.07,
+  "line": "I never really knew what she meant by it.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 20 %"
+ },
+ {
+  "n": 36,
+  "id": "36_onenight",
+  "t": 49.57,
+  "dur": 1.33,
+  "line": "Then one night,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, whip-in, push-in 20 %, rising"
+ },
+ {
+  "n": 37,
+  "id": "37_didnt",
+  "t": 50.9,
+  "dur": 1.83,
+  "line": "the mountain didn't fall asleep.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 18 %, rising, shake"
+ },
+ {
+  "n": 38,
+  "id": "38_corasturn",
+  "t": 52.73,
+  "dur": 1.13,
+  "line": "It was Cora's turn,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 6 %, pan/whip, rising"
+ },
+ {
+  "n": 39,
+  "id": "39_perfectly",
+  "t": 53.87,
+  "dur": 2.6,
+  "line": "and she sang every note perfectly.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 8 %"
+ },
+ {
+  "n": 40,
+  "id": "40_crrk2",
+  "t": 56.47,
+  "dur": 0.6,
+  "line": "Crrk,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 8 %, rising, shake"
+ },
+ {
+  "n": 41,
+  "id": "41_went",
+  "t": 57.07,
+  "dur": 0.77,
+  "line": "went the mountain.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 14 %"
+ },
+ {
+  "n": 42,
+  "id": "42_better",
+  "t": 57.83,
+  "dur": 1.67,
+  "line": "So she sang even better,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 43,
+  "id": "43_split",
+  "t": 59.5,
+  "dur": 1.97,
+  "line": "and the ground split open.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "wide, push-in 7 %, shake"
+ },
+ {
+  "n": 44,
+  "id": "44_choir",
+  "t": 61.47,
+  "dur": 2.23,
+  "line": "Next, the school choir marched up,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 4 %, pan/whip"
+ },
+ {
+  "n": 45,
+  "id": "45_intune",
+  "t": 63.7,
+  "dur": 1.8,
+  "line": "40 kids all in tune.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 46,
+  "id": "46_shook",
+  "t": 65.5,
+  "dur": 0.83,
+  "line": "The mountain shook",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 14 %, rising, shake"
+ },
+ {
+  "n": 47,
+  "id": "47_sheetsfire",
+  "t": 66.33,
+  "dur": 2.23,
+  "line": "until their song sheets caught fire.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 14 %"
+ },
+ {
+  "n": 48,
+  "id": "48_mayor",
+  "t": 68.57,
+  "dur": 1.2,
+  "line": "Last came the mayor,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 49,
+  "id": "49_king",
+  "t": 69.77,
+  "dur": 1.53,
+  "line": "who once sang for a king.",
+  "look": "DAY_SUN",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 50,
+  "id": "50_highnote",
+  "t": 71.3,
+  "dur": 2.8,
+  "line": "He held one high note for a whole minute.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 34 %"
+ },
+ {
+  "n": 51,
+  "id": "51_boom",
+  "t": 74.1,
+  "dur": 0.8,
+  "line": "Boom!",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 18 %, rising, shake"
+ },
+ {
+  "n": 52,
+  "id": "52_rocks",
+  "t": 74.9,
+  "dur": 2.33,
+  "line": "Rocks as big as cars rolled down.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "wide, push-in 12 %, shake"
+ },
+ {
+  "n": 53,
+  "id": "53_ran",
+  "t": 77.23,
+  "dur": 1.1,
+  "line": "Everybody ran,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "wide, push-in 6 %, pan/whip, shake"
+ },
+ {
+  "n": 54,
+  "id": "54_exceptcora",
+  "t": 78.33,
+  "dur": 1.07,
+  "line": "except Cora.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, whip-in, push-in 32 %, shake"
+ },
+ {
+  "n": 55,
+  "id": "55_pathgone",
+  "t": 79.4,
+  "dur": 1.97,
+  "line": "The path behind her was gone.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "wide, push-in 22 %"
+ },
+ {
+  "n": 56,
+  "id": "56_bottom",
+  "t": 81.37,
+  "dur": 0.93,
+  "line": "I stood at the bottom",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "wide, push-in 13 %"
+ },
+ {
+  "n": 57,
+  "id": "57_thought",
+  "t": 82.3,
+  "dur": 1.37,
+  "line": "and thought about all the times",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 58,
+  "id": "58_calledfrog",
+  "t": 83.67,
+  "dur": 0.9,
+  "line": "she called me Frog.",
+  "look": "DAY_COOL",
+  "set": "tabletPlaza",
+  "camera": "close-up, whip-in, push-in 26 %"
+ },
+ {
+  "n": 59,
+  "id": "59_whileago",
+  "t": 84.57,
+  "dur": 2.47,
+  "line": "I thought about it for quite a while.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "close-up, push-in 30 %"
+ },
+ {
+  "n": 60,
+  "id": "60_again",
+  "t": 87.03,
+  "dur": 2.13,
+  "line": "Then the mountain made its noise again.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 22 %, rising"
+ },
+ {
+  "n": 61,
+  "id": "61_crrrk",
+  "t": 89.17,
+  "dur": 0.77,
+  "line": "CRRRK.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 12 %, rising, shake"
+ },
+ {
+  "n": 62,
+  "id": "62_broke",
+  "t": 89.93,
+  "dur": 1.17,
+  "line": "It broke in the middle,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 22 %, rising"
+ },
+ {
+  "n": 63,
+  "id": "63_myvoice",
+  "t": 91.1,
+  "dur": 1.5,
+  "line": "just like my voice does.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 64,
+  "id": "64_understood",
+  "t": 92.6,
+  "dur": 1.53,
+  "line": "That's when I understood.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 6 %, shake"
+ },
+ {
+  "n": 65,
+  "id": "65_growling",
+  "t": 94.13,
+  "dur": 1.33,
+  "line": "It wasn't growling.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 16 %, rising"
+ },
+ {
+  "n": 66,
+  "id": "66_along",
+  "t": 95.47,
+  "dur": 1.4,
+  "line": "It was singing along.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 20 %, rising"
+ },
+ {
+  "n": 67,
+  "id": "67_300years",
+  "t": 96.87,
+  "dur": 1.4,
+  "line": "For 300 years,",
+  "look": "DAY_SUN",
+  "set": "volcano",
+  "camera": "very wide, push-in 18 %"
+ },
+ {
+  "n": 68,
+  "id": "68_joinin",
+  "t": 98.27,
+  "dur": 1.5,
+  "line": "it had tried to join in.",
+  "look": "DAY_SUN",
+  "set": "volcano",
+  "camera": "very wide, push-in 20 %, rising"
+ },
+ {
+  "n": 69,
+  "id": "69_sentsome",
+  "t": 99.77,
+  "dur": 1.63,
+  "line": "And every night, we sent someone",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, whip-in, push-in 35 %"
+ },
+ {
+  "n": 70,
+  "id": "70_drown",
+  "t": 101.4,
+  "dur": 1.83,
+  "line": "perfect to drown it out.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 24 %, rising, shake"
+ },
+ {
+  "n": 71,
+  "id": "71_alone",
+  "t": 103.23,
+  "dur": 1.83,
+  "line": "\"Nobody likes to sing alone.\"",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "close-up, push-in 6 %"
+ },
+ {
+  "n": 72,
+  "id": "72_iran",
+  "t": 105.07,
+  "dur": 1.27,
+  "line": "So I ran up the hill,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 6 %, pan/whip, rising"
+ },
+ {
+  "n": 73,
+  "id": "73_cracks",
+  "t": 106.33,
+  "dur": 0.9,
+  "line": "over the cracks,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, pan/whip"
+ },
+ {
+  "n": 74,
+  "id": "74_tocora",
+  "t": 107.23,
+  "dur": 1.1,
+  "line": "straight to Cora.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 75,
+  "id": "75_opened",
+  "t": 108.33,
+  "dur": 1.2,
+  "line": "I opened my mouth.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 76,
+  "id": "76_squeak",
+  "t": 109.53,
+  "dur": 0.7,
+  "line": "Squeak.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 77,
+  "id": "77_smoke",
+  "t": 110.23,
+  "dur": 1.5,
+  "line": "The smoke had filled my throat.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 23 %"
+ },
+ {
+  "n": 78,
+  "id": "78_wiped",
+  "t": 111.73,
+  "dur": 1.77,
+  "line": "Cora wiped her eyes.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "close-up, push-in 8 %"
+ },
+ {
+  "n": 79,
+  "id": "79_comeon",
+  "t": 113.5,
+  "dur": 1.13,
+  "line": "\"Come on, Frog.\"",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 22 %"
+ },
+ {
+  "n": 80,
+  "id": "80_worstnote",
+  "t": 114.63,
+  "dur": 2.73,
+  "line": "So I let out the worst note of my life.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 36 %"
+ },
+ {
+  "n": 81,
+  "id": "81_craaawk",
+  "t": 117.37,
+  "dur": 1.5,
+  "line": "CRAAAWK!",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 7 %, shake"
+ },
+ {
+  "n": 82,
+  "id": "82_stopped",
+  "t": 118.87,
+  "dur": 1.3,
+  "line": "The shaking stopped.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 10 %, rising"
+ },
+ {
+  "n": 83,
+  "id": "83_croakback",
+  "t": 120.17,
+  "dur": 1.77,
+  "line": "Then the mountain croaked back.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 16 %, rising, shake"
+ },
+ {
+  "n": 84,
+  "id": "84_windows2",
+  "t": 121.93,
+  "dur": 1.63,
+  "line": "Every window in town rattled,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 16 %, shake"
+ },
+ {
+  "n": 85,
+  "id": "85_dogleft",
+  "t": 123.57,
+  "dur": 1.17,
+  "line": "every dog left,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "wide, push-in 9 %"
+ },
+ {
+  "n": 86,
+  "id": "86_thousands",
+  "t": 124.73,
+  "dur": 2,
+  "line": "and frogs came by the thousands.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, pull-back x2.4, rising"
+ },
+ {
+  "n": 87,
+  "id": "87_croak1",
+  "t": 126.73,
+  "dur": 0.53,
+  "line": "Croak,",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 8 %, shake"
+ },
+ {
+  "n": 88,
+  "id": "88_croak2",
+  "t": 127.27,
+  "dur": 0.47,
+  "line": "croak,",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 89,
+  "id": "89_croak3",
+  "t": 127.73,
+  "dur": 0.67,
+  "line": "croak.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 6 %, rising, shake"
+ },
+ {
+  "n": 90,
+  "id": "90_threehours",
+  "t": 128.4,
+  "dur": 3.07,
+  "line": "The worst song in history lasted 3 hours.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "wide, push-in 15 %"
+ },
+ {
+  "n": 91,
+  "id": "91_snoring",
+  "t": 131.47,
+  "dur": 1.73,
+  "line": "Then we heard snoring.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "very wide, push-in 10 %, rising"
+ },
+ {
+  "n": 92,
+  "id": "92_downtown",
+  "t": 133.2,
+  "dur": 0.93,
+  "line": "Down in the town,",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "medium, push-in 21 %"
+ },
+ {
+  "n": 93,
+  "id": "93_stared",
+  "t": 134.13,
+  "dur": 2,
+  "line": "800 people just stared.",
+  "look": "NIGHT_EMBER",
+  "set": "fireCourtyard",
+  "camera": "wide, pull-back x1.9, rising"
+ },
+ {
+  "n": 94,
+  "id": "94_cleared",
+  "t": 136.13,
+  "dur": 2.4,
+  "line": "Then Cora cleared her perfect throat.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 95,
+  "id": "95_shecroaked",
+  "t": 138.53,
+  "dur": 1.13,
+  "line": "And she croaked.",
+  "look": "NIGHT_EMBER",
+  "set": "volcano",
+  "camera": "medium, push-in 21 %, shake"
+ },
+ {
+  "n": 96,
+  "id": "96_bakerscroak",
+  "t": 139.67,
+  "dur": 1.5,
+  "line": "Now bakers croak at their bread.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, whip-in, push-in 44 %"
+ },
+ {
+  "n": 97,
+  "id": "97_badly",
+  "t": 141.17,
+  "dur": 2.77,
+  "line": "The whole town sings as badly as it can.",
+  "look": "DAY_SUN",
+  "set": "waterCourtyard",
+  "camera": "medium, pull-back x1.9, rising"
+ },
+ {
+  "n": 98,
+  "id": "98_musicclass",
+  "t": 143.93,
+  "dur": 1.2,
+  "line": "And in music class,",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 12 %"
+ },
+ {
+  "n": 99,
+  "id": "99_thedoor2",
+  "t": 145.13,
+  "dur": 2.13,
+  "line": "Cora gets the door.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 14 %"
+ }
+]

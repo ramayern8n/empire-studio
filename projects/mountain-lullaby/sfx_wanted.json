@@ -1,0 +1,120 @@
+[
+ {
+  "name": "frog_croak",
+  "query": "frog croak",
+  "kind": "oneshot",
+  "min": 0.1,
+  "max": 20,
+  "keep": 0.9,
+  "avoid": [
+   "wood",
+   "toy",
+   "tropical"
+  ]
+ },
+ {
+  "name": "frog_chorus",
+  "query": "frogs chorus night",
+  "kind": "loop",
+  "min": 12,
+  "max": 120,
+  "avoid": [
+   "cicada",
+   "insect"
+  ]
+ },
+ {
+  "name": "rumble",
+  "query": "earthquake rumble",
+  "kind": "loop",
+  "min": 5,
+  "max": 90,
+  "avoid": [
+   "closet",
+   "metal"
+  ]
+ },
+ {
+  "name": "explosion",
+  "query": "explosion boom",
+  "kind": "oneshot",
+  "min": 0.8,
+  "max": 15,
+  "keep": 3.5
+ },
+ {
+  "name": "rockslide",
+  "query": "falling rocks",
+  "kind": "oneshot",
+  "min": 1,
+  "max": 30,
+  "keep": 3.5
+ },
+ {
+  "name": "dog_bark",
+  "query": "dogs barking",
+  "kind": "oneshot",
+  "min": 0.3,
+  "max": 30,
+  "keep": 1.6
+ },
+ {
+  "name": "glass_rattle",
+  "query": "window rattle",
+  "kind": "oneshot",
+  "min": 0.3,
+  "max": 20,
+  "keep": 1.5,
+  "avoid": [
+   "helmet"
+  ]
+ },
+ {
+  "name": "snore",
+  "query": "man snoring",
+  "kind": "oneshot",
+  "min": 1,
+  "max": 40,
+  "keep": 3.0
+ },
+ {
+  "name": "door_creak",
+  "query": "door creak open",
+  "kind": "oneshot",
+  "min": 0.4,
+  "max": 15,
+  "keep": 1.4,
+  "avoid": [
+   "metal"
+  ]
+ },
+ {
+  "name": "fire",
+  "query": "fire crackling",
+  "kind": "loop",
+  "min": 12,
+  "max": 90
+ },
+ {
+  "name": "crowd_cheer",
+  "query": "crowd cheering",
+  "kind": "loop",
+  "min": 4,
+  "max": 60
+ },
+ {
+  "name": "crowd_panic",
+  "query": "crowd panic screaming",
+  "kind": "loop",
+  "min": 4,
+  "max": 60
+ },
+ {
+  "name": "hiss",
+  "query": "steam hiss",
+  "kind": "oneshot",
+  "min": 0.3,
+  "max": 15,
+  "keep": 2.0
+ }
+]

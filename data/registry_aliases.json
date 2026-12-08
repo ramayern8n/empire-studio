@@ -1,0 +1,106 @@
+{
+  "character:brian": {
+    "aliases": [
+      "protagonista",
+      "narrador"
+    ],
+    "tags": [
+      "star"
+    ]
+  },
+  "character:kyle": {
+    "aliases": [
+      "rival"
+    ],
+    "tags": [
+      "rival"
+    ]
+  },
+  "character:josh": {
+    "aliases": [
+      "amigo"
+    ],
+    "tags": [
+      "friend"
+    ]
+  },
+  "character:baker": {
+    "aliases": [
+      "padeiro"
+    ]
+  },
+  "character:nana": {
+    "aliases": [
+      "vovó",
+      "avó"
+    ]
+  },
+  "character:guard": {
+    "aliases": [
+      "guarda",
+      "segurança"
+    ]
+  },
+  "set:hibachi": {
+    "aliases": [
+      "restaurante japonês",
+      "chapa",
+      "teppanyaki"
+    ],
+    "tags": [
+      "restaurant",
+      "grill",
+      "interior"
+    ]
+  },
+  "effect:fireColumn": {
+    "aliases": [
+      "coluna de fogo",
+      "bola de fogo grande"
+    ],
+    "tags": [
+      "fire",
+      "fireball",
+      "big"
+    ]
+  },
+  "effect:ceilingBurst": {
+    "aliases": [
+      "teto quebrando",
+      "teto estoura"
+    ],
+    "tags": [
+      "roof",
+      "debris",
+      "explosion"
+    ]
+  },
+  "object:squeezeBottle": {
+    "aliases": [
+      "frasco",
+      "frasco de esguicho"
+    ],
+    "tags": [
+      "bottle",
+      "chef"
+    ]
+  },
+  "object:soySauceBottle": {
+    "aliases": [
+      "shoyu",
+      "molho de soja"
+    ],
+    "tags": [
+      "sauce"
+    ]
+  },
+  "object:bib": {
+    "aliases": [
+      "babador"
+    ],
+    "tags": [
+      "baby",
+      "accessory"
+    ]
+  }
+}

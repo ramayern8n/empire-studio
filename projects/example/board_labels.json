@@ -1,0 +1,62 @@
+[
+ {
+  "n": 1,
+  "id": "1_lamps",
+  "t": 0,
+  "dur": 2.23,
+  "line": "Every night, I light the lamps.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "medium, push-in 10 %"
+ },
+ {
+  "n": 2,
+  "id": "2_every_one",
+  "t": 2.23,
+  "dur": 0.8,
+  "line": "Every single one.",
+  "look": "DUSK_MAGENTA",
+  "set": "fireStreet",
+  "camera": "wide, pull-back x2.4, pan/whip, rising"
+ },
+ {
+  "n": 3,
+  "id": "3_nana",
+  "t": 3.03,
+  "dur": 2.13,
+  "line": "Nana says it keeps the dark away.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "medium, push-in 9 %"
+ },
+ {
+  "n": 4,
+  "id": "4_joking",
+  "t": 5.17,
+  "dur": 2.3,
+  "line": "I thought she was joking.",
+  "look": "INTERIOR_NEUTRAL",
+  "set": "kitchen",
+  "camera": "close-up, whip-in, push-in 44 %"
+ },
+ {
+  "n": 5,
+  "id": "5_went_out",
+  "t": 7.47,
+  "dur": 0.93,
+  "line": "Then one lamp went out.",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "medium, push-in 6 %"
+ },
+ {
+  "n": 6,
+  "id": "6_thank_you",
+  "t": 8.4,
+  "dur": 3.1,
+  "line": "And something in the dark said thank you",
+  "look": "NIGHT_EMBER",
+  "set": "fireStreet",
+  "camera": "close-up, push-in 22 %, shake"
+ }
+]

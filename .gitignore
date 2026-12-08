@@ -1,0 +1,22 @@
+node_modules/
+out/
+.venv/
+public/audio/
+projects/*/final.json
+projects/*/sheet.json
+projects/*/storyboard.json
+lab/target/target_sheet.jpg
+
+# kept out of the repository (large or rebuilt)
+out/
+library/img/
+library/_work/
+*.zip
+.env
+*.key
+projects/*/board.json
+projects/*/dbg.json
+projects/*/roblox_audio.wav
+public/*_audio.wav
+__pycache__/
+*.pyc

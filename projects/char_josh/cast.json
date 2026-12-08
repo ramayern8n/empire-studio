@@ -1,0 +1,31 @@
+{
+ "josh": {
+  "model": "detailed",
+  "skin": "#f1c8a0",
+  "hair": {
+   "style": "messy",
+   "color": "#432414"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "overshirt",
+    "color": "#1d6e8c",
+    "strip": "#f3f3f1",
+    "trim": "#cfd6da"
+   },
+   "sleeves": {
+    "color": "#1d6e8c",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#a98d68",
+    "shoes": "#1b1b1e",
+    "sole": "#8b8e94",
+    "cargo": true
+   }
+  },
+  "accessories": {
+   "pendant": "#3fb2ff"
+  }
+ }
+}

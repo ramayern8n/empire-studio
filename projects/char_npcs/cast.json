@@ -1,0 +1,23 @@
+{
+ "guard": {
+  "model": "detailed",
+  "skin": "#8a5a3a",
+  "hair": {
+   "style": "sidePart",
+   "color": "#2b2118"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#2a6f6a",
+    "color2": "#143a38"
+   },
+   "sleeves": {
+    "color": "#2a6f6a"
+   },
+   "legs": {
+    "color": "#2b2726"
+   }
+  }
+ }
+}

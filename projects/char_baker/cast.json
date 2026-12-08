@@ -1,0 +1,27 @@
+{
+ "baker": {
+  "model": "detailed",
+  "skin": "#f0d0b0",
+  "hair": {
+   "style": "bakerHat",
+   "color": "#fbfaf6",
+   "hat": "#6b4a2f"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "baker",
+    "color": "#f6f4ee",
+    "apron": "#b98a55"
+   },
+   "sleeves": {
+    "color": "#f6f4ee",
+    "length": 0.8,
+    "cuff": "#ebe7dc"
+   },
+   "legs": {
+    "color": "#5b5f6e",
+    "shoes": "#3a2e28"
+   }
+  }
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "brian": {
+  "skin": "#f3c79c",
+  "hair": {
+   "style": "backwardsCap",
+   "color": "#7a4524",
+   "hat": "#5a24a0",
+   "logo": {
+    "text": "ES",
+    "color": "#e8b02c",
+    "outline": "#7a5210"
+   }
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#5a24a0",
+    "strip": "#f1e8d6",
+    "trim": "#efe5d0",
+    "buttons": "#e8b02c",
+    "ribbing": true,
+    "letters": {
+     "text": "ES",
+     "color": "#e8b02c",
+     "outline": "#7a5210"
+    },
+    "backLetters": {
+     "text": "ES",
+     "color": "#e8b02c",
+     "outline": "#7a5210"
+    }
+   },
+   "sleeves": {
+    "color": "#5a24a0",
+    "length": 0.8,
+    "cuff": "#efe5d0"
+   },
+   "legs": {
+    "color": "#3a3a41",
+    "shoes": "#ede4d2",
+    "shoeStripes": [
+     "#5a24a0",
+     "#e8b02c"
+    ]
+   }
+  }
+ },
+ "nana": {
+  "skin": "#b98562",
+  "hair": {
+   "style": "tufts",
+   "color": "#e6e2da"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "stripes",
+    "color": "#b8506a",
+    "color2": "#f4dce4",
+    "bands": 6
+   },
+   "sleeves": {
+    "color": "#b8506a"
+   },
+   "legs": {
+    "color": "#4a3a40",
+    "shoes": "#f2f0ee"
+   }
+  }
+ },
+ "baker": {
+  "skin": "#f0d0b0",
+  "hair": {
+   "style": "beanie",
+   "color": "#f4f2ee"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#f4f2ee"
+   },
+   "sleeves": {
+    "color": "#f4f2ee",
+    "length": 0.4
+   },
+   "legs": {
+    "color": "#6a5a4a"
+   }
+  }
+ },
+ "guard": {
+  "skin": "#8a5a3a",
+  "hair": {
+   "style": "spikyTop",
+   "color": "#1c1a1a"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plaid",
+    "color": "#2a6f6a",
+    "color2": "#143a38"
+   },
+   "sleeves": {
+    "color": "#2a6f6a"
+   },
+   "legs": {
+    "color": "#2b2726"
+   }
+  }
+ }
+}

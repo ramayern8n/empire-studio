@@ -1,0 +1,13 @@
+{
+  "kyle": {
+    "model": "detailed",
+    "skin": "#f2c9a5",
+    "hair": { "style": "backwardsCap", "color": "#17171b", "hat": "#141416" },
+    "outfit": {
+      "torso": { "kind": "bomber", "color": "#c4232b", "color2": "#151517", "strip": "#f6f6f4", "trim": "#c9ced6" },
+      "sleeves": { "color": "#c4232b", "lower": "#151517", "cuff": "#151517" },
+      "legs": { "color": "#3a4054", "shoes": "#121214" }
+    },
+    "accessories": { "headphones": "#171719" }
+  }
+}
