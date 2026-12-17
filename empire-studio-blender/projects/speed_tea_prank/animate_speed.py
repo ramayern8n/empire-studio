@@ -443,7 +443,8 @@ def setup_scene(board_mode: bool = True):
     if board_mode:
         ed.setup_render_gpu(engine="CYCLES", width=540, height=960, samples=20, exposure=0.14, look="AgX - Punchy", motion_blur=False)
     else:
-        ed.setup_render_gpu(engine="CYCLES", width=1080, height=1920, samples=26, exposure=0.14, look="AgX - Punchy", motion_blur=True, shutter=0.45)
+        ed.setup_render_gpu(engine="CYCLES", width=1080, height=1920, samples=24, exposure=0.14, look="AgX - Punchy", motion_blur=True, shutter=0.45)
+        bpy.context.scene.cycles.adaptive_threshold = 0.032
 
     ed.setup_hdri_world("kiara_interior_2k.exr", strength=0.34, rot_z_deg=35.0, bg_visible=False)
     comp = ed.setup_cinema_compositor(bloom_threshold=1.18, bloom_strength=0.34, bloom_size=0.60, chroma_disp=0.002)
@@ -1204,9 +1205,11 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
 
     for idx, f in enumerate(target_frames, 1):
-        update_scene_for_frame(f, st)
         prefix = "board" if is_board else "frame"
         out_file = out_dir / f"{prefix}_{f:03d}.png"
+        if (not is_board) and (not args.frames) and out_file.exists() and out_file.stat().st_size > 20000:
+            continue
+        update_scene_for_frame(f, st)
         bpy.context.scene.render.filepath = str(out_file)
         bpy.ops.render.render(write_still=True)
         print(f"[{args.mode}] {idx}/{len(target_frames)} -> {out_file.name}", flush=True)

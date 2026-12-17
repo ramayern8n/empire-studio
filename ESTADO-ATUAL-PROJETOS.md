@@ -127,3 +127,15 @@ Pranchas de conferência visual já salvas em `empire-studio-blender/renders/pla
 - **⏳ Pendente também para o `speed_tea_prank`:** voz do **Speed** (2 falas curtas: *"Nah bro! You can't prank me twice! It's EMPTY!"* e *"AAAHH! HOT! HOT! HOT!"* — ~35 créditos estimados). Brian (Geno, aprovada) tem 2 falas (~21 créditos). Escolher a voz do Speed **uma vez só** serve para o PLAYER 2 (4 falas) e para todos os remixes futuros dele.
 - **Gasto recente ElevenLabs:** `speed_balloon` = 33,3 créditos (só 4 SFX; sem voz). Cota é compartilhada com os jogos (30k/mês) — reaproveite `sfx/` e síntese NumPy antes de gerar.
 - **Regra fixa:** NUNCA gerar áudio pago no ElevenLabs sem checar saldo, rodar `estimate_only: true`, informar o custo exato em créditos e receber **"sim"** explícito do dono!
+
+
+---
+
+## 6. Sincronização GitHub · Drive · Mac (17/12/2026)
+
+- **GitHub `ramayern8n/empire-studio`** (hoje **público**): `main` = motor, skills (funny-remix, story-video e **sculta**, versão master de 16/12), docs, scripts de projeto; `studio-root` = este arquivo, `CLAUDE.md`, `AGENTS.md`, pipeline Blender leve e `ideias/`; `backup-copia-github-20261210` = trabalho da 2ª cópia (funny-dog-police).
+- **Jogos:** Mining Empire = GitHub privado `PietroBomm/MiningEmpire` (branch `codex/transferencia-20261216`) + Drive `RobloxProjetos/MiningEmpire/2026-12-16`; Studio Empire = Drive `RobloxProjetos/StudioEmpire/2026-12-16` (sem Git). Ambos têm `LEIA_PRIMEIRO_MAC.md`.
+- **Drive pessoal `Empire Studio Assets`:** todos os arquivos pesados dos vídeos (sets `.blend`, elenco, assets, renders, sfx, áudios pagos e mídia de `empire-studio/projects`, mapas). Em 17/12 foram copiados os que faltavam (3 sets do Speed, sfx, renders, projetos novos).
+- **Drive do estúdio (`G:`):** só `Videos finais` (e ganchos).
+- **Guia completo do Mac + prompt de retomada:** [`empire-studio-blender/docs/MAC-SETUP.md`](empire-studio-blender/docs/MAC-SETUP.md).
+- **Cópia "Empire Studio Astra"** (`Documents\Empire Studio Astra`, abertura do PLAYER 2 em outro agente) tinha trabalho ativo em 17/12 04:53 e remoto de push desativado: **não foi commitada**.

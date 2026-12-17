@@ -1,0 +1,29 @@
+# 5-Spoke Bank Vault Spinning Wheel (centered at 0,0,0, axle along Y so rot_y spins it cleanly!)
+axle = cyl(0.048, 0.14, segs=20) | rot(90, 0, 0) | move(0, 0.02, 0) | mat("Chrome", color=(0.84, 0.86, 0.90), metallic=0.96, roughness=0.14)
+cap = cyl(0.068, 0.045, segs=22) | rot(90, 0, 0) | move(0, -0.055, 0) | mat("Brass", color=(0.86, 0.68, 0.22), metallic=0.92, roughness=0.18)
+
+# 5 radial spokes + ergonomic grip knobs
+s1 = cyl(0.020, 0.26, segs=14) | move(0, -0.04, 0.13) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.96, roughness=0.14)
+s2 = cyl(0.020, 0.26, segs=14) | move(0, -0.04, 0.13) | rot(0, 72, 0) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.96, roughness=0.14)
+s3 = cyl(0.020, 0.26, segs=14) | move(0, -0.04, 0.13) | rot(0, 144, 0) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.96, roughness=0.14)
+s4 = cyl(0.020, 0.26, segs=14) | move(0, -0.04, 0.13) | rot(0, 216, 0) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.96, roughness=0.14)
+s5 = cyl(0.020, 0.26, segs=14) | move(0, -0.04, 0.13) | rot(0, 288, 0) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.96, roughness=0.14)
+
+# Heavy outer ring built from 10 smooth bevelled arc segments around r=0.23m
+r0 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r1 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 36, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r2 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 72, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r3 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 108, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r4 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 144, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r5 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 180, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r6 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 216, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r7 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 252, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r8 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 288, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+r9 = cyl(0.028, 0.16, segs=14) | rot(0, 90, 0) | move(0, -0.04, 0.23) | rot(0, 324, 0) | mat("VaultSteel", color=(0.38, 0.42, 0.48), metallic=0.92, roughness=0.20)
+
+# 5 outer yellow-rubber handle grips
+g1 = cyl(0.026, 0.075, segs=14) | rot(90, 0, 0) | move(0, -0.08, 0.25) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.1, roughness=0.42)
+g2 = cyl(0.026, 0.075, segs=14) | rot(90, 0, 0) | move(0, -0.08, 0.25) | rot(0, 72, 0) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.1, roughness=0.42)
+g3 = cyl(0.026, 0.075, segs=14) | rot(90, 0, 0) | move(0, -0.08, 0.25) | rot(0, 144, 0) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.1, roughness=0.42)
+g4 = cyl(0.026, 0.075, segs=14) | rot(90, 0, 0) | move(0, -0.08, 0.25) | rot(0, 216, 0) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.1, roughness=0.42)
+g5 = cyl(0.026, 0.075, segs=14) | rot(90, 0, 0) | move(0, -0.08, 0.25) | rot(0, 288, 0) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.1, roughness=0.42)

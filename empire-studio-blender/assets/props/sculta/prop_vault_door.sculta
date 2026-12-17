@@ -1,0 +1,39 @@
+# Heavy-Duty 10-Ton Titanium Bank Vault Door (pivot at left hinge x=0, y=0, z=0; width=1.12m X, height=2.24m Z)
+slab = box(1.12, 0.22, 2.24) | bevel(all, 0.018) | move(0.56, 0, 1.12) | mat("VaultSteel", color=(0.30, 0.33, 0.37), metallic=0.88, roughness=0.30)
+armor_f = box(0.96, 0.04, 2.04) | bevel(all, 0.012) | move(0.56, -0.12, 1.12) | mat("DarkSteel", color=(0.18, 0.20, 0.23), metallic=0.86, roughness=0.36)
+armor_b = box(0.96, 0.04, 2.04) | bevel(all, 0.012) | move(0.56, 0.12, 1.12) | mat("DarkSteel", color=(0.18, 0.20, 0.23), metallic=0.86, roughness=0.36)
+
+# Outer steel reinforcement ribs (top, bottom, center bands)
+rib_top = box(1.06, 0.27, 0.14) | bevel(all, 0.010) | move(0.56, 0, 2.12) | mat("BrushedSteel", color=(0.48, 0.51, 0.56), metallic=0.92, roughness=0.22)
+rib_bot = box(1.06, 0.27, 0.14) | bevel(all, 0.010) | move(0.56, 0, 0.12) | mat("BrushedSteel", color=(0.48, 0.51, 0.56), metallic=0.92, roughness=0.22)
+
+# Hazard yellow steel bumper plates (top & bottom accents, both faces)
+haz_top_f = box(0.92, 0.025, 0.16) | bevel(all, 0.005) | move(0.56, -0.142, 1.88) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.15, roughness=0.32)
+haz_bot_f = box(0.92, 0.025, 0.12) | bevel(all, 0.005) | move(0.56, -0.142, 0.34) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.15, roughness=0.32)
+haz_top_b = box(0.92, 0.025, 0.16) | bevel(all, 0.005) | move(0.56, 0.142, 1.88) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.15, roughness=0.32)
+haz_bot_b = box(0.92, 0.025, 0.12) | bevel(all, 0.005) | move(0.56, 0.142, 0.34) | mat("HazardYellow", color=(0.94, 0.72, 0.04), metallic=0.15, roughness=0.32)
+
+# Massive industrial hinges on left side (x=0)
+hinge_t = cyl(0.065, 0.34, segs=20) | move(0.0, 0, 1.82) | mat("BrushedSteel", color=(0.50, 0.53, 0.58), metallic=0.92, roughness=0.22)
+hinge_m = cyl(0.065, 0.34, segs=20) | move(0.0, 0, 1.12) | mat("BrushedSteel", color=(0.50, 0.53, 0.58), metallic=0.92, roughness=0.22)
+hinge_b = cyl(0.065, 0.34, segs=20) | move(0.0, 0, 0.42) | mat("BrushedSteel", color=(0.50, 0.53, 0.58), metallic=0.92, roughness=0.22)
+
+# 4 giant chrome locking bolts protruding from right edge (x=1.12)
+bolt1 = cyl(0.036, 0.16, segs=18) | rot(0, 90, 0) | move(1.16, 0, 1.72) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.98, roughness=0.12)
+bolt2 = cyl(0.036, 0.16, segs=18) | rot(0, 90, 0) | move(1.16, 0, 1.32) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.98, roughness=0.12)
+bolt3 = cyl(0.036, 0.16, segs=18) | rot(0, 90, 0) | move(1.16, 0, 0.92) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.98, roughness=0.12)
+bolt4 = cyl(0.036, 0.16, segs=18) | rot(0, 90, 0) | move(1.16, 0, 0.52) | mat("Chrome", color=(0.82, 0.85, 0.90), metallic=0.98, roughness=0.12)
+
+# Center gear hub boss (front -Y and back +Y) + glowing red LOCKED status LED!
+hub_f = cyl(0.11, 0.08, segs=24) | rot(90, 0, 0) | move(0.60, -0.15, 1.12) | mat("Brass", color=(0.84, 0.65, 0.22), metallic=0.90, roughness=0.20)
+hub_b = cyl(0.11, 0.08, segs=24) | rot(90, 0, 0) | move(0.60, 0.15, 1.12) | mat("Brass", color=(0.84, 0.65, 0.22), metallic=0.90, roughness=0.20)
+led_box_f = box(0.24, 0.03, 0.08) | bevel(all, 0.005) | move(0.60, -0.152, 1.56) | mat("DarkSteel", color=(0.12, 0.13, 0.15), metallic=0.6, roughness=0.40)
+led_f = box(0.18, 0.015, 0.04) | move(0.60, -0.166, 1.56) | mat("LedGlowRed", color=(1.0, 0.10, 0.04), metallic=0.0, roughness=0.15)
+led_box_b = box(0.24, 0.03, 0.08) | bevel(all, 0.005) | move(0.60, 0.152, 1.56) | mat("DarkSteel", color=(0.12, 0.13, 0.15), metallic=0.6, roughness=0.40)
+led_b = box(0.18, 0.015, 0.04) | move(0.60, 0.166, 1.56) | mat("LedGlowRed", color=(1.0, 0.10, 0.04), metallic=0.0, roughness=0.15)
+
+# Corner rivets (front face)
+riv1 = cyl(0.022, 0.03, segs=12) | rot(90, 0, 0) | move(0.14, -0.145, 2.04) | mat("Chrome", color=(0.78, 0.80, 0.84), metallic=0.95, roughness=0.18)
+riv2 = cyl(0.022, 0.03, segs=12) | rot(90, 0, 0) | move(0.98, -0.145, 2.04) | mat("Chrome", color=(0.78, 0.80, 0.84), metallic=0.95, roughness=0.18)
+riv3 = cyl(0.022, 0.03, segs=12) | rot(90, 0, 0) | move(0.14, -0.145, 0.20) | mat("Chrome", color=(0.78, 0.80, 0.84), metallic=0.95, roughness=0.18)
+riv4 = cyl(0.022, 0.03, segs=12) | rot(90, 0, 0) | move(0.98, -0.145, 0.20) | mat("Chrome", color=(0.78, 0.80, 0.84), metallic=0.95, roughness=0.18)

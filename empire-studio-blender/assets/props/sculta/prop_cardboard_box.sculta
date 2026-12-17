@@ -1,0 +1,8 @@
+# Realistic Taped Cardboard Shipping Box (0.48 x 0.38 x 0.34m, base at z=0)
+body = box(0.48, 0.38, 0.33) | bevel(all, 0.008) | move(0, 0, 0.165) | mat("Cardboard", color=(0.58, 0.42, 0.26), metallic=0.0, roughness=0.86)
+flap_l = box(0.47, 0.182, 0.012) | bevel(all, 0.003) | move(0, -0.094, 0.334) | mat("CardboardLight", color=(0.62, 0.46, 0.29), metallic=0.0, roughness=0.84)
+flap_r = box(0.47, 0.182, 0.012) | bevel(all, 0.003) | move(0, 0.094, 0.334) | mat("CardboardLight", color=(0.62, 0.46, 0.29), metallic=0.0, roughness=0.84)
+tape_top = box(0.485, 0.055, 0.006) | move(0, 0, 0.342) | mat("PackingTape", color=(0.76, 0.62, 0.40), metallic=0.0, roughness=0.32)
+tape_l = box(0.008, 0.055, 0.09) | move(-0.242, 0, 0.295) | mat("PackingTape", color=(0.76, 0.62, 0.40), metallic=0.0, roughness=0.32)
+tape_r = box(0.008, 0.055, 0.09) | move(0.242, 0, 0.295) | mat("PackingTape", color=(0.76, 0.62, 0.40), metallic=0.0, roughness=0.32)
+label = box(0.14, 0.006, 0.09) | move(0.10, -0.192, 0.20) | mat("ShippingLabel", color=(0.92, 0.91, 0.88), metallic=0.0, roughness=0.65)

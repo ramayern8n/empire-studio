@@ -221,8 +221,8 @@ def build_mix():
         ("brian", AUDIO_DIR / "vo_brian_tradition.wav", 0.30, 1.08, 0.12, 1.02),
         ("speed", AUDIO_DIR / "vo_speed_empty.wav",     3.74, 1.18, -0.05, 1.12),
         ("speed", AUDIO_DIR / "vo_speed_hot.wav",       9.62, 1.24, 0.0,  1.05),
-        ("brian", AUDIO_DIR / "vo_brian_wrongpot.wav", 12.78, 1.10, 0.10, 1.12),
-        ("speed", AUDIO_DIR / "vo_speed_bark.wav",     14.78, 1.18, 0.0,  1.15),
+        ("brian", AUDIO_DIR / "vo_brian_wrongpot.wav", 12.62, 1.10, 0.10, 1.12),
+        ("speed", AUDIO_DIR / "vo_speed_bark.wav",     14.60, 1.18, 0.0,  1.15),
     ]
     for who, vpath, t_on, gain, pan, tempo in voice_cues:
         if not vpath.exists():
