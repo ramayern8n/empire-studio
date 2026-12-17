@@ -1,0 +1,31 @@
+# Adopt Me Dream Pet: Classic Unicorn (Facing -Y, Z-up, ~0.78m tall)
+# Snowy-white Adopt Me Unicorn with shiny golden horn, pastel rainbow mane & tail, glossy big eyes & pink hooves!
+
+body = sphere(0.22) | scale(0.98, 1.38, 0.94) | move(0, 0.04, 0.34) | mat("UniWhite", color=(0.97, 0.97, 0.99), roughness=0.38)
+neck = cyl(0.115, 0.28, segs=18, at=(0, -0.18, 0.50), rot=(26, 0, 0)) | mat("UniWhite", color=(0.97, 0.97, 0.99), roughness=0.38)
+head = sphere(0.19) | scale(0.98, 1.16, 0.95) | move(0, -0.28, 0.66) | mat("UniWhite", color=(0.97, 0.97, 0.99), roughness=0.36)
+snout = box(0.18, 0.20, 0.14, at=(0, -0.45, 0.61)) | bevel(all, 0.055, 2) | mat("UniPinkPale", color=(0.98, 0.88, 0.92), roughness=0.40)
+
+# Shiny golden unicorn horn!
+horn = cone(0.044, 0.006, 0.28, at=(0, -0.35, 0.87), rot=(24, 0, 0)) | mat("UniGold", color=(1.0, 0.80, 0.20), roughness=0.18, metallic=0.82)
+
+# Big glossy dark eyes with sparkle dots & cute pointed ears
+eyes = sphere(0.045) | scale(0.95, 0.62, 1.08) | move(-0.105, -0.425, 0.68) | mirror(x) | mat("UniInk", color=(0.06, 0.05, 0.08), roughness=0.08)
+eye_spark = sphere(0.015) | move(-0.112, -0.452, 0.70) | mirror(x) | mat("SparkWhite", color=(1.0, 1.0, 1.0), roughness=0.05, emissive=(0.9, 0.9, 0.9))
+ears = cone(0.056, 0.010, 0.16, at=(-0.125, -0.22, 0.82), rot=(-10, -22, 0)) | mirror(x) | mat("UniWhite", color=(0.97, 0.97, 0.99), roughness=0.38)
+
+# Pastel rainbow mane tufts down the crest of the neck!
+mane_1 = sphere(0.082) | scale(0.85, 1.15, 1.05) | move(0, -0.20, 0.80) | mat("UniPink", color=(0.98, 0.44, 0.72), roughness=0.42)
+mane_2 = sphere(0.082) | scale(0.85, 1.15, 1.05) | move(0, -0.12, 0.68) | mat("UniYellow", color=(1.0, 0.88, 0.34), roughness=0.42)
+mane_3 = sphere(0.082) | scale(0.85, 1.15, 1.05) | move(0, -0.06, 0.54) | mat("UniCyan", color=(0.40, 0.88, 0.98), roughness=0.42)
+
+# Sleek white legs & glossy pastel-pink hooves
+legs_f = cyl(0.056, 0.28, segs=16, at=(-0.12, -0.14, 0.16)) | mirror(x) | mat("UniWhite", color=(0.97, 0.97, 0.99), roughness=0.38)
+legs_b = cyl(0.060, 0.28, segs=16, at=(-0.13, 0.18, 0.16)) | mirror(x) | mat("UniWhite", color=(0.97, 0.97, 0.99), roughness=0.38)
+hooves_f = cyl(0.060, 0.08, segs=16, at=(-0.12, -0.14, 0.04)) | mirror(x) | mat("UniPink", color=(0.96, 0.54, 0.76), roughness=0.28)
+hooves_b = cyl(0.064, 0.08, segs=16, at=(-0.13, 0.18, 0.04)) | mirror(x) | mat("UniPink", color=(0.96, 0.54, 0.76), roughness=0.28)
+
+# Flowing pastel rainbow tail!
+tail_1 = tube([(0, 0.30, 0.36), (0, 0.46, 0.32), (0, 0.54, 0.16)], r=0.052) | mat("UniPink", color=(0.98, 0.44, 0.72), roughness=0.42)
+tail_2 = tube([(-0.04, 0.30, 0.34), (-0.06, 0.45, 0.28), (-0.06, 0.52, 0.14)], r=0.044) | mat("UniCyan", color=(0.40, 0.88, 0.98), roughness=0.42)
+tail_3 = tube([(0.04, 0.30, 0.34), (0.06, 0.45, 0.28), (0.06, 0.52, 0.14)], r=0.044) | mat("UniYellow", color=(1.0, 0.88, 0.34), roughness=0.42)

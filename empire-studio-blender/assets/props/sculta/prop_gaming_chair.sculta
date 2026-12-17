@@ -1,0 +1,32 @@
+# Racing Gaming Chair (Red & Black — IShowSpeed Streaming Room & Reusable Bedroom Prop)
+# Note: in Sculta, rot() rotates around origin, so create at origin -> rot() -> move(x,y,z)!
+hub = cyl(0.055, 0.08, segs=18) | move(0, 0, 0.10) | mat("MatteBlack", color=(0.07, 0.07, 0.08), metallic=0.45, roughness=0.40)
+piston = cyl(0.028, 0.30, segs=16) | move(0, 0, 0.25) | mat("Chrome", color=(0.78, 0.80, 0.84), metallic=0.92, roughness=0.18)
+leg1 = box(0.56, 0.044, 0.032) | bevel(all, 0.006) | move(0, 0, 0.082) | mat("MatteBlack", color=(0.07, 0.07, 0.08), metallic=0.45, roughness=0.40)
+leg2 = box(0.56, 0.044, 0.032) | bevel(all, 0.006) | rot(0, 0, 60) | move(0, 0, 0.082) | mat("MatteBlack", color=(0.07, 0.07, 0.08), metallic=0.45, roughness=0.40)
+leg3 = box(0.56, 0.044, 0.032) | bevel(all, 0.006) | rot(0, 0, 120) | move(0, 0, 0.082) | mat("MatteBlack", color=(0.07, 0.07, 0.08), metallic=0.45, roughness=0.40)
+w1 = cyl(0.032, 0.036, segs=14) | rot(90, 0, 0) | move(0.26, 0.0, 0.032) | mat("RedAccent", color=(0.76, 0.06, 0.06), metallic=0.0, roughness=0.38)
+w2 = cyl(0.032, 0.036, segs=14) | rot(90, 0, 0) | move(-0.26, 0.0, 0.032) | mat("RedAccent", color=(0.76, 0.06, 0.06), metallic=0.0, roughness=0.38)
+w3 = cyl(0.032, 0.036, segs=14) | rot(90, 0, 60) | move(0.13, 0.225, 0.032) | mat("RedAccent", color=(0.76, 0.06, 0.06), metallic=0.0, roughness=0.38)
+w4 = cyl(0.032, 0.036, segs=14) | rot(90, 0, 60) | move(-0.13, -0.225, 0.032) | mat("RedAccent", color=(0.76, 0.06, 0.06), metallic=0.0, roughness=0.38)
+w5 = cyl(0.032, 0.036, segs=14) | rot(90, 0, 120) | move(-0.13, 0.225, 0.032) | mat("RedAccent", color=(0.76, 0.06, 0.06), metallic=0.0, roughness=0.38)
+w6 = cyl(0.032, 0.036, segs=14) | rot(90, 0, 120) | move(0.13, -0.225, 0.032) | mat("RedAccent", color=(0.76, 0.06, 0.06), metallic=0.0, roughness=0.38)
+
+# Contoured bucket seat + side bolsters
+seat_core = box(0.46, 0.50, 0.095) | bevel(all, 0.022) | move(0, 0, 0.44) | mat("RacingRed", color=(0.72, 0.05, 0.06), metallic=0.0, roughness=0.42)
+seat_bolster_l = box(0.085, 0.48, 0.13) | bevel(all, 0.018) | rot(0, -14, 0) | move(-0.24, 0.0, 0.465) | mat("LeatherBlack", color=(0.06, 0.06, 0.07), metallic=0.0, roughness=0.45)
+seat_bolster_r = box(0.085, 0.48, 0.13) | bevel(all, 0.018) | rot(0, 14, 0) | move(0.24, 0.0, 0.465) | mat("LeatherBlack", color=(0.06, 0.06, 0.07), metallic=0.0, roughness=0.45)
+
+# Tall racing backrest + winged shoulder bolsters + gold stripe
+back_main = box(0.44, 0.095, 0.78) | bevel(all, 0.024) | rot(-7, 0, 0) | move(0, -0.24, 0.87) | mat("RacingRed", color=(0.72, 0.05, 0.06), metallic=0.0, roughness=0.42)
+back_wing_l = box(0.09, 0.13, 0.72) | bevel(all, 0.018) | rot(-7, 0, 16) | move(-0.23, -0.20, 0.86) | mat("LeatherBlack", color=(0.06, 0.06, 0.07), metallic=0.0, roughness=0.45)
+back_wing_r = box(0.09, 0.13, 0.72) | bevel(all, 0.018) | rot(-7, 0, -16) | move(0.23, -0.20, 0.86) | mat("LeatherBlack", color=(0.06, 0.06, 0.07), metallic=0.0, roughness=0.45)
+back_stripe = box(0.09, 0.105, 0.54) | bevel(all, 0.010) | rot(-7, 0, 0) | move(0, -0.236, 0.86) | mat("GoldTrim", color=(0.88, 0.68, 0.12), metallic=0.25, roughness=0.35)
+headrest = box(0.26, 0.08, 0.14) | bevel(all, 0.020) | rot(-7, 0, 0) | move(0, -0.20, 1.18) | mat("LeatherBlack", color=(0.06, 0.06, 0.07), metallic=0.0, roughness=0.45)
+lumbar = box(0.32, 0.075, 0.15) | bevel(all, 0.018) | move(0, -0.16, 0.60) | mat("LeatherBlack", color=(0.06, 0.06, 0.07), metallic=0.0, roughness=0.45)
+
+# T-shaped gaming armrests
+arm_post_l = box(0.045, 0.055, 0.22) | move(-0.29, -0.02, 0.55) | mat("MatteBlack", color=(0.07, 0.07, 0.08), metallic=0.4, roughness=0.42)
+arm_post_r = box(0.045, 0.055, 0.22) | move(0.29, -0.02, 0.55) | mat("MatteBlack", color=(0.07, 0.07, 0.08), metallic=0.4, roughness=0.42)
+arm_pad_l = box(0.085, 0.28, 0.036) | bevel(all, 0.010) | move(-0.29, 0.0, 0.67) | mat("LeatherBlack", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.50)
+arm_pad_r = box(0.085, 0.28, 0.036) | bevel(all, 0.010) | move(0.29, 0.0, 0.67) | mat("LeatherBlack", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.50)

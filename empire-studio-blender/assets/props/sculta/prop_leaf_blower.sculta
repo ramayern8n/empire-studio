@@ -1,0 +1,36 @@
+# Heavy-Duty Red & Black Turbo Electric Leaf Blower (nozzle points +Y, origin near grip!)
+# Main turbine snail housing
+motor_drum = cyl(0.115, 0.135, segs=28) | rot(0, 90, 0) | move(0, 0.0, 0.145) | mat("BlowerRed", color=(0.86, 0.08, 0.07), metallic=0.08, roughness=0.28)
+motor_body = box(0.145, 0.24, 0.175) | bevel(all, 0.022) | move(0, -0.02, 0.150) | mat("BlowerRed", color=(0.86, 0.08, 0.07), metallic=0.08, roughness=0.28)
+
+# Side intake grilles
+intake_l = cyl(0.088, 0.028, segs=24) | rot(0, 90, 0) | move(-0.078, 0.0, 0.145) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.12, roughness=0.45)
+intake_r = cyl(0.088, 0.028, segs=24) | rot(0, 90, 0) | move(0.078, 0.0, 0.145) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.12, roughness=0.45)
+hub_l = cyl(0.032, 0.036, segs=18) | rot(0, 90, 0) | move(-0.082, 0.0, 0.145) | mat("DarkSteel", color=(0.24, 0.26, 0.28), metallic=0.82, roughness=0.25)
+hub_r = cyl(0.032, 0.036, segs=18) | rot(0, 90, 0) | move(0.082, 0.0, 0.145) | mat("DarkSteel", color=(0.24, 0.26, 0.28), metallic=0.82, roughness=0.25)
+
+# Rear heavy-duty lithium battery pack
+battery = box(0.125, 0.13, 0.125) | bevel(all, 0.012) | move(0, -0.175, 0.130) | mat("BlackPlastic", color=(0.07, 0.07, 0.08), metallic=0.10, roughness=0.44)
+batt_stripe = box(0.130, 0.09, 0.022) | move(0, -0.175, 0.165) | mat("WarnYellow", color=(0.95, 0.76, 0.05), metallic=0.05, roughness=0.32)
+
+# Top carry / trigger handle
+h_front = box(0.040, 0.042, 0.105) | bevel(all, 0.008) | move(0, 0.055, 0.275) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.46)
+h_rear = box(0.040, 0.042, 0.105) | bevel(all, 0.008) | move(0, -0.115, 0.275) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.46)
+h_grip = box(0.044, 0.225, 0.040) | bevel(all, 0.010) | move(0, -0.030, 0.315) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.46)
+trigger = box(0.022, 0.045, 0.035) | rot(-20, 0, 0) | move(0, 0.015, 0.280) | mat("LedGlowRed", color=(1.0, 0.12, 0.05), metallic=0.0, roughness=0.18)
+
+# Side Glowing MAX TURBO dials (both sides so always visible!)
+max_bezel_r = cyl(0.044, 0.022, segs=22) | rot(0, 90, 0) | move(0.082, -0.065, 0.205) | mat("DarkSteel", color=(0.20, 0.22, 0.25), metallic=0.82, roughness=0.25)
+max_glow_r = cyl(0.035, 0.026, segs=22) | rot(0, 90, 0) | move(0.085, -0.065, 0.205) | mat("LedGlowRed", color=(1.0, 0.10, 0.04), metallic=0.0, roughness=0.14)
+max_bezel_l = cyl(0.044, 0.022, segs=22) | rot(0, 90, 0) | move(-0.082, -0.065, 0.205) | mat("DarkSteel", color=(0.20, 0.22, 0.25), metallic=0.82, roughness=0.25)
+max_glow_l = cyl(0.035, 0.026, segs=22) | rot(0, 90, 0) | move(-0.085, -0.065, 0.205) | mat("LedGlowRed", color=(1.0, 0.10, 0.04), metallic=0.0, roughness=0.14)
+
+# Tapered turbo blower barrel & flared nozzle pointing along +Y (revolve around Z then rotate -90 X -> +Y!)
+barrel_collar = cyl(0.072, 0.11, segs=26) | rot(-90, 0, 0) | move(0, 0.135, 0.135) | mat("BlowerRed", color=(0.86, 0.08, 0.07), metallic=0.08, roughness=0.28)
+barrel_main = revolve([
+    (0.0, 0.0), (0.064, 0.0), (0.056, 0.24), (0.048, 0.42), (0.0, 0.42)
+], segs=28) | rot(-90, 0, 0) | move(0, 0.18, 0.135) | mat("BlackPlastic", color=(0.07, 0.07, 0.08), metallic=0.12, roughness=0.38)
+nozzle_ring = cyl(0.054, 0.036, segs=28) | rot(-90, 0, 0) | move(0, 0.57, 0.135) | mat("WarnYellow", color=(0.96, 0.78, 0.05), metallic=0.05, roughness=0.28)
+nozzle_tip = revolve([
+    (0.0, 0.0), (0.050, 0.0), (0.044, 0.095), (0.040, 0.105), (0.032, 0.105), (0.032, 0.025), (0.0, 0.025)
+], segs=28) | rot(-90, 0, 0) | move(0, 0.585, 0.135) | mat("DarkSteel", color=(0.18, 0.20, 0.24), metallic=0.78, roughness=0.24)

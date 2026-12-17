@@ -1,0 +1,33 @@
+# DOORS: The Figure (100% Faithful to User Reference Photo #2 of Batch 2! Facing -Y, Z-up, ~2.25m tall)
+# Terrifyingly lean dark-crimson fleshy humanoid with HUGE circular toothy lamprey mouth,
+# exposed ivory ribcage across chest, and extra-long gangly drooping arms with 3-clawed hands!
+
+# Lean fleshy crimson stomping legs & splayed clawed feet
+feet = box(0.24, 0.30, 0.12, at=(-0.22, -0.04, 0.06)) | bevel(all, 0.04, 2) | mirror(x) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.46)
+shins = tube([(-0.22, 0.0, 0.10), (-0.20, 0.03, 0.56)], r=0.072) | mirror(x) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.46)
+thighs = tube([(-0.20, 0.03, 0.56), (-0.14, 0.0, 1.08)], r=0.082) | mirror(x) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.46)
+
+# Lean gaunt fleshy waist & upper torso
+pelvis = sphere(0.18) | scale(1.15, 0.88, 0.90) | move(0, 0.0, 1.12) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.46)
+waist = cyl(0.135, 0.42, segs=16, at=(0, 0.0, 1.36)) | mat("FigureDark", color=(0.34, 0.10, 0.095), roughness=0.52)
+chest = sphere(0.23) | scale(1.16, 0.88, 1.12) | move(0, -0.02, 1.66) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.46)
+
+# Signature EXPOSED IVORY RIBCAGE wrapping around the upper chest (matching Photo #2!)
+rib_1 = tube([(-0.24, 0.04, 1.78), (-0.22, -0.18, 1.74), (-0.06, -0.23, 1.72)], r=0.026) | mirror(x) | mat("FigureBone", color=(0.86, 0.74, 0.68), roughness=0.42)
+rib_2 = tube([(-0.23, 0.04, 1.66), (-0.22, -0.19, 1.63), (-0.05, -0.23, 1.61)], r=0.025) | mirror(x) | mat("FigureBone", color=(0.86, 0.74, 0.68), roughness=0.42)
+rib_3 = tube([(-0.20, 0.03, 1.54), (-0.19, -0.18, 1.51), (-0.05, -0.21, 1.50)], r=0.024) | mirror(x) | mat("FigureBone", color=(0.86, 0.74, 0.68), roughness=0.42)
+collar_bone = tube([(-0.22, 0.02, 1.88), (-0.14, -0.15, 1.86), (0.0, -0.18, 1.84), (0.14, -0.15, 1.86), (0.22, 0.02, 1.88)], r=0.026) | mat("FigureBone", color=(0.86, 0.74, 0.68), roughness=0.42)
+
+# EXTRA-LONG gangly drooping arms reaching down near knee/ankle level with 3-clawed hands!
+arms_long = tube([(-0.24, -0.02, 1.74), (-0.56, -0.06, 1.48), (-0.82, -0.14, 1.06), (-0.90, -0.22, 0.56)], r=0.064) | mirror(x) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.46)
+hands = sphere(0.088) | scale(0.95, 1.10, 1.05) | move(-0.90, -0.23, 0.48) | mirror(x) | mat("FigureDark", color=(0.34, 0.10, 0.095), roughness=0.48)
+claw_1 = tube([(-0.88, -0.24, 0.46), (-0.80, -0.34, 0.34)], r=0.026) | mirror(x) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.44)
+claw_2 = tube([(-0.92, -0.24, 0.46), (-0.94, -0.36, 0.32)], r=0.026) | mirror(x) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.44)
+claw_3 = tube([(-0.95, -0.22, 0.46), (-1.04, -0.28, 0.36)], r=0.024) | mirror(x) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.44)
+
+# Iconic Blind Circular Lamprey Head with HUGE hollow jaw rim & ring of sharp cream teeth!
+neck = cyl(0.095, 0.18, segs=14, at=(0, -0.04, 1.90), rot=(12, 0, 0)) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.46)
+head_back = sphere(0.24) | scale(1.06, 1.02, 1.08) | move(0, -0.04, 2.08) | mat("FigureFlesh", color=(0.44, 0.14, 0.13), roughness=0.44)
+mouth_rim = torus(0.195, 0.064, at=(0, -0.21, 2.08), rot=(90, 0, 0)) | mat("FigureFlesh", color=(0.48, 0.15, 0.14), roughness=0.40)
+mouth_cavity = sphere(0.175) | scale(1.0, 0.55, 1.0) | move(0, -0.20, 2.08) | mat("FigureVoid", color=(0.05, 0.012, 0.012), roughness=0.90)
+teeth_ring = cone(0.032, 0.004, 0.125, at=(0.155, 0.0, 0.0), rot=(0, -90, 0)) | radial(14, axis=y) | move(0, -0.262, 2.08) | mat("FigureBone", color=(0.96, 0.90, 0.80), roughness=0.24)

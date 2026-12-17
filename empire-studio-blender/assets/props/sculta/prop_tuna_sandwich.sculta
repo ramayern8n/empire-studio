@@ -1,0 +1,7 @@
+# Heroic Triangular Tuna Sandwich (Block 8: Erik's Unpredictable CRIT Attack!)
+bread_bot = box(0.14, 0.14, 0.018, at=(0, 0, 0.009)) | bevel(all, 0.004, 1) | mat("BreadCrust", color=(0.82, 0.62, 0.34), metallic=0.0, roughness=0.72)
+lettuce = box(0.135, 0.135, 0.010, at=(0, 0, 0.023)) | bevel(all, 0.003, 1) | mat("Lettuce", color=(0.24, 0.68, 0.20), metallic=0.0, roughness=0.52)
+tuna = box(0.125, 0.125, 0.020, at=(0, 0, 0.036)) | bevel(all, 0.006, 1) | mat("TunaFill", color=(0.86, 0.70, 0.64), metallic=0.0, roughness=0.60)
+bread_top = box(0.14, 0.14, 0.018, at=(0, 0, 0.055)) | bevel(all, 0.004, 1) | mat("BreadTop", color=(0.85, 0.65, 0.36), metallic=0.0, roughness=0.72)
+pick = cyl(0.004, 0.055, segs=10, at=(0, 0, 0.072)) | mat("Toothpick", color=(0.88, 0.78, 0.56), metallic=0.0, roughness=0.65)
+olive = sphere(0.012, at=(0, 0, 0.095)) | mat("Olive", color=(0.35, 0.52, 0.14), metallic=0.0, roughness=0.30)

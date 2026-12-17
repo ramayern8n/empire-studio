@@ -1,0 +1,44 @@
+# Adopt Me Iconic Legendary Pet: Frost Dragon (100% Faithful to User Reference Photos #11 & #12! Facing -Y, Z-up, ~0.80m tall)
+# Plump icy pale-blue/white dragon, huge scalloped frost-blue bat wings, curved pastel-blue ram horns,
+# glowing icy-cyan eyes, crystal spikes along head & spine, and chunky Adopt Me paws!
+
+body = sphere(0.25) | scale(1.04, 1.38, 0.94) | move(0, 0.04, 0.31) | mat("FrostPale", color=(0.76, 0.92, 0.98), roughness=0.36)
+belly = sphere(0.20) | scale(0.90, 1.18, 0.72) | move(0, 0.02, 0.24) | mat("FrostBelly", color=(0.50, 0.74, 0.94), roughness=0.38)
+
+# Sculpted cute blocky-rounded Adopt Me dragon head & snout
+head = sphere(0.23) | scale(1.06, 1.06, 0.96) | move(0, -0.26, 0.56) | mat("FrostPale", color=(0.76, 0.92, 0.98), roughness=0.34)
+snout = box(0.24, 0.22, 0.16, at=(0, -0.47, 0.50)) | bevel(all, 0.055, 2) | mat("FrostPale", color=(0.76, 0.92, 0.98), roughness=0.34)
+nostrils = sphere(0.024) | move(-0.058, -0.575, 0.52) | mirror(x) | mat("FrostBlue", color=(0.36, 0.62, 0.88), roughness=0.30)
+
+# Glowing icy-cyan Adopt Me Frost Dragon eyes!
+eyes_glow = sphere(0.054) | scale(0.92, 0.65, 1.10) | move(-0.125, -0.425, 0.60) | mirror(x) | mat("FrostEyeGlow", color=(0.24, 0.88, 1.0), roughness=0.08, emissive=(0.24, 0.88, 1.0))
+eyes_spark = sphere(0.018) | move(-0.118, -0.458, 0.625) | mirror(x) | mat("FrostWhite", color=(0.98, 0.99, 1.0), roughness=0.10, emissive=(0.95, 0.98, 1.0))
+
+# Iconic curved pastel-blue ram horns sweeping up & outward (matching Photos #11 & #12!)
+horns = tube([(-0.11, -0.22, 0.72), (-0.22, -0.18, 0.88), (-0.30, -0.10, 0.84), (-0.28, -0.04, 0.70)], r=0.048) | mirror(x) | mat("FrostBlue", color=(0.48, 0.72, 0.95), roughness=0.28)
+horn_tip = cone(0.042, 0.010, 0.10, at=(-0.27, -0.02, 0.66), rot=(145, 0, 0)) | mirror(x) | mat("FrostBlue", color=(0.48, 0.72, 0.95), roughness=0.28)
+
+# Ice-crystal crest spikes along crown, spine & tail!
+crest_1 = cone(0.042, 0.006, 0.13, at=(0, -0.26, 0.82), rot=(-12, 0, 0)) | mat("FrostBlue", color=(0.44, 0.70, 0.94), roughness=0.24)
+crest_2 = cone(0.038, 0.006, 0.12, at=(0, -0.14, 0.78), rot=(-28, 0, 0)) | mat("FrostBlue", color=(0.44, 0.70, 0.94), roughness=0.24)
+spine_spikes = cone(0.036, 0.006, 0.11, at=(0, 0.02, 0.56), rot=(-20, 0, 0)) | array(4, (0, 0.12, -0.03)) | mat("FrostBlue", color=(0.44, 0.70, 0.94), roughness=0.24)
+
+# Chunky Adopt Me dragon legs & rounded paws
+legs_f = cyl(0.072, 0.21, segs=18, at=(-0.14, -0.14, 0.11)) | mirror(x) | mat("FrostPale", color=(0.76, 0.92, 0.98), roughness=0.36)
+legs_b = cyl(0.076, 0.21, segs=18, at=(-0.15, 0.18, 0.11)) | mirror(x) | mat("FrostPale", color=(0.76, 0.92, 0.98), roughness=0.36)
+paws_f = sphere(0.078) | scale(1.02, 1.25, 0.68) | move(-0.14, -0.17, 0.05) | mirror(x) | mat("FrostPale", color=(0.72, 0.88, 0.96), roughness=0.36)
+paws_b = sphere(0.082) | scale(1.02, 1.25, 0.68) | move(-0.15, 0.16, 0.05) | mirror(x) | mat("FrostPale", color=(0.72, 0.88, 0.96), roughness=0.36)
+
+# HUGE dramatic scalloped icy-blue Frost Dragon bat wings with frosty bone ribs!
+wing_frame_u = tube([(-0.16, 0.04, 0.42), (-0.44, 0.12, 0.76), (-0.82, 0.20, 0.68), (-0.88, 0.22, 0.34)], r=0.028) | mirror(x) | mat("FrostWhite", color=(0.86, 0.96, 1.0), roughness=0.28)
+wing_finger1 = tube([(-0.44, 0.12, 0.76), (-0.68, 0.18, 0.32)], r=0.020) | mirror(x) | mat("FrostWhite", color=(0.86, 0.96, 1.0), roughness=0.28)
+wing_finger2 = tube([(-0.44, 0.12, 0.76), (-0.46, 0.14, 0.28)], r=0.020) | mirror(x) | mat("FrostWhite", color=(0.86, 0.96, 1.0), roughness=0.28)
+wing_web = extrude2d([
+    (-0.16, 0.42), (-0.44, 0.76), (-0.82, 0.68),
+    (-0.88, 0.34), (-0.76, 0.44), (-0.68, 0.32),
+    (-0.56, 0.40), (-0.46, 0.28), (-0.32, 0.36), (-0.18, 0.26)
+], -0.015, 0.015) | rot(90, 0, 14) | move(0.0, 0.12, 0.0) | mirror(x) | mat("FrostWing", color=(0.46, 0.76, 0.98), roughness=0.22)
+
+# Curving tail with icy diamond blade tip
+tail = tube([(0, 0.32, 0.28), (0, 0.52, 0.32), (0, 0.68, 0.46)], r=0.048) | mat("FrostPale", color=(0.76, 0.92, 0.98), roughness=0.36)
+tail_tip = cone(0.088, 0.008, 0.18, at=(0, 0.73, 0.53), rot=(-45, 0, 0)) | mat("FrostBlue", color=(0.44, 0.70, 0.94), roughness=0.24)

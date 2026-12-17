@@ -1,0 +1,16 @@
+# Steal an Egg: Viral "Tiny Egg" (Z-up, ~0.26m tall cute glowing secret underdog egg on mini nest!)
+# Instantly recognizable meme MacGuffin from Steal an Egg Shorts!
+
+nest = torus(0.11, 0.035, at=(0, 0, 0.035)) | mat("NestWood", color=(0.42, 0.28, 0.15), roughness=0.82)
+nest_pad = cyl(0.10, 0.035, segs=20, at=(0, 0, 0.022)) | mat("NestMoss", color=(0.24, 0.52, 0.22), roughness=0.78)
+
+egg = revolve([
+    (0.001, 0.04), (0.055, 0.052), (0.088, 0.095), (0.095, 0.145),
+    (0.082, 0.195), (0.052, 0.232), (0.018, 0.252), (0.001, 0.258)
+], segs=28) | mat("TinyEggPearl", color=(0.96, 0.95, 0.88), roughness=0.22)
+
+# Glowing secret emerald & gold speckles around the tiny egg!
+dot1 = sphere(0.022) | move(0.072, -0.055, 0.145) | mirror(x) | mat("EggGlowEmerald", color=(0.18, 1.0, 0.48), roughness=0.14, emissive=(0.18, 1.0, 0.48))
+dot2 = sphere(0.018) | move(0.0, -0.090, 0.185) | mat("EggGlowGold", color=(1.0, 0.82, 0.18), roughness=0.14, emissive=(1.0, 0.82, 0.18))
+dot3 = sphere(0.020) | move(0.055, 0.068, 0.125) | mirror(x) | mat("EggGlowEmerald", color=(0.18, 1.0, 0.48), roughness=0.14, emissive=(0.18, 1.0, 0.48))
+crown_ring = torus(0.058, 0.008, at=(0, 0, 0.275)) | mat("EggGlowGold", color=(1.0, 0.82, 0.18), roughness=0.15, emissive=(1.0, 0.82, 0.18))

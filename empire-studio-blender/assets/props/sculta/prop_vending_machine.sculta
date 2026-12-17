@@ -1,0 +1,20 @@
+# American High School Vending Machine — Reusable Prop (Empire Cinema 2.0)
+
+
+cabinet = box(0.96, 0.78, 1.88, at=(0, 0, 0.98)) | bevel(vertical, 0.025, 2) | cut(box(0.62, 0.36, 1.08, at=(-0.11, -0.26, 1.18))) | cut(box(0.60, 0.30, 0.26, at=(-0.11, -0.28, 0.34))) | mat("CabRed",    color=(0.72, 0.09, 0.12), metallic=0.25, roughness=0.32)
+feet = cyl(0.035, 0.04, segs=12, at=(-0.40, -0.32, 0.02)) | array(2, (0.80, 0, 0)) | array(2, (0, 0.64, 0)) | mat("TrimDark",  color=(0.08, 0.09, 0.11), metallic=0.45, roughness=0.42)
+marquee_frame = box(0.90, 0.05, 0.18, at=(0, -0.39, 1.79)) | bevel(all, 0.01, 1) | mat("TrimDark",  color=(0.08, 0.09, 0.11), metallic=0.45, roughness=0.42)
+marquee_panel = box(0.84, 0.02, 0.13, at=(0, -0.41, 1.79)) | mat("SignGlow",  color=(1.00, 0.86, 0.22), metallic=0.0,  roughness=0.20, emissive=(1.0, 0.82, 0.18))
+shelves = box(0.60, 0.32, 0.02, at=(-0.11, -0.20, 0.78)) | array(4, (0, 0, 0.24)) | mat("TrimDark",  color=(0.08, 0.09, 0.11), metallic=0.45, roughness=0.42)
+
+row1 = cyl(0.032, 0.12, segs=14, at=(-0.33, -0.24, 0.85)) | array(6, (0.088, 0, 0)) | mat("CanBlue",   color=(0.10, 0.42, 0.92), metallic=0.65, roughness=0.25)
+row2 = cyl(0.032, 0.12, segs=14, at=(-0.33, -0.24, 1.09)) | array(6, (0.088, 0, 0)) | mat("CanOrange", color=(0.95, 0.44, 0.06), metallic=0.65, roughness=0.25)
+row3 = cyl(0.032, 0.12, segs=14, at=(-0.33, -0.24, 1.33)) | array(6, (0.088, 0, 0)) | mat("CanGreen",  color=(0.12, 0.74, 0.26), metallic=0.65, roughness=0.25)
+row4 = cyl(0.032, 0.12, segs=14, at=(-0.33, -0.24, 1.57)) | array(6, (0.088, 0, 0)) | mat("CanYellow", color=(0.96, 0.80, 0.10), metallic=0.65, roughness=0.25)
+
+glass_pane = box(0.60, 0.014, 1.06, at=(-0.11, -0.38, 1.18)) | mat("Glass",     color=(0.86, 0.95, 1.00), metallic=0.0,  roughness=0.05, alpha=0.24, transmission=0.85)
+ctrl_panel = box(0.20, 0.04, 0.96, at=(0.34, -0.39, 1.14)) | bevel(all, 0.008, 1) | mat("TrimDark",  color=(0.08, 0.09, 0.11), metallic=0.45, roughness=0.42)
+price_led = box(0.12, 0.015, 0.05, at=(0.34, -0.41, 1.48)) | mat("LedGreen",  color=(0.15, 1.00, 0.42), metallic=0.0,  roughness=0.15, emissive=(0.15, 1.0, 0.4))
+keypad = box(0.028, 0.018, 0.024, at=(0.29, -0.41, 1.18)) | array(3, (0.046, 0, 0)) | array(4, (0, 0, 0.042)) | mat("Steel",     color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.24)
+bill_slot = box(0.11, 0.025, 0.06, at=(0.34, -0.41, 0.96)) | mat("Steel",     color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.24)
+pickup_flap = box(0.58, 0.025, 0.22, at=(-0.11, -0.36, 0.34), rot=(10, 0, 0)) | bevel(all, 0.006, 1) | mat("Steel",     color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.24)

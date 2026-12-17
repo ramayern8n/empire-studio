@@ -1,0 +1,562 @@
+[
+  {
+    "line": 9,
+    "block": "b1",
+    "speaker": "kyle",
+    "file": "v09_kyle.wav",
+    "dur": 3.84,
+    "prompt": "[smug] Look who's here. Rope Boy. Still hanging around?"
+  },
+  {
+    "line": 10,
+    "block": "b1",
+    "speaker": "marcus",
+    "file": "v10_marcus.wav",
+    "dur": 4.48,
+    "prompt": "[laughing] Fourteen minutes! The teacher had to borrow a ladder!"
+  },
+  {
+    "line": 11,
+    "block": "b1",
+    "speaker": "brian",
+    "file": "v11_brian.wav",
+    "dur": 2.72,
+    "prompt": "[forced smile] Morning, Kyle. Cool jacket."
+  },
+  {
+    "line": 12,
+    "block": "b1",
+    "speaker": "kyle",
+    "file": "v12_kyle.wav",
+    "dur": 2.48,
+    "prompt": "[cold, smug] Costs more than your grandma's car."
+  },
+  {
+    "line": 13,
+    "block": "b1",
+    "speaker": "josh",
+    "file": "v13_josh.wav",
+    "dur": 2.4,
+    "prompt": "[whispering] Don't answer. Just walk."
+  },
+  {
+    "line": 14,
+    "block": "b1",
+    "speaker": "brian",
+    "file": "v14_brian.wav",
+    "dur": 2.8,
+    "prompt": "I am walking. He's holding my backpack."
+  },
+  {
+    "line": 15,
+    "block": "b1",
+    "speaker": "kyle",
+    "file": "v15_kyle.wav",
+    "dur": 2.24,
+    "prompt": "[mock-sweet] Oops. Floor's slippery."
+  },
+  {
+    "line": 16,
+    "block": "b1",
+    "speaker": "brian_vo",
+    "file": "v16_brian_vo.wav",
+    "dur": 4.72,
+    "prompt": "[deadpan] Cold cafeteria spaghetti. Right on my favorite purple jacket."
+  },
+  {
+    "line": 17,
+    "block": "b1",
+    "speaker": "marcus",
+    "file": "v17_marcus.wav",
+    "dur": 4.88,
+    "prompt": "[excited] Four thousand two hundred views by lunch! Kyle's Rope Boy clip is trending!"
+  },
+  {
+    "line": 18,
+    "block": "b1",
+    "speaker": "maya",
+    "file": "v18_maya.wav",
+    "dur": 5.84,
+    "prompt": "[warm, smiling] Ignore them. Hanging upside down for fourteen minutes actually looks kinda impressive."
+  },
+  {
+    "line": 19,
+    "block": "b1",
+    "speaker": "brian",
+    "file": "v19_brian.wav",
+    "dur": 4.24,
+    "prompt": "[flustered, nervous] Uh\u2014thanks! I was, uh... practicing for space!"
+  },
+  {
+    "line": 20,
+    "block": "b1",
+    "speaker": "josh",
+    "file": "v20_josh.wav",
+    "dur": 4.8,
+    "prompt": "[whispering, amused] Bro, you literally have a meatball on your head. Here\u2014take my cookie."
+  },
+  {
+    "line": 21,
+    "block": "b1",
+    "speaker": "nana",
+    "file": "v21_nana.wav",
+    "dur": 2.24,
+    "prompt": "[warm] You didn't touch your soup, honey."
+  },
+  {
+    "line": 22,
+    "block": "b1",
+    "speaker": "brian",
+    "file": "v22_brian.wav",
+    "dur": 2.16,
+    "prompt": "[tired, quiet] I'm not hungry, Nana."
+  },
+  {
+    "line": 23,
+    "block": "b1",
+    "speaker": "nana",
+    "file": "v23_nana.wav",
+    "dur": 10.32,
+    "prompt": "[gently, wise] Three rules, Brian. Eat your soup. Keep your real friends. And if a game ever offers you free power... always read the fine print."
+  },
+  {
+    "line": 24,
+    "block": "b1",
+    "speaker": "brian",
+    "file": "v24_brian.wav",
+    "dur": 4.48,
+    "prompt": "[confused] Wait\u2014why did you say \"game\"? We're talking about school, Nana."
+  },
+  {
+    "line": 25,
+    "block": "b1",
+    "speaker": "nana",
+    "file": "v25_nana.wav",
+    "dur": 1.76,
+    "prompt": "[smiling warmly] Eat your soup."
+  },
+  {
+    "line": 26,
+    "block": "b1",
+    "speaker": "thought",
+    "file": "v26_thought.wav",
+    "dur": 7.44,
+    "prompt": "[tired, quiet] Why can't real life work like a video game? You work hard, your stats go up, and nobody gets to push you around."
+  },
+  {
+    "line": 27,
+    "block": "b1",
+    "speaker": "system",
+    "file": "v27_system.wav",
+    "dur": 4.8,
+    "prompt": "[calm, polite] Player detected. Weakest in range: confirmed. Would you like to begin?"
+  },
+  {
+    "line": 28,
+    "block": "b1",
+    "speaker": "brian",
+    "file": "v28_brian.wav",
+    "dur": 1.68,
+    "prompt": "[gasps, whispering] ...Who's there?!"
+  },
+  {
+    "line": 29,
+    "block": "b2",
+    "speaker": "system",
+    "file": "v29_system.wav",
+    "dur": 2.88,
+    "prompt": "[warm, polite] Welcome, Player Two. Loading your stats."
+  },
+  {
+    "line": 30,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v30_brian.wav",
+    "dur": 3.36,
+    "prompt": "[muttering, puzzled] Player Two? Wait\u2014who's Player One?"
+  },
+  {
+    "line": 31,
+    "block": "b2",
+    "speaker": "system",
+    "file": "v31_system.wav",
+    "dur": 3.76,
+    "prompt": "[bright, polite] Confidential! Only two Players are active in this school."
+  },
+  {
+    "line": 32,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v32_brian.wav",
+    "dur": 8.64,
+    "prompt": "[dry] Strength three. Speed four. Charisma two. Even my stats are getting bullied. Hey\u2014at least Intelligence is twelve."
+  },
+  {
+    "line": 33,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v33_brian.wav",
+    "dur": 2.96,
+    "prompt": "[curious] What's this gray tab? \"Bond\"?"
+  },
+  {
+    "line": 34,
+    "block": "b2",
+    "speaker": "system",
+    "file": "v34_system.wav",
+    "dur": 6.72,
+    "prompt": "[cheerful, quick] Locked! Don't worry about it. Daily Quest: fifty push-ups. Failure penalty: electric shock!"
+  },
+  {
+    "line": 35,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v35_brian.wav",
+    "dur": 4.72,
+    "prompt": "[grinning, clever] Hold on. You didn't say they had to be on the floor."
+  },
+  {
+    "line": 36,
+    "block": "b2",
+    "speaker": "system",
+    "file": "v36_system.wav",
+    "dur": 4.96,
+    "prompt": "[sassy, cheerful] Wall push-up detected. Nice try. Exploit patched. Zap!"
+  },
+  {
+    "line": 37,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v37_brian.wav",
+    "dur": 3.2,
+    "prompt": "[screaming, shocked] OKAY! FLOOR! I'M ON THE FLOOR!"
+  },
+  {
+    "line": 38,
+    "block": "b2",
+    "speaker": "system",
+    "file": "v38_system.wav",
+    "dur": 5.36,
+    "prompt": "[cheerful] Quest complete! Bonus jump to Level Five! Five stat points earned!"
+  },
+  {
+    "line": 39,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v39_brian.wav",
+    "dur": 3.52,
+    "prompt": "[excited] Five points? I'm putting ALL of them into Speed!"
+  },
+  {
+    "line": 40,
+    "block": "b2",
+    "speaker": "josh",
+    "file": "v40_josh.wav",
+    "dur": 3.04,
+    "prompt": "[flat, amused] Brian. Why are you poking thin air?"
+  },
+  {
+    "line": 41,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v41_brian.wav",
+    "dur": 3.92,
+    "prompt": "[excited] You can't see it?! A giant glowing blue window right here!"
+  },
+  {
+    "line": 42,
+    "block": "b2",
+    "speaker": "josh",
+    "file": "v42_josh.wav",
+    "dur": 2.48,
+    "prompt": "[deadpan] Did you drink the cafeteria milk again?"
+  },
+  {
+    "line": 43,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v43_brian.wav",
+    "dur": 8.24,
+    "prompt": "[grinning] Don't believe me? I put all my points into Speed. You ride your bike\u2014I'll run. First one to the school gate wins!"
+  },
+  {
+    "line": 44,
+    "block": "b2",
+    "speaker": "josh",
+    "file": "v44_josh.wav",
+    "dur": 2.96,
+    "prompt": "[stunned, shouting] Wait\u2014HOW ARE YOU FASTER THAN MY BIKE?!"
+  },
+  {
+    "line": 45,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v45_brian.wav",
+    "dur": 11.52,
+    "prompt": "[grinning] Level five! New skill: Appraise! Let's scan you\u2014Level zero, NPC, Loyalty one hundred percent. Aw, thanks, man."
+  },
+  {
+    "line": 46,
+    "block": "b2",
+    "speaker": "josh",
+    "file": "v46_josh.wav",
+    "dur": 1.84,
+    "prompt": "[confused] Who are you talking to?!"
+  },
+  {
+    "line": 47,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v47_brian.wav",
+    "dur": 2.32,
+    "prompt": "[freezing, whispering] Wait. Look at Kyle."
+  },
+  {
+    "line": 48,
+    "block": "b2",
+    "speaker": "brian",
+    "file": "v48_brian.wav",
+    "dur": 4.0,
+    "prompt": "[whispering, horrified] Kyle... is Player One?! Level thirty-eight?!"
+  },
+  {
+    "line": 49,
+    "block": "b3",
+    "speaker": "kyle",
+    "file": "v49_kyle.wav",
+    "dur": 2.56,
+    "prompt": "[low, amazed] Wait. You can see my window?"
+  },
+  {
+    "line": 50,
+    "block": "b3",
+    "speaker": "brian",
+    "file": "v50_brian.wav",
+    "dur": 2.64,
+    "prompt": "[shaky] You're... Player One."
+  },
+  {
+    "line": 51,
+    "block": "b3",
+    "speaker": "kyle",
+    "file": "v51_kyle.wav",
+    "dur": 3.84,
+    "prompt": "[cold, smug] Since September. Level thirty-eight. And you?"
+  },
+  {
+    "line": 52,
+    "block": "b3",
+    "speaker": "brian",
+    "file": "v52_brian.wav",
+    "dur": 1.36,
+    "prompt": "[tiny voice, nervous] Five."
+  },
+  {
+    "line": 53,
+    "block": "b3",
+    "speaker": "kyle",
+    "file": "v53_kyle.wav",
+    "dur": 6.16,
+    "prompt": "[laughing coldly] Welcome to the game, Rope Boy. You're thirty-three levels behind."
+  },
+  {
+    "line": 54,
+    "block": "b3",
+    "speaker": "brian",
+    "file": "v54_brian.wav",
+    "dur": 2.56,
+    "prompt": "[nervous] Look, maybe we can just\u2014"
+  },
+  {
+    "line": 55,
+    "block": "b3",
+    "speaker": "kyle",
+    "file": "v55_kyle.wav",
+    "dur": 2.24,
+    "prompt": "[cold, intense] Skill: Intimidate."
+  },
+  {
+    "line": 56,
+    "block": "b3",
+    "speaker": "system",
+    "file": "v56_system.wav",
+    "dur": 6.64,
+    "prompt": "[cheerful] Warning! Your Strength just dropped thirty percent. Emergency Quest: survive sixty seconds!"
+  },
+  {
+    "line": 57,
+    "block": "b3",
+    "speaker": "brian",
+    "file": "v57_brian.wav",
+    "dur": 1.76,
+    "prompt": "[screaming, panicked] SIXTY SECONDS?!"
+  },
+  {
+    "line": 58,
+    "block": "b3",
+    "speaker": "kyle",
+    "file": "v58_kyle.wav",
+    "dur": 3.2,
+    "prompt": "[intense, taunting] Nowhere to run now, Rope Boy! Catch!"
+  },
+  {
+    "line": 59,
+    "block": "b3",
+    "speaker": "josh",
+    "file": "v59_josh.wav",
+    "dur": 2.32,
+    "prompt": "[shouting] Left! Brian, LEFT!"
+  },
+  {
+    "line": 60,
+    "block": "b3",
+    "speaker": "brian",
+    "file": "v60_brian.wav",
+    "dur": 2.72,
+    "prompt": "[panting, panicked] That's my right!"
+  },
+  {
+    "line": 61,
+    "block": "b3",
+    "speaker": "thought",
+    "file": "v61_thought.wav",
+    "dur": 4.64,
+    "prompt": "[focused, sharp] Wait\u2014his red glow flickers after every three throws! He has a cooldown!"
+  },
+  {
+    "line": 62,
+    "block": "b3",
+    "speaker": "brian",
+    "file": "v62_brian.wav",
+    "dur": 2.96,
+    "prompt": "[smirking, confident] My turn! Catch!"
+  },
+  {
+    "line": 63,
+    "block": "b3",
+    "speaker": "kyle",
+    "file": "v63_kyle.wav",
+    "dur": 1.44,
+    "prompt": "[furious, snarling] Get back here!"
+  },
+  {
+    "line": 64,
+    "block": "b3",
+    "speaker": "system",
+    "file": "v64_system.wav",
+    "dur": 1.84,
+    "prompt": "[cheerful] Three seconds remaining!"
+  },
+  {
+    "line": 65,
+    "block": "b4",
+    "speaker": "system",
+    "file": "v65_system.wav",
+    "dur": 7.28,
+    "prompt": "[cheerful, then ultra-fast] Quest complete! Reward: Overclock\u2014triple speed for ten seconds. Side effects include steady loss of humanity, no refunds."
+  },
+  {
+    "line": 66,
+    "block": "b4",
+    "speaker": "brian",
+    "file": "v66_brian.wav",
+    "dur": 2.0,
+    "prompt": "[excited, impatient] Yes, yes, accept!"
+  },
+  {
+    "line": 67,
+    "block": "b4",
+    "speaker": "brian_vo",
+    "file": "v67_brian_vo.wav",
+    "dur": 4.56,
+    "prompt": "[confident, energetic] Four days until Friday's tournament. Level five to level twenty-five."
+  },
+  {
+    "line": 68,
+    "block": "b4",
+    "speaker": "josh",
+    "file": "v68_josh.wav",
+    "dur": 4.08,
+    "prompt": "[shouting, playful] Faster! Level twenty is a lie if you can't beat the bus!"
+  },
+  {
+    "line": 69,
+    "block": "b4",
+    "speaker": "brian",
+    "file": "v69_brian.wav",
+    "dur": 5.04,
+    "prompt": "[panting] Josh... you're eating chips on a bench."
+  },
+  {
+    "line": 70,
+    "block": "b4",
+    "speaker": "josh",
+    "file": "v70_josh.wav",
+    "dur": 2.72,
+    "prompt": "[casual, smug] Coaching burns mental calories, Brian."
+  },
+  {
+    "line": 71,
+    "block": "b4",
+    "speaker": "nana",
+    "file": "v71_nana.wav",
+    "dur": 3.28,
+    "prompt": "[dry, amused] Why are you carrying my groceries in circles?"
+  },
+  {
+    "line": 72,
+    "block": "b4",
+    "speaker": "brian",
+    "file": "v72_brian.wav",
+    "dur": 1.76,
+    "prompt": "[energetic, shouting] It's cardio, Nana!"
+  },
+  {
+    "line": 73,
+    "block": "b4",
+    "speaker": "nana",
+    "file": "v73_nana.wav",
+    "dur": 4.0,
+    "prompt": "[warm, chuckling] In my day, we called that helping your grandmother."
+  },
+  {
+    "line": 74,
+    "block": "b4",
+    "speaker": "pa",
+    "file": "v74_pa.wav",
+    "dur": 7.2,
+    "prompt": "[announcer, crisp] Reminder: Friday's dodgeball final! Kyle is undefeated for three years. Good luck\u2014you'll need it."
+  },
+  {
+    "line": 75,
+    "block": "b4",
+    "speaker": "brian",
+    "file": "v75_brian.wav",
+    "dur": 2.32,
+    "prompt": "[determined, low] Friday. I'm ready."
+  },
+  {
+    "line": 76,
+    "block": "b4",
+    "speaker": "system",
+    "file": "v76_system.wav",
+    "dur": 3.44,
+    "prompt": "[cheerful] Level twenty-five reached! Congratulations!"
+  },
+  {
+    "line": 77,
+    "block": "b4",
+    "speaker": "system_flat",
+    "file": "v77_system_flat.wav",
+    "dur": 2.56,
+    "prompt": "[dead flat, cold, monotone] Humanity: eighty-five percent."
+  },
+  {
+    "line": 78,
+    "block": "b4",
+    "speaker": "brian",
+    "file": "v78_brian.wav",
+    "dur": 2.0,
+    "prompt": "[casual, shrugging] Cool. Whatever that means."
+  }
+]

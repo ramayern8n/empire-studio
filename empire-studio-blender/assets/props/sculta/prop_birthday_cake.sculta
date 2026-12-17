@@ -1,0 +1,11 @@
+# Luxury 3-Tier Birthday Cake with Glowing Candles (Kyle's Mansion!)
+
+stand_base = revolve([(0.0, 0.0), (0.14, 0.0), (0.12, 0.02), (0.04, 0.05), (0.04, 0.12), (0.28, 0.14), (0.28, 0.16), (0.0, 0.16)], segs=28) | mat("SilverStand", color=(0.86, 0.88, 0.92), metallic=0.92, roughness=0.16)
+tier1 = cyl(0.24, 0.14, segs=32, at=(0, 0, 0.23)) | mat("FrostWhite", color=(0.97, 0.95, 0.92), metallic=0.0, roughness=0.42)
+trim1 = torus(0.24, 0.014, at=(0, 0, 0.168)) | mat("GoldRibbon", color=(0.92, 0.72, 0.20), metallic=0.80, roughness=0.25)
+tier2 = cyl(0.17, 0.12, segs=32, at=(0, 0, 0.36)) | mat("FrostCream", color=(0.98, 0.92, 0.86), metallic=0.0, roughness=0.42)
+trim2 = torus(0.17, 0.012, at=(0, 0, 0.305)) | mat("RedRibbon", color=(0.86, 0.14, 0.18), metallic=0.10, roughness=0.38)
+tier3 = cyl(0.11, 0.10, segs=32, at=(0, 0, 0.47)) | mat("FrostWhite", color=(0.97, 0.95, 0.92), metallic=0.0, roughness=0.42)
+berries = sphere(0.014) | move(0, 0, 0.525) | radial(10, r=0.088, axis=z) | mat("BerryRed", color=(0.82, 0.08, 0.12), metallic=0.0, roughness=0.24)
+candles = cyl(0.006, 0.095, segs=10) | move(0, 0, 0.565) | radial(8, r=0.055, axis=z) | mat("CandleBlue", color=(0.24, 0.62, 0.96), metallic=0.0, roughness=0.35)
+flames = sphere(0.012) | scale(0.7, 0.7, 1.7) | move(0, 0, 0.625) | radial(8, r=0.055, axis=z) | mat("CandleFlame", color=(1.0, 0.82, 0.28), metallic=0.0, roughness=0.1, emissive=(1.0, 0.76, 0.22))

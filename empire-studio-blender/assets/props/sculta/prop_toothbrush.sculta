@@ -1,0 +1,7 @@
+# Toothbrush (Block 2 Hook — Brian poking the System window!)
+handle = box(0.014, 0.155, 0.010, at=(0, -0.015, 0.005)) | bevel(all, 0.003, 1) | mat("BrushBlue", color=(0.12, 0.56, 0.92), metallic=0.0, roughness=0.28)
+grip = box(0.016, 0.068, 0.012, at=(0, -0.042, 0.005)) | bevel(all, 0.003, 1) | mat("GripWhite", color=(0.94, 0.95, 0.97), metallic=0.0, roughness=0.62)
+neck = box(0.009, 0.045, 0.007, at=(0, 0.078, 0.006)) | mat("BrushBlue", color=(0.12, 0.56, 0.92), metallic=0.0, roughness=0.28)
+head = box(0.015, 0.032, 0.008, at=(0, 0.108, 0.007)) | bevel(all, 0.002, 1) | mat("BrushBlue", color=(0.12, 0.56, 0.92), metallic=0.0, roughness=0.28)
+bristles = box(0.012, 0.026, 0.013, at=(0, 0.108, 0.017)) | mat("BristlesWhite", color=(0.96, 0.97, 0.99), metallic=0.0, roughness=0.72)
+bristle_tip = box(0.012, 0.008, 0.014, at=(0, 0.118, 0.0175)) | mat("BristlesCyan", color=(0.18, 0.84, 0.96), metallic=0.0, roughness=0.68)

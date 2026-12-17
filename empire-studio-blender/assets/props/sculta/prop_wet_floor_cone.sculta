@@ -1,0 +1,6 @@
+# Yellow School Wet-Floor Caution Cone (Block 3 Hallway Chase)
+base = box(0.36, 0.36, 0.038, at=(0, 0, 0.019)) | bevel(all, 0.008, 1) | mat("RubberBlack", color=(0.10, 0.10, 0.11), metallic=0.0, roughness=0.78)
+cone_body = cone(0.145, 0.036, 0.64, segs=20, at=(0, 0, 0.358)) | mat("CautionYellow", color=(0.96, 0.74, 0.06), metallic=0.0, roughness=0.34)
+stripe_hi = cone(0.094, 0.072, 0.12, segs=20, at=(0, 0, 0.445)) | mat("ReflectWhite", color=(0.95, 0.96, 0.98), metallic=0.1, roughness=0.22)
+stripe_lo = cone(0.118, 0.104, 0.08, segs=20, at=(0, 0, 0.285)) | mat("CautionBlack", color=(0.12, 0.12, 0.14), metallic=0.0, roughness=0.52)
+top_ring = torus(0.034, 0.009, at=(0, 0, 0.682)) | mat("CautionYellow", color=(0.96, 0.74, 0.06), metallic=0.0, roughness=0.34)

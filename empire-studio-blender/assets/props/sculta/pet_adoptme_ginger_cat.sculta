@@ -1,0 +1,26 @@
+# Adopt Me Iconic Pet: Ginger Cat (Matching User Reference Photo #6 Background! Facing -Y, Z-up, ~0.58m tall)
+# Super plump cute orange tabby cat with darker orange stripes, pointy ears, pink nose & curled striped tail!
+
+body = sphere(0.24) | scale(1.12, 1.38, 0.90) | move(0, 0.06, 0.24) | mat("CatOrange", color=(0.96, 0.60, 0.18), roughness=0.48)
+belly = sphere(0.19) | scale(0.98, 1.18, 0.68) | move(0, 0.04, 0.19) | mat("CatCream", color=(0.98, 0.82, 0.56), roughness=0.50)
+
+# Tabby stripes across the chunky back!
+stripes = torus(0.23, 0.026, at=(0, -0.02, 0.26), rot=(90, 0, 0)) | array(3, (0, 0.10, 0)) | mat("CatStripe", color=(0.74, 0.32, 0.08), roughness=0.52)
+
+head = sphere(0.22) | scale(1.12, 1.02, 0.96) | move(0, -0.22, 0.42) | mat("CatOrange", color=(0.96, 0.60, 0.18), roughness=0.48)
+muzzle = sphere(0.095) | scale(1.25, 0.72, 0.68) | move(0, -0.41, 0.38) | mat("CatCream", color=(0.98, 0.82, 0.56), roughness=0.48)
+nose = sphere(0.032) | scale(1.25, 0.70, 0.80) | move(0, -0.475, 0.395) | mat("CatPink", color=(0.96, 0.50, 0.64), roughness=0.28)
+
+# Glossy dark cat eyes with white sparkle dots + forehead tabby stripes
+eyes = sphere(0.048) | scale(1.0, 0.60, 1.06) | move(-0.098, -0.405, 0.455) | mirror(x) | mat("CatEye", color=(0.06, 0.05, 0.05), roughness=0.08)
+eye_spark = sphere(0.016) | move(-0.108, -0.432, 0.475) | mirror(x) | mat("SparkWhite", color=(1.0, 1.0, 1.0), roughness=0.05, emissive=(0.9, 0.9, 0.9))
+head_mark = box(0.026, 0.09, 0.026, at=(-0.04, -0.28, 0.625)) | array(3, (0.04, 0, 0)) | mat("CatStripe", color=(0.74, 0.32, 0.08), roughness=0.50)
+
+# Pointy triangular cat ears with cute pink insides
+ears_out = cone(0.078, 0.012, 0.17, at=(-0.155, -0.20, 0.61), rot=(6, -24, 0)) | mirror(x) | mat("CatOrange", color=(0.96, 0.60, 0.18), roughness=0.48)
+ears_in = cone(0.046, 0.008, 0.11, at=(-0.150, -0.235, 0.595), rot=(6, -24, 0)) | mirror(x) | mat("CatPink", color=(0.96, 0.52, 0.66), roughness=0.44)
+
+# Stubby round Adopt Me paws & curled tabby tail
+paws_f = sphere(0.075) | scale(1.0, 1.15, 0.78) | move(-0.14, -0.14, 0.07) | mirror(x) | mat("CatCream", color=(0.98, 0.82, 0.56), roughness=0.48)
+paws_b = sphere(0.078) | scale(1.0, 1.15, 0.78) | move(-0.15, 0.20, 0.07) | mirror(x) | mat("CatCream", color=(0.98, 0.82, 0.56), roughness=0.48)
+tail = tube([(0, 0.36, 0.22), (0, 0.52, 0.30), (0.06, 0.54, 0.44), (0.02, 0.46, 0.50)], r=0.042) | mat("CatStripe", color=(0.78, 0.36, 0.10), roughness=0.48)

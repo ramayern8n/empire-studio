@@ -1,0 +1,12 @@
+# Grand Gold & Crystal Mansion Chandelier (Kyle's Mansion & luxury sets!)
+
+chain_rod = cyl(0.022, 0.90, segs=14, at=(0, 0, 0.85)) | mat("Gold", color=(0.92, 0.72, 0.22), metallic=0.92, roughness=0.20)
+hub = revolve([(0.0, 0.0), (0.06, 0.06), (0.14, 0.20), (0.10, 0.35), (0.12, 0.45), (0.04, 0.55), (0.0, 0.55)], segs=24) | mat("Gold", color=(0.92, 0.72, 0.22), metallic=0.92, roughness=0.20)
+ring_big = torus(0.72, 0.022, at=(0, 0, 0.26)) | mat("Gold", color=(0.92, 0.72, 0.22), metallic=0.92, roughness=0.20)
+ring_top = torus(0.42, 0.018, at=(0, 0, 0.50)) | mat("Gold", color=(0.92, 0.72, 0.22), metallic=0.92, roughness=0.20)
+spokes = cyl(0.012, 0.68, segs=10, axis=x) | move(0.36, 0, 0.26) | radial(8, r=0.0, axis=z) | mat("Gold", color=(0.92, 0.72, 0.22), metallic=0.92, roughness=0.20)
+candles_bot = cyl(0.018, 0.16, segs=12) | move(0, 0, 0.36) | radial(8, r=0.72, axis=z) | mat("Wax", color=(0.96, 0.94, 0.88), metallic=0.0, roughness=0.45)
+flames_bot = sphere(0.024) | scale(0.75, 0.75, 1.5) | move(0, 0, 0.46) | radial(8, r=0.72, axis=z) | mat("Flame", color=(1.0, 0.82, 0.35), metallic=0.0, roughness=0.1, emissive=(1.0, 0.78, 0.28))
+candles_top = cyl(0.016, 0.14, segs=12) | move(0, 0, 0.58) | radial(6, r=0.42, axis=z) | mat("Wax", color=(0.96, 0.94, 0.88), metallic=0.0, roughness=0.45)
+flames_top = sphere(0.022) | scale(0.75, 0.75, 1.5) | move(0, 0, 0.67) | radial(6, r=0.42, axis=z) | mat("Flame", color=(1.0, 0.82, 0.35), metallic=0.0, roughness=0.1, emissive=(1.0, 0.78, 0.28))
+crystals = cone(0.018, 0.002, 0.12, segs=8) | move(0, 0, 0.16) | radial(16, r=0.72, axis=z) | mat("Crystal", color=(0.92, 0.97, 1.0), metallic=0.0, roughness=0.04, alpha=0.45, transmission=0.92)

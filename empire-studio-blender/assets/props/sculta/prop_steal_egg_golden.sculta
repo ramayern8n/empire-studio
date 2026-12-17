@@ -1,0 +1,17 @@
+# Steal an Egg: Giant Golden Cosmic Egg (Z-up, ~1.15m tall legendary vault treasure!)
+# Ornate gilded pedestal, giant gleaming metallic gold egg, glowing cyan cosmic rings & diamond gems!
+
+pedestal_b = cyl(0.42, 0.12, segs=8, at=(0, 0, 0.06)) | bevel(top_rim, 0.02, 1) | mat("VaultObsidian", color=(0.10, 0.11, 0.15), metallic=0.35, roughness=0.30)
+pedestal_t = cyl(0.32, 0.10, segs=8, at=(0, 0, 0.17)) | mat("EggGold", color=(0.96, 0.74, 0.16), metallic=0.92, roughness=0.18)
+
+egg = revolve([
+    (0.001, 0.20), (0.20, 0.25), (0.33, 0.42), (0.36, 0.62),
+    (0.31, 0.84), (0.20, 1.00), (0.07, 1.09), (0.001, 1.12)
+], segs=36) | mat("EggGold", color=(0.98, 0.76, 0.18), metallic=0.92, roughness=0.16)
+
+# Decorative glowing cyan cosmic energy bands & orbiting crystal shards
+band_eq = torus(0.365, 0.024, at=(0, 0, 0.62)) | mat("HoloCyan", color=(0.16, 0.90, 1.0), roughness=0.12, emissive=(0.16, 0.92, 1.0))
+orbit1 = torus(0.50, 0.018, at=(0, 0, 0.66), rot=(28, 18, 0)) | mat("HoloCyan", color=(0.16, 0.90, 1.0), roughness=0.12, emissive=(0.16, 0.92, 1.0))
+orbit2 = torus(0.54, 0.016, at=(0, 0, 0.66), rot=(-26, -22, 0)) | mat("EggGlowGold", color=(1.0, 0.84, 0.22), roughness=0.12, emissive=(1.0, 0.84, 0.22))
+gems = box(0.08, 0.08, 0.08, rot=(45, 45, 0)) | radial(6, r=0.365, axis=z) | move(0, 0, 0.62) | mat("HoloCyan", color=(0.16, 0.90, 1.0), roughness=0.10, emissive=(0.16, 0.92, 1.0))
+crown_star = box(0.11, 0.11, 0.11, at=(0, 0, 1.22), rot=(45, 45, 0)) | mat("HoloCyan", color=(0.16, 0.90, 1.0), roughness=0.10, emissive=(0.16, 0.92, 1.0))

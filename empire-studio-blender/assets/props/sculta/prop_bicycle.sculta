@@ -1,0 +1,24 @@
+# Commuter Mountain/School Bicycle — Reusable Prop (School Courtyard, Race Beat!)
+
+wheel_r = torus(0.32, 0.032, at=(-0.54, 0, 0.35), rot=(90, 0, 0)) | mat("TireBlack", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.78)
+rim_r = torus(0.285, 0.012, at=(-0.54, 0, 0.35), rot=(90, 0, 0)) | mat("RimSilver", color=(0.82, 0.84, 0.88), metallic=0.90, roughness=0.22)
+hub_r = cyl(0.032, 0.09, segs=14, axis=y, at=(-0.54, 0, 0.35)) | mat("RimSilver", color=(0.82, 0.84, 0.88), metallic=0.90, roughness=0.22)
+
+wheel_f = torus(0.32, 0.032, at=(0.54, 0, 0.35), rot=(90, 0, 0)) | mat("TireBlack", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.78)
+rim_f = torus(0.285, 0.012, at=(0.54, 0, 0.35), rot=(90, 0, 0)) | mat("RimSilver", color=(0.82, 0.84, 0.88), metallic=0.90, roughness=0.22)
+hub_f = cyl(0.032, 0.09, segs=14, axis=y, at=(0.54, 0, 0.35)) | mat("RimSilver", color=(0.82, 0.84, 0.88), metallic=0.90, roughness=0.22)
+
+# Diamond frame tubes
+tube_down = tube([(-0.08, 0, 0.36), (0.38, 0, 0.78)], r=0.020) | mat("FrameRed", color=(0.82, 0.14, 0.16), metallic=0.55, roughness=0.24)
+tube_top = tube([(-0.22, 0, 0.76), (0.38, 0, 0.80)], r=0.018) | mat("FrameRed", color=(0.82, 0.14, 0.16), metallic=0.55, roughness=0.24)
+tube_seat = tube([(-0.08, 0, 0.36), (-0.26, 0, 0.90)], r=0.018) | mat("FrameRed", color=(0.82, 0.14, 0.16), metallic=0.55, roughness=0.24)
+fork_f = tube([(0.54, -0.045, 0.35), (0.38, -0.02, 0.82), (0.36, 0, 0.96)], r=0.014) | mirror(y) | mat("FrameRed", color=(0.82, 0.14, 0.16), metallic=0.55, roughness=0.24)
+stay_r = tube([(-0.54, -0.045, 0.35), (-0.22, -0.015, 0.76)], r=0.012) | mirror(y) | mat("FrameRed", color=(0.82, 0.14, 0.16), metallic=0.55, roughness=0.24)
+chain_r = tube([(-0.54, -0.045, 0.35), (-0.08, -0.025, 0.36)], r=0.012) | mirror(y) | mat("FrameRed", color=(0.82, 0.14, 0.16), metallic=0.55, roughness=0.24)
+
+# Handlebars, grips, seat, crankset
+handlebars = cyl(0.014, 0.54, segs=12, axis=y, at=(0.35, 0, 0.97)) | mat("RimSilver", color=(0.82, 0.84, 0.88), metallic=0.90, roughness=0.22)
+grips = cyl(0.020, 0.11, segs=12, axis=y, at=(0.35, -0.23, 0.97)) | mirror(y) | mat("TireBlack", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.78)
+seat = box(0.24, 0.13, 0.045, at=(-0.27, 0, 0.93)) | bevel(all, 0.016, 1) | mat("TireBlack", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.68)
+crank = cyl(0.08, 0.02, segs=18, axis=y, at=(-0.08, -0.05, 0.36)) | mat("RimSilver", color=(0.82, 0.84, 0.88), metallic=0.90, roughness=0.22)
+pedals = box(0.08, 0.07, 0.02, at=(-0.08, -0.14, 0.24)) | mat("TireBlack", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.72)

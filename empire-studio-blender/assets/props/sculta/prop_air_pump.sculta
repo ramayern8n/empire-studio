@@ -1,0 +1,23 @@
+# Heavy-Duty Yellow & Black Electric Air Pump (matches hook-6.mp4 + glowing MAX red LED gauge!)
+base = box(0.28, 0.20, 0.035) | bevel(all, 0.008) | move(0, 0, 0.018) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.48)
+body = box(0.24, 0.17, 0.17) | bevel(all, 0.020) | move(0, 0, 0.12) | mat("PumpYellow", color=(0.92, 0.72, 0.04), metallic=0.05, roughness=0.34)
+grill_l = box(0.02, 0.12, 0.11) | bevel(all, 0.004) | move(-0.122, 0, 0.12) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.48)
+grill_r = box(0.02, 0.12, 0.11) | bevel(all, 0.004) | move(0.122, 0, 0.12) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.48)
+top_cap = box(0.22, 0.15, 0.035) | bevel(all, 0.008) | move(0, 0, 0.215) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.48)
+
+# Carry handle
+h_l = box(0.024, 0.028, 0.06) | move(-0.065, 0, 0.255) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.48)
+h_r = box(0.024, 0.028, 0.06) | move(0.065, 0, 0.255) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.48)
+h_top = box(0.155, 0.030, 0.026) | bevel(all, 0.006) | move(0, 0, 0.285) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.48)
+
+# High-pressure outlet nozzle on top-right
+nozzle_base = cyl(0.034, 0.05, segs=18) | move(0.07, 0.035, 0.25) | mat("DarkSteel", color=(0.20, 0.22, 0.25), metallic=0.80, roughness=0.28)
+nozzle_tip = cyl(0.020, 0.06, segs=16) | move(0.07, 0.035, 0.295) | mat("Brass", color=(0.82, 0.64, 0.22), metallic=0.88, roughness=0.22)
+
+# Front glowing MAX pressure dial & warning LEDs (facing -Y toward camera!)
+dial_bezel = cyl(0.052, 0.026, segs=24) | rot(90, 0, 0) | move(-0.038, -0.090, 0.135) | mat("DarkSteel", color=(0.18, 0.20, 0.22), metallic=0.82, roughness=0.25)
+dial_face = cyl(0.042, 0.010, segs=24) | rot(90, 0, 0) | move(-0.038, -0.100, 0.135) | mat("LedGlowRed", color=(1.0, 0.12, 0.05), metallic=0.0, roughness=0.15)
+dial_needle = box(0.006, 0.008, 0.034) | rot(0, 48, 0) | move(-0.026, -0.107, 0.145) | mat("BlackPlastic", color=(0.03, 0.03, 0.03), metallic=0.0, roughness=0.35)
+switch_box = box(0.048, 0.022, 0.048) | bevel(all, 0.004) | move(0.065, -0.088, 0.135) | mat("BlackPlastic", color=(0.06, 0.06, 0.07), metallic=0.1, roughness=0.45)
+switch_red = box(0.032, 0.020, 0.032) | rot(18, 0, 0) | move(0.065, -0.097, 0.135) | mat("LedGlowRed", color=(1.0, 0.14, 0.06), metallic=0.0, roughness=0.18)
+led_bar = box(0.15, 0.012, 0.018) | move(0.0, -0.090, 0.065) | mat("LedGlowRed", color=(1.0, 0.08, 0.04), metallic=0.0, roughness=0.15)

@@ -1,0 +1,8 @@
+# Round Waiter Serving Tray (Stainless Steel Rim + Dark Non-Slip Mat)
+
+tray_body = revolve([
+    (0.0, 0.0), (0.215, 0.0), (0.238, 0.014), (0.244, 0.026),
+    (0.234, 0.028), (0.214, 0.012), (0.0, 0.010)
+], segs=40) | mat("SteelChrome", color=(0.86, 0.88, 0.91), metallic=0.95, roughness=0.16)
+
+grip_pad = cyl(0.205, 0.003, segs=36, at=(0, 0, 0.012)) | mat("TrayPad", color=(0.12, 0.12, 0.14), metallic=0.0, roughness=0.82)

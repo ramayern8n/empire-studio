@@ -1,0 +1,27 @@
+# Studio root repo (branch studio-root): ONLY light text/code. Heavy files live on the personal Google Drive ("Empire Studio Assets").
+/*
+!/.gitignore
+!/CLAUDE.md
+!/AGENTS.md
+!/ESTADO-ATUAL-PROJETOS.md
+!/empire-studio-blender/
+!/ideias/
+/empire-studio-blender/**
+!/empire-studio-blender/**/
+!/empire-studio-blender/**/*.py
+!/empire-studio-blender/**/*.ps1
+!/empire-studio-blender/**/*.sh
+!/empire-studio-blender/**/*.md
+!/empire-studio-blender/**/*.txt
+!/empire-studio-blender/**/*.csv
+!/empire-studio-blender/**/*.toml
+!/empire-studio-blender/**/*.sculta
+!/empire-studio-blender/**/*.json
+/ideias/**
+!/ideias/**/
+!/ideias/**/*.md
+!/ideias/**/*.txt
+!/ideias/**/*.json
+__pycache__/
+node_modules/
+*.pyc

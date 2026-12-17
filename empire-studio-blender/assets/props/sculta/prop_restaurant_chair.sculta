@@ -1,0 +1,21 @@
+# Upscale Turkish Restaurant Upholstered Dining Armchair (Cream Velvet + Dark Walnut Legs)
+
+# 4 tapered walnut legs (Z=0..0.44)
+leg_fl = cyl(0.022, 0.44, segs=14, at=(-0.22, -0.20, 0.22)) | mat("WalnutWood", color=(0.16, 0.10, 0.06), metallic=0.0, roughness=0.45)
+leg_fr = cyl(0.022, 0.44, segs=14, at=(0.22, -0.20, 0.22)) | mat("WalnutWood", color=(0.16, 0.10, 0.06), metallic=0.0, roughness=0.45)
+leg_bl = cyl(0.022, 0.44, segs=14, at=(-0.22, 0.20, 0.22)) | mat("WalnutWood", color=(0.16, 0.10, 0.06), metallic=0.0, roughness=0.45)
+leg_br = cyl(0.022, 0.44, segs=14, at=(0.22, 0.20, 0.22)) | mat("WalnutWood", color=(0.16, 0.10, 0.06), metallic=0.0, roughness=0.45)
+
+# Brass foot tips for upscale look
+tip_fl = cyl(0.023, 0.05, segs=14, at=(-0.22, -0.20, 0.025)) | mat("BrassGold", color=(0.82, 0.66, 0.26), metallic=0.92, roughness=0.22)
+tip_fr = cyl(0.023, 0.05, segs=14, at=(0.22, -0.20, 0.025)) | mat("BrassGold", color=(0.82, 0.66, 0.26), metallic=0.92, roughness=0.22)
+tip_bl = cyl(0.023, 0.05, segs=14, at=(-0.22, 0.20, 0.22 - 0.195)) | mat("BrassGold", color=(0.82, 0.66, 0.26), metallic=0.92, roughness=0.22)
+tip_br = cyl(0.023, 0.05, segs=14, at=(0.22, 0.20, 0.22 - 0.195)) | mat("BrassGold", color=(0.82, 0.66, 0.26), metallic=0.92, roughness=0.22)
+
+# Plush beige/cream seat cushion (seat top at Z=0.50)
+seat = box(0.56, 0.54, 0.11, at=(0, 0, 0.445)) | bevel(all, 0.032, 2) | mat("CreamVelvet", color=(0.76, 0.72, 0.66), metallic=0.0, roughness=0.86)
+
+# Curved wrap-around backrest (at +Y so sitting character faces -Y toward table/camera!)
+back = box(0.56, 0.11, 0.42, at=(0, 0.23, 0.68)) | bevel(all, 0.035, 2) | mat("CreamVelvet", color=(0.76, 0.72, 0.66), metallic=0.0, roughness=0.86)
+arm_l = box(0.10, 0.44, 0.24, at=(-0.26, 0.03, 0.60)) | bevel(all, 0.030, 2) | mat("CreamVelvet", color=(0.76, 0.72, 0.66), metallic=0.0, roughness=0.86)
+arm_r = box(0.10, 0.44, 0.24, at=(0.26, 0.03, 0.60)) | bevel(all, 0.030, 2) | mat("CreamVelvet", color=(0.76, 0.72, 0.66), metallic=0.0, roughness=0.86)

@@ -1,0 +1,9 @@
+# Breakaway Stainless Lid for Turkish Double Teapot (origin at bottom lip Z=0)
+
+lid_dome = revolve([
+    (0.0, 0.0), (0.068, 0.0), (0.072, 0.008), (0.058, 0.022),
+    (0.028, 0.036), (0.014, 0.040), (0.0, 0.040)
+], segs=32) | mat("SteelChrome", color=(0.86, 0.88, 0.91), metallic=0.96, roughness=0.14)
+
+knob_stem = cyl(0.008, 0.018, segs=16, at=(0, 0, 0.045)) | mat("SteelChrome", color=(0.86, 0.88, 0.91), metallic=0.96, roughness=0.14)
+knob_top = sphere(0.018, at=(0, 0, 0.062)) | mat("BakeliteBlack", color=(0.07, 0.07, 0.08), metallic=0.08, roughness=0.34)

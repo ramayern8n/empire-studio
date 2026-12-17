@@ -1,0 +1,17 @@
+# American High School Wall-Mounted Water Fountain + Bottle Filler (Elkay-style)
+
+
+# Backplate + lower cooler box mounted against Y=0 wall, protruding toward -Y
+backplate = box(0.50, 0.04, 1.18, at=(0, -0.02, 1.08)) | bevel(all, 0.008, 1) | mat("Stainless", color=(0.76, 0.80, 0.85), metallic=0.88, roughness=0.26)
+cooler_box = box(0.46, 0.44, 0.42, at=(0, -0.22, 0.72)) | bevel(vertical, 0.02, 2) | mat("Stainless", color=(0.76, 0.80, 0.85), metallic=0.88, roughness=0.26)
+basin = box(0.42, 0.40, 0.09, at=(0, -0.22, 0.96)) | cut(box(0.32, 0.30, 0.08, at=(0, -0.22, 0.99))) | bevel(top_rim, 0.012, 2) | mat("Stainless", color=(0.76, 0.80, 0.85), metallic=0.88, roughness=0.26)
+drain = cyl(0.032, 0.012, segs=16, at=(0, -0.18, 0.955)) | mat("DarkTrim",  color=(0.10, 0.12, 0.15), metallic=0.25, roughness=0.45)
+bubbler = cyl(0.016, 0.08, segs=14, at=(0.10, -0.32, 1.03), rot=(22, 0, 0)) | mat("Chrome",    color=(0.90, 0.93, 0.96), metallic=0.96, roughness=0.12)
+push_bar = box(0.28, 0.025, 0.06, at=(0, -0.445, 0.86)) | bevel(all, 0.005, 1) | mat("FilterBlue",color=(0.12, 0.46, 0.86), metallic=0.10, roughness=0.35)
+
+# Upper Bottle-Filling Station Alcove
+filler_housing = box(0.44, 0.14, 0.56, at=(0, -0.09, 1.38)) | bevel(vertical, 0.015, 2) | cut(box(0.32, 0.12, 0.36, at=(0, -0.12, 1.32))) | mat("Stainless", color=(0.76, 0.80, 0.85), metallic=0.88, roughness=0.26)
+filler_trim = box(0.34, 0.02, 0.09, at=(0, -0.16, 1.58)) | mat("DarkTrim",  color=(0.10, 0.12, 0.15), metallic=0.25, roughness=0.45)
+filler_led = box(0.14, 0.012, 0.03, at=(0, -0.17, 1.58)) | mat("GreenLED",  color=(0.18, 0.96, 0.45), metallic=0.0,  roughness=0.15, emissive=(0.18, 0.96, 0.45))
+filler_nozzle = cyl(0.014, 0.04, segs=12, at=(0, -0.11, 1.49)) | mat("Chrome",    color=(0.90, 0.93, 0.96), metallic=0.96, roughness=0.12)
+drip_tray = box(0.30, 0.10, 0.02, at=(0, -0.11, 1.14)) | mat("DarkTrim",  color=(0.10, 0.12, 0.15), metallic=0.25, roughness=0.45)

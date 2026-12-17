@@ -1,0 +1,12 @@
+# Detailed School Backpack — Reusable Prop (NEVER purple; navy/teal/red variants!)
+
+
+main_body = box(0.34, 0.18, 0.44, at=(0, 0, 0.22)) | bevel(all, 0.045, 3) | mat("BagFabric",  color=(0.12, 0.34, 0.56), metallic=0.0,  roughness=0.78)
+front_pocket = box(0.28, 0.09, 0.22, at=(0, -0.11, 0.15)) | bevel(all, 0.028, 2) | mat("BagPocket",  color=(0.08, 0.24, 0.42), metallic=0.0,  roughness=0.82)
+zip_main = box(0.28, 0.014, 0.012, at=(0, -0.082, 0.38)) | mat("ZipperMetal",color=(0.76, 0.78, 0.82), metallic=0.88, roughness=0.25)
+zip_front = box(0.23, 0.012, 0.010, at=(0, -0.152, 0.22)) | mat("ZipperMetal",color=(0.76, 0.78, 0.82), metallic=0.88, roughness=0.25)
+top_loop = arc_tube(center=(0, 0.01, 0.44), rx=0.045, rz=0.045, start=0, end=180, r=0.011) | mat("BagStrap",   color=(0.12, 0.13, 0.16), metallic=0.05, roughness=0.75)
+strap_l = box(0.055, 0.018, 0.34, at=(-0.10, 0.095, 0.22), rot=(-4, 0, 0)) | bevel(all, 0.005, 1) | mat("BagStrap",   color=(0.12, 0.13, 0.16), metallic=0.05, roughness=0.75)
+strap_r = strap_l | mirror(x) | mat("BagStrap",   color=(0.12, 0.13, 0.16), metallic=0.05, roughness=0.75)
+side_mesh_l = box(0.03, 0.11, 0.16, at=(-0.175, -0.01, 0.12)) | bevel(all, 0.008, 1) | mat("BagStrap",   color=(0.12, 0.13, 0.16), metallic=0.05, roughness=0.75)
+side_mesh_r = side_mesh_l | mirror(x) | mat("BagStrap",   color=(0.12, 0.13, 0.16), metallic=0.05, roughness=0.75)

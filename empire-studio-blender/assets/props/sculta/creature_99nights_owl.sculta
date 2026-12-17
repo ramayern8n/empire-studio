@@ -1,0 +1,41 @@
+# 99 Nights in the Forest: The Owl (100% Faithful to User Reference Photos #4 & #5! Facing -Y, Z-up, ~1.85m tall)
+# Eerie snowy WHITE humanoid barn-owl monster with huge spread white feathered wings,
+# giant pitch-black eyes, red-orange beak over wide grinning black mouth,
+# grey clawed human-like arms reaching outward, and grey 3-toed bird feet with black talons!
+
+# Grey bird legs & 3-toed talon feet with black claws
+legs = cyl(0.068, 0.44, segs=14, at=(-0.22, 0.0, 0.28)) | mirror(x) | mat("OwlGrey", color=(0.46, 0.50, 0.54), roughness=0.58)
+ankle = sphere(0.095) | scale(1.15, 1.25, 0.72) | move(-0.22, -0.03, 0.07) | mirror(x) | mat("OwlGrey", color=(0.46, 0.50, 0.54), roughness=0.58)
+toe_c = cyl(0.034, 0.22, segs=10, at=(-0.22, -0.14, 0.05), rot=(90, 0, 0)) | mirror(x) | mat("OwlGrey", color=(0.46, 0.50, 0.54), roughness=0.58)
+toe_o = cyl(0.032, 0.20, segs=10, at=(-0.31, -0.11, 0.05), rot=(90, 0, 34)) | mirror(x) | mat("OwlGrey", color=(0.46, 0.50, 0.54), roughness=0.58)
+toe_i = cyl(0.032, 0.19, segs=10, at=(-0.13, -0.11, 0.05), rot=(90, 0, -28)) | mirror(x) | mat("OwlGrey", color=(0.46, 0.50, 0.54), roughness=0.58)
+talon_c = cone(0.028, 0.004, 0.095, at=(-0.22, -0.26, 0.045), rot=(105, 0, 0)) | mirror(x) | mat("OwlBlack", color=(0.04, 0.04, 0.05), roughness=0.28)
+talon_o = cone(0.026, 0.004, 0.090, at=(-0.37, -0.21, 0.045), rot=(105, 0, 34)) | mirror(x) | mat("OwlBlack", color=(0.04, 0.04, 0.05), roughness=0.28)
+talon_i = cone(0.026, 0.004, 0.085, at=(-0.08, -0.21, 0.045), rot=(105, 0, -28)) | mirror(x) | mat("OwlBlack", color=(0.04, 0.04, 0.05), roughness=0.28)
+
+# Snowy-white feathered thighs, body & fanned tail feathers
+thighs = sphere(0.18) | scale(0.95, 1.05, 1.35) | move(-0.20, 0.0, 0.62) | mirror(x) | mat("OwlWhite", color=(0.93, 0.94, 0.96), roughness=0.68)
+body = sphere(0.36) | scale(1.06, 0.96, 1.38) | move(0, 0.0, 1.00) | mat("OwlWhite", color=(0.93, 0.94, 0.96), roughness=0.68)
+tail = extrude2d([(-0.22, 0.0), (0.22, 0.0), (0.30, -0.34), (0.14, -0.28), (0.0, -0.38), (-0.14, -0.28), (-0.30, -0.34)], -0.035, 0.035) | rot(78, 0, 0) | move(0, 0.24, 0.62) | mat("OwlWhite", color=(0.90, 0.91, 0.94), roughness=0.70)
+
+# Creepy grey human-like arms emerging from white feathered sleeves with clawed hands!
+sleeves = cone(0.14, 0.09, 0.24, at=(-0.38, -0.02, 1.04), rot=(0, -56, 0)) | mirror(x) | mat("OwlWhite", color=(0.93, 0.94, 0.96), roughness=0.68)
+arms = tube([(-0.44, -0.02, 1.00), (-0.72, -0.08, 0.84), (-0.88, -0.14, 0.62)], r=0.068) | mirror(x) | mat("OwlGrey", color=(0.46, 0.50, 0.54), roughness=0.58)
+hands = sphere(0.088) | scale(0.9, 1.05, 1.1) | move(-0.90, -0.16, 0.56) | mirror(x) | mat("OwlGrey", color=(0.46, 0.50, 0.54), roughness=0.58)
+fingers = cone(0.024, 0.004, 0.12, at=(-0.90, -0.20, 0.45), rot=(165, 0, 0)) | array(3, (0.038, 0, 0)) | mirror(x) | mat("OwlGrey", color=(0.42, 0.46, 0.50), roughness=0.55)
+
+# HUGE spread snowy-white feathered wings sweeping up & outward (matching Photo #4!)
+wing_web = extrude2d([
+    (-0.24, 1.10), (-0.54, 1.38), (-1.12, 1.92),
+    (-1.04, 1.72), (-1.14, 1.62), (-0.98, 1.48),
+    (-1.06, 1.36), (-0.86, 1.24), (-0.92, 1.12),
+    (-0.68, 1.02), (-0.72, 0.92), (-0.42, 0.88),
+    (-0.24, 0.92)
+], -0.042, 0.042) | rot(90, 0, 14) | move(0.0, 0.22, 0.0) | mirror(x) | mat("OwlWhite", color=(0.94, 0.95, 0.97), roughness=0.65)
+wing_ridge = tube([(-0.24, 0.18, 1.10), (-0.64, 0.26, 1.48), (-1.10, 0.34, 1.90)], r=0.052) | mirror(x) | mat("OwlWhite", color=(0.92, 0.93, 0.95), roughness=0.66)
+
+# Iconic eerie snowy barn-owl head + giant pitch-black eyes + red-orange beak + wide black grinning mouth!
+head = sphere(0.32) | scale(1.06, 0.98, 1.08) | move(0, -0.06, 1.54) | mat("OwlWhite", color=(0.94, 0.95, 0.97), roughness=0.64)
+eyes = sphere(0.088) | scale(1.0, 0.65, 1.08) | move(-0.135, -0.315, 1.60) | mirror(x) | mat("OwlBlack", color=(0.02, 0.02, 0.025), roughness=0.10)
+mouth_grin = tube([(-0.22, -0.28, 1.46), (-0.11, -0.35, 1.37), (0.0, -0.37, 1.34), (0.11, -0.35, 1.37), (0.22, -0.28, 1.46)], r=0.056) | mat("OwlBlack", color=(0.02, 0.02, 0.025), roughness=0.85)
+beak = cone(0.058, 0.008, 0.18, at=(0, -0.38, 1.49), rot=(158, 0, 0)) | mat("OwlBeak", color=(0.88, 0.24, 0.16), roughness=0.35)

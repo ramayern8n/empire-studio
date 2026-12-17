@@ -1,0 +1,47 @@
+# 99 Nights in the Forest: The Deer (100% Faithful to User Reference Photo! Facing -Y, Z-up, ~2.45m tall)
+# Dark chocolate-brown shaggy bipedal deer with HUGE wide white eyes + big black pupils,
+# tan snout with black button nose & GIANT vertical pitch-black screaming mouth,
+# pink-lined deer ears, tall jagged black branching antlers, and dark clawed arms & hooves!
+
+# Hooves & bent deer legs
+hooves = cyl(0.088, 0.16, segs=14, at=(-0.22, -0.02, 0.08)) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.45)
+shins = cyl(0.064, 0.56, segs=14, at=(-0.22, 0.02, 0.42), rot=(-10, 0, 0)) | mirror(x) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.84)
+thighs = cyl(0.105, 0.54, segs=14, at=(-0.20, -0.04, 0.88), rot=(16, -12, 0)) | mirror(x) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.84)
+
+# Shaggy dark-brown bipedal torso + jagged fur tufts on shoulders & hips (matching silhouette!)
+pelvis = sphere(0.24) | scale(1.22, 0.90, 0.92) | move(0, 0.0, 1.18) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.84)
+torso = cyl(0.24, 0.62, segs=18, at=(0, -0.01, 1.52)) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.84)
+shoulders = sphere(0.28) | scale(1.22, 0.92, 0.96) | move(0, -0.02, 1.78) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.84)
+shoulder_tufts = cone(0.085, 0.012, 0.18, at=(-0.30, -0.02, 1.88), rot=(0, -58, 0)) | mirror(x) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.86)
+hip_tufts = cone(0.075, 0.012, 0.16, at=(-0.28, -0.02, 1.24), rot=(0, -72, 0)) | mirror(x) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.86)
+
+# Long lanky dark-brown upper arms fading into pitch-black clawed forearms & 3-fingered claws!
+u_arms = tube([(-0.28, -0.02, 1.76), (-0.48, -0.04, 1.46), (-0.64, -0.08, 1.26)], r=0.068) | mirror(x) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.84)
+f_arms = tube([(-0.62, -0.08, 1.28), (-0.82, -0.14, 1.04), (-0.94, -0.18, 0.88)], r=0.058) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.55)
+claw_thumb = tube([(-0.84, -0.15, 1.02), (-0.72, -0.18, 0.80)], r=0.026) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.45)
+claw_mid = tube([(-0.92, -0.18, 0.90), (-1.04, -0.20, 0.68)], r=0.028) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.45)
+claw_out = tube([(-0.90, -0.18, 0.92), (-1.08, -0.18, 0.78)], r=0.024) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.45)
+
+# Iconic Wide-Eyed Screaming Deer Head!
+head = sphere(0.24) | scale(1.06, 1.08, 1.12) | move(0, -0.08, 2.16) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.80)
+cheek_fur = cone(0.08, 0.010, 0.16, at=(-0.22, -0.06, 2.02), rot=(0, -110, 0)) | mirror(x) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.84)
+
+# Tan/peach elongated vertical snout + black button nose + GIANT vertical black screaming mouth!
+snout_top = sphere(0.145) | scale(0.92, 0.95, 1.08) | move(0, -0.26, 2.16) | mat("DeerTan", color=(0.90, 0.68, 0.54), roughness=0.62)
+jaw_drop = box(0.24, 0.18, 0.42, at=(0, -0.27, 1.96)) | bevel(all, 0.065, 2) | mat("DeerTan", color=(0.90, 0.68, 0.54), roughness=0.62)
+mouth_void = box(0.17, 0.08, 0.30, at=(0, -0.345, 1.94)) | bevel(all, 0.035, 2) | mat("DeerVoid", color=(0.015, 0.012, 0.015), roughness=0.95)
+nose = sphere(0.052) | scale(1.15, 0.75, 0.95) | move(0, -0.385, 2.17) | mat("DeerBlack", color=(0.03, 0.03, 0.03), roughness=0.22)
+
+# HUGE wide unblinking white eyes with giant pitch-black pupils (100% signature 99 Nights look!)
+eye_white = sphere(0.105) | scale(0.95, 0.68, 1.12) | move(-0.115, -0.265, 2.30) | mirror(x) | mat("DeerEyeWhite", color=(0.98, 0.98, 0.98), roughness=0.14, emissive=(0.85, 0.85, 0.85))
+eye_pupil = sphere(0.072) | scale(0.92, 0.55, 1.10) | move(-0.108, -0.315, 2.31) | mirror(x) | mat("DeerBlack", color=(0.015, 0.015, 0.015), roughness=0.08)
+
+# Pointed dark-brown deer ears with pink inner lining!
+ears_out = cone(0.092, 0.016, 0.28, at=(-0.28, -0.08, 2.38), rot=(-6, -56, 0)) | mirror(x) | mat("DeerFur", color=(0.19, 0.10, 0.055), roughness=0.80)
+ears_pink = cone(0.058, 0.010, 0.21, at=(-0.27, -0.13, 2.37), rot=(-6, -56, 0)) | mirror(x) | mat("DeerEarPink", color=(0.76, 0.34, 0.48), roughness=0.58)
+
+# Tall jagged BLACK branching antlers (matching Photo #1!)
+antler_main = tube([(-0.11, -0.06, 2.38), (-0.30, -0.04, 2.66), (-0.48, -0.02, 2.94), (-0.54, -0.04, 3.24)], r=0.036) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.45)
+antler_b1 = tube([(-0.18, -0.06, 2.48), (-0.22, -0.10, 2.86)], r=0.028) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.45)
+antler_b2 = tube([(-0.34, -0.04, 2.72), (-0.26, -0.06, 3.16)], r=0.026) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.45)
+antler_b3 = tube([(-0.42, -0.03, 2.84), (-0.68, -0.06, 3.04)], r=0.024) | mirror(x) | mat("DeerBlack", color=(0.04, 0.035, 0.035), roughness=0.45)

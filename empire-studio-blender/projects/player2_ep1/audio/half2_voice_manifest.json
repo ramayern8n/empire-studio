@@ -1,0 +1,674 @@
+[
+  {
+    "line": 79,
+    "block": "b5",
+    "speaker": "kyle",
+    "file": "v079_kyle.wav",
+    "dur": 3.52,
+    "prompt": "[sneering, smug] Careful, Rope Boy. Floor's still slippery."
+  },
+  {
+    "line": 80,
+    "block": "b5",
+    "speaker": "brian",
+    "file": "v080_brian.wav",
+    "dur": 1.52,
+    "prompt": "[calm, confident] Not today."
+  },
+  {
+    "line": 81,
+    "block": "b5",
+    "speaker": "kyle",
+    "file": "v081_kyle.wav",
+    "dur": 1.84,
+    "prompt": "[furious, spluttering] ...That was luck!"
+  },
+  {
+    "line": 82,
+    "block": "b5",
+    "speaker": "marcus",
+    "file": "v082_marcus.wav",
+    "dur": 3.92,
+    "prompt": "[laughing] Dude, you've got spaghetti all over your jacket!"
+  },
+  {
+    "line": 83,
+    "block": "b5",
+    "speaker": "brian_vo",
+    "file": "v083_brian_vo.wav",
+    "dur": 4.08,
+    "prompt": "[confident, cool] Every joke he made about me, I paid back. With interest."
+  },
+  {
+    "line": 84,
+    "block": "b5",
+    "speaker": "kyle",
+    "file": "v084_kyle.wav",
+    "dur": 2.64,
+    "prompt": "[furious, shouting] Gate-to-gate race! Right now!"
+  },
+  {
+    "line": 85,
+    "block": "b5",
+    "speaker": "marcus",
+    "file": "v085_marcus.wav",
+    "dur": 3.84,
+    "prompt": "[hyped, excited] Everybody, live! Rope Boy versus Kyle!"
+  },
+  {
+    "line": 86,
+    "block": "b5",
+    "speaker": "brian",
+    "file": "v086_brian.wav",
+    "dur": 2.24,
+    "prompt": "[low, intense] Skill: Overclock."
+  },
+  {
+    "line": 87,
+    "block": "b5",
+    "speaker": "marcus",
+    "file": "v087_marcus.wav",
+    "dur": 5.28,
+    "prompt": "[screaming, stunned] Wait\u2014HE'S A BLUR! Brian takes the lead! Who IS this guy?!"
+  },
+  {
+    "line": 88,
+    "block": "b5",
+    "speaker": "kyle",
+    "file": "v088_kyle.wav",
+    "dur": 2.72,
+    "prompt": "[gasping, panicked] No, no, no, no!"
+  },
+  {
+    "line": 89,
+    "block": "b5",
+    "speaker": "crowd",
+    "file": "v089_crowd.wav",
+    "dur": 2.96,
+    "prompt": "[cheering, chanting loudly] Brian! Brian! Brian!"
+  },
+  {
+    "line": 90,
+    "block": "b5",
+    "speaker": "brian",
+    "file": "v090_brian.wav",
+    "dur": 5.12,
+    "prompt": "[smirking, cool] Nice jacket, Kyle. Looks great with spaghetti sauce."
+  },
+  {
+    "line": 91,
+    "block": "b5",
+    "speaker": "system",
+    "file": "v091_system.wav",
+    "dur": 4.96,
+    "prompt": "[cheerful, polite] Bonus Quest: post the clip! Reward: one thousand XP!"
+  },
+  {
+    "line": 92,
+    "block": "b6",
+    "speaker": "brian_vo",
+    "file": "v092_brian_vo.wav",
+    "dur": 5.12,
+    "prompt": "[quiet, reflective] I posted it. It felt incredible. For about twenty-four hours."
+  },
+  {
+    "line": 93,
+    "block": "b6",
+    "speaker": "marcus",
+    "file": "v093_marcus.wav",
+    "dur": 4.88,
+    "prompt": "[thrilled, hyped] Forty thousand views! Sit with us, man\u2014forget the nerd table!"
+  },
+  {
+    "line": 94,
+    "block": "b6",
+    "speaker": "josh",
+    "file": "v094_josh.wav",
+    "dur": 2.88,
+    "prompt": "[quiet, hurt] Hey. You skipped practice again."
+  },
+  {
+    "line": 95,
+    "block": "b6",
+    "speaker": "brian",
+    "file": "v095_brian.wav",
+    "dur": 3.84,
+    "prompt": "[cold, dismissive] I'm level thirty, Josh. I don't need practice anymore."
+  },
+  {
+    "line": 96,
+    "block": "b6",
+    "speaker": "maya",
+    "file": "v096_maya.wav",
+    "dur": 4.08,
+    "prompt": "[quiet, disappointed] ...Honestly? I liked the guy with a meatball on his head better."
+  },
+  {
+    "line": 97,
+    "block": "b6",
+    "speaker": "nana_vm",
+    "file": "v097_nana_vm.wav",
+    "dur": 4.72,
+    "prompt": "[warm, gentle, slightly worried] Brian, honey? Your soup got cold. Call me when you can."
+  },
+  {
+    "line": 98,
+    "block": "b6",
+    "speaker": "system",
+    "file": "v098_system.wav",
+    "dur": 4.08,
+    "prompt": "[cheerful, chilling] Humanity: thirty-one percent! Great progress!"
+  },
+  {
+    "line": 99,
+    "block": "b6",
+    "speaker": "brian",
+    "file": "v099_brian.wav",
+    "dur": 2.0,
+    "prompt": "[confused, startled] ...Wait. \"Progress\"?!"
+  },
+  {
+    "line": 100,
+    "block": "b6",
+    "speaker": "brian",
+    "file": "v100_brian.wav",
+    "dur": 1.04,
+    "prompt": "[whispering, cautious] Kyle?"
+  },
+  {
+    "line": 101,
+    "block": "b6",
+    "speaker": "kyle",
+    "file": "v101_kyle.wav",
+    "dur": 4.72,
+    "prompt": "[tired, hollow] Come to gloat? Pull up a chair. There are nineteen empty ones."
+  },
+  {
+    "line": 102,
+    "block": "b6",
+    "speaker": "brian",
+    "file": "v102_brian.wav",
+    "dur": 1.68,
+    "prompt": "[quiet, gentle] Where are your parents?"
+  },
+  {
+    "line": 103,
+    "block": "b6",
+    "speaker": "kyle",
+    "file": "v103_kyle.wav",
+    "dur": 7.68,
+    "prompt": "[flat, sad] Milan. Or Singapore. My dad promised he'd make my birthday. He wired five hundred bucks instead."
+  },
+  {
+    "line": 104,
+    "block": "b6",
+    "speaker": "brian",
+    "file": "v104_brian.wav",
+    "dur": 2.8,
+    "prompt": "[softly] ...Kyle, why did you click Accept?"
+  },
+  {
+    "line": 105,
+    "block": "b6",
+    "speaker": "kyle",
+    "file": "v105_kyle.wav",
+    "dur": 5.84,
+    "prompt": "[quiet, bitter] Because I wanted somebody to look at me. And once I saw the penalty... I couldn't stop."
+  },
+  {
+    "line": 106,
+    "block": "b6",
+    "speaker": "kyle",
+    "file": "v106_kyle.wav",
+    "dur": 7.44,
+    "prompt": "[serious, grim] Every Player gets a Target. Mine was \"humiliate the weakest kid in range\u2014or get deleted.\" You."
+  },
+  {
+    "line": 107,
+    "block": "b6",
+    "speaker": "brian",
+    "file": "v107_brian.wav",
+    "dur": 2.08,
+    "prompt": "[slowly, horrified] And my target..."
+  },
+  {
+    "line": 108,
+    "block": "b6",
+    "speaker": "kyle",
+    "file": "v108_kyle.wav",
+    "dur": 5.84,
+    "prompt": "[grim] Was me. Look at last year's photo. Nobody even remembers who stood next to the trophy."
+  },
+  {
+    "line": 109,
+    "block": "b6",
+    "speaker": "kyle",
+    "file": "v109_kyle.wav",
+    "dur": 6.64,
+    "prompt": "[low, heavy] When our levels match, the Final Quest locks in. Winner stays. Loser gets deleted."
+  },
+  {
+    "line": 110,
+    "block": "b6",
+    "speaker": "brian",
+    "file": "v110_brian.wav",
+    "dur": 1.28,
+    "prompt": "[shocked, whispering] Deleted?!"
+  },
+  {
+    "line": 111,
+    "block": "b6",
+    "speaker": "system",
+    "file": "v111_system.wav",
+    "dur": 7.28,
+    "prompt": "[cheerful, crisp] Levels matched: thirty-eight to thirty-eight! Final Quest unlocked! Friday, three P.M., school gym!"
+  },
+  {
+    "line": 112,
+    "block": "b7",
+    "speaker": "josh",
+    "file": "v112_josh.wav",
+    "dur": 3.52,
+    "prompt": "[pleading, worried] Brian, stop! You haven't slept in two days!"
+  },
+  {
+    "line": 113,
+    "block": "b7",
+    "speaker": "brian",
+    "file": "v113_brian.wav",
+    "dur": 4.24,
+    "prompt": "[ragged, terrified, frantic] If I lose tomorrow, I disappear, Josh! I don't need sleep!"
+  },
+  {
+    "line": 114,
+    "block": "b7",
+    "speaker": "josh",
+    "file": "v114_josh.wav",
+    "dur": 1.36,
+    "prompt": "[soft, heartfelt] You need us."
+  },
+  {
+    "line": 115,
+    "block": "b7",
+    "speaker": "brian",
+    "file": "v115_brian.wav",
+    "dur": 3.44,
+    "prompt": "[snapping, furious, shouting] I don't need ANYONE! Skill: Overclock!"
+  },
+  {
+    "line": 116,
+    "block": "b7",
+    "speaker": "system",
+    "file": "v116_system.wav",
+    "dur": 6.88,
+    "prompt": "[bright, chilling, polite] Humanity: zero percent. Congratulations! Cold Mode unlocked. All distractions removed."
+  },
+  {
+    "line": 117,
+    "block": "b7",
+    "speaker": "josh",
+    "file": "v117_josh.wav",
+    "dur": 2.48,
+    "prompt": "[quiet, heartbroken] ...I don't even know who you are anymore."
+  },
+  {
+    "line": 118,
+    "block": "b7",
+    "speaker": "nana",
+    "file": "v118_nana.wav",
+    "dur": 2.56,
+    "prompt": "[softly, warm, hopeful] Brian? I made your favorite..."
+  },
+  {
+    "line": 119,
+    "block": "b7",
+    "speaker": "brian",
+    "file": "v119_brian.wav",
+    "dur": 1.6,
+    "prompt": "[dead flat, cold, monotone] Busy, Nana."
+  },
+  {
+    "line": 120,
+    "block": "b7",
+    "speaker": "brian_vo",
+    "file": "v120_brian_vo.wav",
+    "dur": 5.2,
+    "prompt": "[flat, hollow, quiet] The worst thing about zero percent? You don't feel cold. You don't feel anything."
+  },
+  {
+    "line": 121,
+    "block": "b8",
+    "speaker": "system",
+    "file": "v121_system.wav",
+    "dur": 3.36,
+    "prompt": "[calm, solemn] Final Quest. Nine seconds remaining."
+  },
+  {
+    "line": 122,
+    "block": "b8",
+    "speaker": "kyle",
+    "file": "v122_kyle.wav",
+    "dur": 2.24,
+    "prompt": "[low, pained, regretful] Nothing personal, Brian."
+  },
+  {
+    "line": 123,
+    "block": "b8",
+    "speaker": "thought",
+    "file": "v123_thought.wav",
+    "dur": 2.56,
+    "prompt": "[soft, emotional, surprised] ...Josh. You still came."
+  },
+  {
+    "line": 124,
+    "block": "b8",
+    "speaker": "brian",
+    "file": "v124_brian.wav",
+    "dur": 3.68,
+    "prompt": "[sharp, grinning, confident] Wait. I finally read the fine print, Kyle."
+  },
+  {
+    "line": 125,
+    "block": "b8",
+    "speaker": "kyle",
+    "file": "v125_kyle.wav",
+    "dur": 2.56,
+    "prompt": "[confused, urgent] What are you doing?! Five seconds!"
+  },
+  {
+    "line": 126,
+    "block": "b8",
+    "speaker": "brian",
+    "file": "v126_brian.wav",
+    "dur": 6.56,
+    "prompt": "[steady, intense, smart] The rule says the loser gets deleted. It's math! If we're on the SAME team... there IS no loser."
+  },
+  {
+    "line": 127,
+    "block": "b8",
+    "speaker": "brian",
+    "file": "v127_brian.wav",
+    "dur": 2.96,
+    "prompt": "[clear, heroic] Invite to Party: Kyle!"
+  },
+  {
+    "line": 128,
+    "block": "b8",
+    "speaker": "system",
+    "file": "v128_system.wav",
+    "dur": 3.92,
+    "prompt": "[alarmed, glitching, urgent] Error! Invite rejected! Players must remain enemies!"
+  },
+  {
+    "line": 129,
+    "block": "b8",
+    "speaker": "kyle",
+    "file": "v129_kyle.wav",
+    "dur": 4.8,
+    "prompt": "[shaking, emotional] If this fails, we BOTH get deleted! Why would you risk that for me?!"
+  },
+  {
+    "line": 130,
+    "block": "b8",
+    "speaker": "brian",
+    "file": "v130_brian.wav",
+    "dur": 2.56,
+    "prompt": "[quiet, honest, warm] Because nobody ever teamed up with you."
+  },
+  {
+    "line": 131,
+    "block": "b8",
+    "speaker": "kyle",
+    "file": "v131_kyle.wav",
+    "dur": 1.28,
+    "prompt": "[whispering, emotional] ...Accept."
+  },
+  {
+    "line": 132,
+    "block": "b8",
+    "speaker": "system",
+    "file": "v132_system.wav",
+    "dur": 7.44,
+    "prompt": "[glitching wildly, alarmed] Critical error! No loser detected! Divide by zero! Stealth mode offline! Spawning Antivirus: The Trial!"
+  },
+  {
+    "line": 133,
+    "block": "b8",
+    "speaker": "marcus",
+    "file": "v133_marcus.wav",
+    "dur": 3.68,
+    "prompt": "[screaming, stunned] WAIT\u2014ARE THOSE GIANT FLOATING WINDOWS?!"
+  },
+  {
+    "line": 134,
+    "block": "b8",
+    "speaker": "kyle",
+    "file": "v134_kyle.wav",
+    "dur": 2.0,
+    "prompt": "[fierce, shouting] Eat Level Thirty-Eight!"
+  },
+  {
+    "line": 135,
+    "block": "b8",
+    "speaker": "kyle",
+    "file": "v135_kyle.wav",
+    "dur": 1.68,
+    "prompt": "[panicking, shocked] Zero damage?!"
+  },
+  {
+    "line": 136,
+    "block": "b8",
+    "speaker": "brian",
+    "file": "v136_brian.wav",
+    "dur": 6.0,
+    "prompt": "[excited, urgent, brilliant] It's a computer! It predicts normal attacks! Everybody\u2014do something SO STUPID it can't calculate it!"
+  },
+  {
+    "line": 137,
+    "block": "b8",
+    "speaker": "erik",
+    "file": "v137_erik.wav",
+    "dur": 2.64,
+    "prompt": "[timid, yelling heroically] I'M THROWING MY TUNA SANDWICH!"
+  },
+  {
+    "line": 138,
+    "block": "b8",
+    "speaker": "system",
+    "file": "v138_system.wav",
+    "dur": 4.08,
+    "prompt": "[short-circuiting, confused] Tuna... sandwich?! Cannot calculate! Critical hit!"
+  },
+  {
+    "line": 139,
+    "block": "b8",
+    "speaker": "maya",
+    "file": "v139_maya.wav",
+    "dur": 3.84,
+    "prompt": "[grinning, playful, shouting] Backwards blind shot\u2014try calculating THAT!"
+  },
+  {
+    "line": 140,
+    "block": "b8",
+    "speaker": "josh",
+    "file": "v140_josh.wav",
+    "dur": 2.32,
+    "prompt": "[shouting, hyped] Brian! Kyle! NOW!"
+  },
+  {
+    "line": 141,
+    "block": "b8",
+    "speaker": "system",
+    "file": "v141_system.wav",
+    "dur": 3.6,
+    "prompt": "[cheerful, grand, glitching] Unauthorized Co-op Skill unlocked: BEST FRIENDS!"
+  },
+  {
+    "line": 142,
+    "block": "b8",
+    "speaker": "kyle",
+    "file": "v142_kyle.wav",
+    "dur": 2.08,
+    "prompt": "[mortified, shouting] I am NOT calling it that!"
+  },
+  {
+    "line": 143,
+    "block": "b8",
+    "speaker": "brian",
+    "file": "v143_brian.wav",
+    "dur": 3.92,
+    "prompt": "[grinning, laughing] Too late, it's locked in!"
+  },
+  {
+    "line": 144,
+    "block": "b8",
+    "speaker": "kyle",
+    "file": "v144_kyle.wav",
+    "dur": 3.84,
+    "prompt": "[groaning, then fierce shouting] ...We're renaming it later. FIRE!"
+  },
+  {
+    "line": 145,
+    "block": "b8",
+    "speaker": "system",
+    "file": "v145_system.wav",
+    "dur": 2.24,
+    "prompt": "[fading, soft, gentle] Quest... complete."
+  },
+  {
+    "line": 146,
+    "block": "b9",
+    "speaker": "system",
+    "file": "v146_system.wav",
+    "dur": 3.84,
+    "prompt": "[strangely warm, gentle] Humanity: one percent. And rising."
+  },
+  {
+    "line": 147,
+    "block": "b9",
+    "speaker": "kyle",
+    "file": "v147_kyle.wav",
+    "dur": 3.36,
+    "prompt": "[quiet, sincere, apologetic] ...I'm sorry. For the rope. For all of it."
+  },
+  {
+    "line": 148,
+    "block": "b9",
+    "speaker": "brian",
+    "file": "v148_brian.wav",
+    "dur": 1.92,
+    "prompt": "[gentle, smiling] Tell Josh."
+  },
+  {
+    "line": 149,
+    "block": "b9",
+    "speaker": "kyle",
+    "file": "v149_kyle.wav",
+    "dur": 3.04,
+    "prompt": "[awkward, sincere] Josh. Sorry about the locker."
+  },
+  {
+    "line": 150,
+    "block": "b9",
+    "speaker": "josh",
+    "file": "v150_josh.wav",
+    "dur": 2.32,
+    "prompt": "[grinning, playful] You owe me a pie."
+  },
+  {
+    "line": 151,
+    "block": "b9",
+    "speaker": "brian",
+    "file": "v151_brian.wav",
+    "dur": 2.88,
+    "prompt": "[quiet, sincere] And Josh... I'm sorry I pushed you."
+  },
+  {
+    "line": 152,
+    "block": "b9",
+    "speaker": "josh",
+    "file": "v152_josh.wav",
+    "dur": 5.52,
+    "prompt": "[laughing, warm] Are you kidding? You launched me fifteen feet. Best ride of my life."
+  },
+  {
+    "line": 153,
+    "block": "b9",
+    "speaker": "brian_vo",
+    "file": "v153_brian_vo.wav",
+    "dur": 8.08,
+    "prompt": "[warm, smiling, playful] Next day, Kyle sat at our table and ate his pie. He still refuses to say \"Best Friends.\" He calls it \"The Skill.\""
+  },
+  {
+    "line": 154,
+    "block": "b9",
+    "speaker": "maya",
+    "file": "v154_maya.wav",
+    "dur": 3.36,
+    "prompt": "[warm, smiling, teasing] Hey, Rope Boy. Mind if I sit here?"
+  },
+  {
+    "line": 155,
+    "block": "b9",
+    "speaker": "brian",
+    "file": "v155_brian.wav",
+    "dur": 3.52,
+    "prompt": "[flustered, happy, blushing] Uh\u2014yes! I mean, yeah, totally cool!"
+  },
+  {
+    "line": 156,
+    "block": "b9",
+    "speaker": "brian_vo",
+    "file": "v156_brian_vo.wav",
+    "dur": 6.8,
+    "prompt": "[curious, engaging] So tell me in the comments: if a System offered you power, would you hit Accept? Or would you read the fine print?"
+  },
+  {
+    "line": 157,
+    "block": "b9",
+    "speaker": "brian",
+    "file": "v157_brian.wav",
+    "dur": 3.12,
+    "prompt": "[relaxed, gentle] Nana, I think I'm done with games for a while."
+  },
+  {
+    "line": 158,
+    "block": "b9",
+    "speaker": "nana",
+    "file": "v158_nana.wav",
+    "dur": 4.88,
+    "prompt": "[warm, amused] Good. Nothing beats the old arcade anyway. Did you eat your soup?"
+  },
+  {
+    "line": 159,
+    "block": "b9",
+    "speaker": "brian",
+    "file": "v159_brian.wav",
+    "dur": 2.08,
+    "prompt": "[smiling, cheerful] Yes, Nana."
+  },
+  {
+    "line": 160,
+    "block": "b9",
+    "speaker": "nana",
+    "file": "v160_nana.wav",
+    "dur": 1.92,
+    "prompt": "[warm, chuckling] Liar."
+  },
+  {
+    "line": 161,
+    "block": "b9",
+    "speaker": "system_8b",
+    "file": "v161_system_8b.wav",
+    "dur": 3.12,
+    "prompt": "[soft, polite, mysterious] Player Zero detected. Welcome back."
+  },
+  {
+    "line": 162,
+    "block": "b9",
+    "speaker": "nana",
+    "file": "v162_nana.wav",
+    "dur": 2.32,
+    "prompt": "[calm, cool, badass smirk] ...Guess I'm coming out of retirement."
+  }
+]

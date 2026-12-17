@@ -1,0 +1,20 @@
+# Classic Turkish Tulip Tea Glass (Ince Belli) on Chrome Saucer with Rich Amber Tea
+
+# Polished stainless saucer with recessed center
+saucer = revolve([
+    (0.0, 0.0), (0.036, 0.0), (0.058, 0.010), (0.064, 0.016),
+    (0.060, 0.018), (0.034, 0.009), (0.0, 0.007)
+], segs=28) | mat("SteelSaucer", color=(0.85, 0.87, 0.90), metallic=0.94, roughness=0.16)
+
+# Hourglass tulip clear glass cup
+glass_cup = revolve([
+    (0.0, 0.009), (0.023, 0.009), (0.031, 0.034), (0.025, 0.066),
+    (0.031, 0.098), (0.033, 0.104), (0.029, 0.104), (0.022, 0.066),
+    (0.027, 0.035), (0.020, 0.016), (0.0, 0.016)
+], segs=28) | mat("ClearGlass", color=(0.94, 0.98, 1.0), metallic=0.0, roughness=0.04)
+
+# Rich ruby-amber Turkish tea liquid inside glass
+tea_liquid = revolve([
+    (0.0, 0.018), (0.019, 0.018), (0.026, 0.036), (0.021, 0.066),
+    (0.025, 0.084), (0.0, 0.084)
+], segs=24) | mat("AmberTea", color=(0.56, 0.10, 0.02), metallic=0.0, roughness=0.08)

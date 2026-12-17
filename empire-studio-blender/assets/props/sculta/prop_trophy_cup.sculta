@@ -1,0 +1,14 @@
+# Gold Championship Trophy Cup — Fixed anchored handles!
+
+base_low = box(0.20, 0.20, 0.07, at=(0, 0, 0.035)) | bevel(top_rim, 0.008, 2) | mat("MarbleBase", color=(0.10, 0.09, 0.11), metallic=0.05, roughness=0.22)
+base_top = box(0.16, 0.16, 0.05, at=(0, 0, 0.095)) | bevel(top_rim, 0.006, 2) | mat("MarbleBase", color=(0.10, 0.09, 0.11), metallic=0.05, roughness=0.22)
+plaque = box(0.13, 0.012, 0.045, at=(0, -0.102, 0.038)) | mat("BrassPlaque", color=(0.88, 0.68, 0.24), metallic=0.88, roughness=0.25)
+
+cup_body = revolve([
+    (0.055, 0.12), (0.048, 0.14), (0.022, 0.17), (0.018, 0.23),
+    (0.035, 0.26), (0.068, 0.30), (0.096, 0.37), (0.112, 0.44),
+    (0.118, 0.46), (0.104, 0.46), (0.092, 0.38), (0.055, 0.31), (0.0, 0.29)
+], segs=32) | mat("TrophyGold", color=(0.95, 0.72, 0.16), metallic=0.92, roughness=0.18)
+
+# Anchored curved handles plugging cleanly into both upper and lower cup wall
+handles = arc_tube(center=(0.072, 0, 0.375), rx=0.072, rz=0.062, start=-115, end=95, r=0.011) | mirror(x) | mat("TrophyGold", color=(0.95, 0.72, 0.16), metallic=0.92, roughness=0.18)

@@ -1,0 +1,28 @@
+# Authentic Turkish Double-Stacked Stainless Teapot (Caydanlik) — Open top for breakaway lid!
+
+# Lower water kettle (larger stainless body, Z=0.00..0.195)
+lower_body = revolve([
+    (0.0, 0.0), (0.092, 0.0), (0.106, 0.025), (0.112, 0.075),
+    (0.102, 0.135), (0.084, 0.175), (0.078, 0.195), (0.068, 0.195),
+    (0.068, 0.175), (0.0, 0.175)
+], segs=36) | mat("SteelChrome", color=(0.86, 0.88, 0.91), metallic=0.96, roughness=0.14)
+
+# Decorative collar ring between lower & upper kettles
+collar = revolve([
+    (0.076, 0.188), (0.086, 0.195), (0.086, 0.206), (0.074, 0.210), (0.070, 0.198)
+], segs=32) | mat("BrassAccent", color=(0.85, 0.72, 0.36), metallic=0.92, roughness=0.20)
+
+# Upper tea kettle (stacked cleanly on top, Z=0.195..0.350, open top rim for lid!)
+upper_body = revolve([
+    (0.0, 0.195), (0.074, 0.195), (0.088, 0.220), (0.092, 0.265),
+    (0.082, 0.315), (0.068, 0.345), (0.073, 0.352), (0.062, 0.352),
+    (0.060, 0.320), (0.0, 0.315)
+], segs=36) | mat("SteelChrome", color=(0.86, 0.88, 0.91), metallic=0.96, roughness=0.14)
+
+# Curved pouring spouts (lower & upper) along +X
+lower_spout = arc_tube(center=(0.115, 0, 0.115), rx=0.048, rz=0.055, start=-135, end=25, r=0.015) | mat("SteelChrome", color=(0.86, 0.88, 0.91), metallic=0.96, roughness=0.14)
+upper_spout = arc_tube(center=(0.095, 0, 0.285), rx=0.042, rz=0.048, start=-135, end=25, r=0.013) | mat("SteelChrome", color=(0.86, 0.88, 0.91), metallic=0.96, roughness=0.14)
+
+# Ergonomic matte-black Bakelite handles along -X
+lower_handle = arc_tube(center=(-0.105, 0, 0.105), rx=0.052, rz=0.058, start=75, end=285, r=0.013) | mat("BakeliteBlack", color=(0.07, 0.07, 0.08), metallic=0.08, roughness=0.36)
+upper_handle = arc_tube(center=(-0.088, 0, 0.275), rx=0.045, rz=0.050, start=75, end=285, r=0.012) | mat("BakeliteBlack", color=(0.07, 0.07, 0.08), metallic=0.08, roughness=0.36)

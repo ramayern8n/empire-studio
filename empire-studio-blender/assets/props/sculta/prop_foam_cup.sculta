@@ -1,0 +1,16 @@
+# Reusable Ceramic Coffee Mug (scaled 1x for small foam cups, 4.2x for Giant #7 Mega Mug!)
+# Smooth tapered ceramic shell with rolled lip and hollow interior via revolve()
+cup_shell = revolve([
+    (0.0, 0.0), (0.043, 0.0), (0.045, 0.008), (0.048, 0.032),
+    (0.054, 0.082), (0.058, 0.112), (0.056, 0.118), (0.051, 0.118),
+    (0.049, 0.110), (0.045, 0.075), (0.039, 0.016), (0.0, 0.016)
+], segs=36) | mat("CupCeramic", color=(0.56, 0.78, 0.18), metallic=0.02, roughness=0.14)
+
+# Glossy white rim lip ring
+rim_ring = revolve([
+    (0.050, 0.113), (0.0585, 0.113), (0.0595, 0.117), (0.056, 0.121),
+    (0.051, 0.121), (0.049, 0.117)
+], segs=36) | mat("CupRimWhite", color=(0.95, 0.95, 0.96), metallic=0.02, roughness=0.12)
+
+# Smooth curved ergonomic mug handle on +X
+mug_handle = arc_tube(center=(0.056, 0, 0.062), rx=0.026, rz=0.030, start=-105, end=105, r=0.0085) | mat("CupHandle", color=(0.56, 0.78, 0.18), metallic=0.02, roughness=0.14)

@@ -1,0 +1,35 @@
+# Viral Meme: Tung Tung Tung Sahur (100% Faithful to User Reference Photo #2 of Batch 1! Facing -Y, Z-up, ~1.88m tall)
+# Tall smooth warm-brown cylindrical wooden log with huge realistic bulging eyes,
+# prominent nose, eerie wide smile, thin wooden arms & legs, holding a wooden baseball bat!
+
+# Thin smooth wooden legs & rounded feet
+feet = sphere(0.068) | scale(0.95, 1.65, 0.55) | move(-0.11, -0.04, 0.04) | mirror(x) | mat("SahurWood", color=(0.58, 0.31, 0.13), roughness=0.48)
+legs = cyl(0.044, 0.56, segs=16, at=(-0.11, 0.0, 0.34)) | mirror(x) | mat("SahurWood", color=(0.58, 0.31, 0.13), roughness=0.48)
+knees = sphere(0.052) | move(-0.11, -0.01, 0.34) | mirror(x) | mat("SahurWood", color=(0.62, 0.34, 0.15), roughness=0.46)
+
+# Tall smooth warm-brown wooden log body (rounded top & bottom edges, matching Photo #2!)
+log_body = cyl(0.245, 1.18, segs=32, at=(0, 0.0, 1.18)) | mat("SahurWood", color=(0.64, 0.34, 0.14), roughness=0.44)
+log_top = sphere(0.245) | scale(1.0, 1.0, 0.38) | move(0, 0.0, 1.77) | mat("SahurWood", color=(0.64, 0.34, 0.14), roughness=0.44)
+log_bot = sphere(0.245) | scale(1.0, 1.0, 0.22) | move(0, 0.0, 0.59) | mat("SahurWood", color=(0.54, 0.28, 0.11), roughness=0.50)
+
+# Sculpted huge realistic eyes, thick dark eyebrows, prominent nose & wide creepy grin!
+brow = tube([(-0.20, -0.22, 1.62), (-0.11, -0.26, 1.66), (-0.03, -0.25, 1.62)], r=0.022) | mirror(x) | mat("SahurDark", color=(0.14, 0.06, 0.03), roughness=0.62)
+eyelids = sphere(0.092) | scale(1.06, 0.65, 1.08) | move(-0.105, -0.225, 1.53) | mirror(x) | mat("SahurWood", color=(0.56, 0.29, 0.12), roughness=0.46)
+eye_white = sphere(0.082) | scale(1.02, 0.58, 1.02) | move(-0.105, -0.245, 1.53) | mirror(x) | mat("SahurWhite", color=(0.97, 0.96, 0.94), roughness=0.14)
+eye_iris = sphere(0.052) | scale(1.0, 0.45, 1.0) | move(-0.102, -0.282, 1.53) | mirror(x) | mat("SahurIris", color=(0.24, 0.12, 0.06), roughness=0.12)
+eye_pupil = sphere(0.030) | scale(1.0, 0.35, 1.0) | move(-0.102, -0.300, 1.53) | mirror(x) | mat("SahurInk", color=(0.02, 0.02, 0.02), roughness=0.06)
+
+# Prominent long wooden nose + cheeks + wide smug smile!
+nose = tube([(0, -0.25, 1.56), (0, -0.32, 1.41)], r=0.038) | mat("SahurWood", color=(0.68, 0.37, 0.16), roughness=0.42)
+nose_tip = sphere(0.048) | scale(1.25, 0.95, 0.85) | move(0, -0.325, 1.39) | mat("SahurWood", color=(0.68, 0.37, 0.16), roughness=0.42)
+cheeks = sphere(0.082) | scale(1.1, 0.72, 0.82) | move(-0.15, -0.22, 1.38) | mirror(x) | mat("SahurWood", color=(0.66, 0.36, 0.15), roughness=0.44)
+smile = tube([(-0.14, -0.22, 1.30), (-0.06, -0.265, 1.255), (0.0, -0.275, 1.248), (0.06, -0.265, 1.255), (0.14, -0.22, 1.30)], r=0.018) | mat("SahurDark", color=(0.18, 0.07, 0.03), roughness=0.55)
+chin = sphere(0.085) | scale(1.35, 0.75, 0.72) | move(0, -0.22, 1.18) | mat("SahurWood", color=(0.62, 0.33, 0.14), roughness=0.45)
+
+# Thin wooden arms hanging down at sides + hands
+arm_L = tube([(0.24, 0.0, 1.06), (0.31, -0.02, 0.82), (0.27, -0.06, 0.58)], r=0.036) | mat("SahurWood", color=(0.58, 0.31, 0.13), roughness=0.48)
+arm_R = tube([(-0.24, 0.0, 1.06), (-0.30, -0.04, 0.82), (-0.28, -0.10, 0.58)], r=0.036) | mat("SahurWood", color=(0.58, 0.31, 0.13), roughness=0.48)
+
+# Signature wooden baseball bat held in right hand angled forward-down!
+bat_grip = cyl(0.026, 0.28, segs=14, at=(-0.29, -0.14, 0.56), rot=(-52, 0, -14)) | mat("BatGrip", color=(0.42, 0.22, 0.09), roughness=0.58)
+bat_barrel = cone(0.032, 0.068, 0.62, at=(-0.38, -0.44, 0.26), rot=(-128, 0, -14)) | mat("BatWood", color=(0.76, 0.46, 0.22), roughness=0.38)

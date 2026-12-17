@@ -1,0 +1,38 @@
+# Steal an Egg: Boss Krampus (Upgraded Horror-Cinema Krampus! Facing -Y, Z-up, ~2.30m tall)
+# Dark shaggy horned winter demon in ragged deep-crimson fur-trimmed coat, iron chest chains,
+# huge curved ridged black ram horns, glowing crimson eyes & crooked winter staff!
+
+# Heavy black cloven boots & furry dark legs
+hooves = box(0.18, 0.26, 0.16, at=(-0.24, -0.04, 0.08)) | bevel(all, 0.04, 2) | mirror(x) | mat("KrampBlack", color=(0.05, 0.05, 0.06), roughness=0.34)
+legs = cyl(0.115, 0.62, segs=14, at=(-0.24, 0.0, 0.46)) | mirror(x) | mat("KrampFur", color=(0.14, 0.10, 0.09), roughness=0.86)
+
+# Imposing deep-crimson winter cloak with plush snow-white fur hem & collar (horror Krampus silhouette!)
+coat_skirt = cone(0.56, 0.36, 0.88, at=(0, 0.0, 0.92)) | mat("KrampCrimson", color=(0.46, 0.04, 0.05), roughness=0.72)
+fur_hem = torus(0.56, 0.075, at=(0, 0.0, 0.50)) | mat("KrampSnow", color=(0.88, 0.89, 0.92), roughness=0.82)
+torso = sphere(0.42) | scale(1.16, 0.92, 1.12) | move(0, 0.0, 1.48) | mat("KrampCrimson", color=(0.46, 0.04, 0.05), roughness=0.72)
+fur_collar = torus(0.34, 0.105, at=(0, 0.0, 1.82)) | mat("KrampSnow", color=(0.88, 0.89, 0.92), roughness=0.82)
+belt = torus(0.42, 0.062, at=(0, 0.0, 1.18)) | mat("KrampBlack", color=(0.06, 0.06, 0.07), roughness=0.40)
+buckle = box(0.16, 0.08, 0.16, at=(0, -0.45, 1.18)) | bevel(all, 0.02, 2) | mat("KrampIron", color=(0.52, 0.50, 0.46), roughness=0.32, metallic=0.85)
+
+# Heavy iron chain draped diagonally across Krampus's chest!
+chain = torus(0.048, 0.015, at=(-0.28, -0.36, 1.66), rot=(25, 45, 0)) | array(7, (0.09, 0.0, -0.075)) | mat("KrampIron", color=(0.36, 0.38, 0.42), roughness=0.35, metallic=0.88)
+
+# Powerful furry demon arms & dark claws
+u_arms = tube([(-0.42, 0.0, 1.68), (-0.64, -0.06, 1.34), (-0.68, -0.18, 0.98)], r=0.11) | mirror(x) | mat("KrampCrimson", color=(0.46, 0.04, 0.05), roughness=0.72)
+cuffs = torus(0.115, 0.045, at=(-0.68, -0.18, 0.98)) | mirror(x) | mat("KrampSnow", color=(0.88, 0.89, 0.92), roughness=0.82)
+hands = sphere(0.105) | move(-0.68, -0.20, 0.88) | mirror(x) | mat("KrampFur", color=(0.14, 0.10, 0.09), roughness=0.78)
+
+# Menacing dark-furred Krampus demon head, shaggy beard, glowing crimson eyes & HUGE curved ram horns!
+head = sphere(0.24) | scale(1.02, 1.12, 1.08) | move(0, -0.06, 2.06) | mat("KrampFur", color=(0.14, 0.10, 0.09), roughness=0.80)
+muzzle = box(0.20, 0.22, 0.18, at=(0, -0.24, 1.98)) | bevel(all, 0.05, 2) | mat("KrampFur", color=(0.18, 0.12, 0.10), roughness=0.78)
+beard = cone(0.16, 0.02, 0.42, at=(0, -0.26, 1.72), rot=(172, 0, 0)) | mat("KrampBeard", color=(0.24, 0.22, 0.24), roughness=0.82)
+eyes = sphere(0.046) | move(-0.095, -0.28, 2.11) | mirror(x) | mat("KrampEye", color=(1.0, 0.10, 0.06), roughness=0.10, emissive=(1.0, 0.12, 0.05))
+fangs = cone(0.022, 0.003, 0.07, at=(-0.06, -0.34, 1.91), rot=(180, 0, 0)) | mirror(x) | mat("KrampSnow", color=(0.94, 0.92, 0.88), roughness=0.25)
+
+# Massive dramatic sweeping ridged dark ram horns!
+horns = tube([(-0.12, -0.04, 2.22), (-0.36, 0.04, 2.48), (-0.56, 0.22, 2.52), (-0.64, 0.34, 2.24), (-0.52, 0.26, 2.06)], r=0.058) | mirror(x) | mat("KrampBlack", color=(0.06, 0.055, 0.06), roughness=0.36)
+horn_tips = cone(0.054, 0.008, 0.20, at=(-0.50, 0.24, 1.98), rot=(155, -24, 0)) | mirror(x) | mat("KrampBlack", color=(0.06, 0.055, 0.06), roughness=0.32)
+
+# Crooked iron-topped winter demon staff in right hand
+staff = tube([(0.70, -0.20, 0.02), (0.70, -0.22, 1.20), (0.72, -0.24, 2.18), (0.82, -0.26, 2.42), (0.64, -0.26, 2.46)], r=0.036) | mat("KrampStaff", color=(0.20, 0.12, 0.08), roughness=0.72)
+staff_orb = sphere(0.088) | move(0.72, -0.25, 2.34) | mat("KrampEye", color=(1.0, 0.16, 0.08), roughness=0.14, emissive=(1.0, 0.18, 0.08))

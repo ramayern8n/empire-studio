@@ -1,0 +1,13 @@
+# Rolling PE Gym Dodgeball Cart — Connected push handle + 16 glossy dodgeballs
+
+posts = cyl(0.018, 0.92, segs=12, at=(-0.50, -0.34, 0.56)) | array(2, (1.00, 0, 0)) | array(2, (0, 0.68, 0)) | mat("CartSteel", color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.28)
+rails_x = cyl(0.015, 1.02, segs=12, axis=x, at=(0, -0.34, 0.16)) | array(2, (0, 0.68, 0)) | array(4, (0, 0, 0.27)) | mat("CartSteel", color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.28)
+rails_y = cyl(0.015, 0.70, segs=12, axis=y, at=(-0.50, 0, 0.16)) | array(2, (1.00, 0, 0)) | array(4, (0, 0, 0.27)) | mat("CartSteel", color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.28)
+bottom_bars = cyl(0.010, 0.68, segs=10, axis=y, at=(-0.38, 0, 0.15)) | array(5, (0.19, 0, 0)) | mat("CartSteel", color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.28)
+handle_arms = cyl(0.014, 0.14, segs=10, axis=x, at=(0.56, -0.34, 1.00)) | array(2, (0, 0.68, 0)) | mat("CartSteel", color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.28)
+push_handle = cyl(0.016, 0.72, segs=12, axis=y, at=(0.62, 0, 1.00)) | mat("CartSteel", color=(0.74, 0.78, 0.84), metallic=0.88, roughness=0.28)
+wheels = cyl(0.048, 0.032, segs=16, axis=y, at=(-0.46, -0.30, 0.048)) | array(2, (0.92, 0, 0)) | array(2, (0, 0.60, 0)) | mat("RubberWheel", color=(0.10, 0.11, 0.13), metallic=0.05, roughness=0.72)
+
+balls_bot = sphere(0.135, at=(-0.33, -0.15, 0.30)) | array(3, (0.33, 0, 0)) | array(2, (0, 0.30, 0)) | mat("Dodgeball", color=(0.86, 0.11, 0.16), metallic=0.02, roughness=0.38)
+balls_mid = sphere(0.135, at=(-0.33, -0.15, 0.56)) | array(3, (0.33, 0, 0)) | array(2, (0, 0.30, 0)) | mat("Dodgeball", color=(0.86, 0.11, 0.16), metallic=0.02, roughness=0.38)
+balls_top = sphere(0.135, at=(-0.22, -0.10, 0.82)) | array(2, (0.36, 0, 0)) | array(2, (0, 0.24, 0)) | mat("Dodgeball", color=(0.86, 0.11, 0.16), metallic=0.02, roughness=0.38)

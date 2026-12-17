@@ -1,0 +1,15 @@
+# Cozy Home Kitchen Stove / Oven + Kettle — Reusable Prop (Nana's Kitchen & future homes!)
+
+body = box(0.76, 0.66, 0.90, at=(0, 0, 0.45)) | bevel(vertical, 0.015, 2) | mat("StoveCream", color=(0.92, 0.90, 0.85), metallic=0.15, roughness=0.32)
+backsplash = box(0.76, 0.10, 0.24, at=(0, 0.28, 1.02)) | bevel(top_rim, 0.01, 1) | mat("StoveCream", color=(0.92, 0.90, 0.85), metallic=0.15, roughness=0.32)
+cooktop = box(0.74, 0.56, 0.02, at=(0, -0.04, 0.91)) | mat("CooktopDark", color=(0.12, 0.13, 0.15), metallic=0.65, roughness=0.28)
+burners = torus(0.085, 0.010, at=(-0.18, -0.18, 0.925)) | array(2, (0.36, 0, 0)) | array(2, (0, 0.28, 0)) | mat("BurnerIron", color=(0.08, 0.08, 0.09), metallic=0.80, roughness=0.50)
+knobs = cyl(0.022, 0.03, segs=14, axis=y, at=(-0.24, -0.34, 0.84)) | array(5, (0.12, 0, 0)) | mat("Chrome", color=(0.86, 0.88, 0.92), metallic=0.92, roughness=0.18)
+oven_door = box(0.68, 0.04, 0.52, at=(0, -0.33, 0.46)) | bevel(all, 0.01, 1) | mat("StoveSteel", color=(0.76, 0.79, 0.83), metallic=0.82, roughness=0.26)
+oven_glass = box(0.50, 0.018, 0.30, at=(0, -0.352, 0.44)) | mat("OvenGlass", color=(0.08, 0.06, 0.05), metallic=0.10, roughness=0.06)
+oven_handle = cyl(0.012, 0.56, segs=12, axis=x, at=(0, -0.39, 0.67)) | mat("Chrome", color=(0.86, 0.88, 0.92), metallic=0.92, roughness=0.18)
+
+# Cute red tea kettle sitting on front-right burner!
+kettle_body = revolve([(0.0, 0.93), (0.10, 0.93), (0.11, 0.98), (0.095, 1.04), (0.065, 1.07), (0.0, 1.07)], segs=24) | move(0.18, -0.18, 0) | mat("KettleRed", color=(0.82, 0.14, 0.16), metallic=0.35, roughness=0.24)
+kettle_handle = arc_tube(center=(0.18, -0.18, 1.07), rx=0.075, rz=0.065, start=0, end=180, r=0.010) | mat("BurnerIron", color=(0.08, 0.08, 0.09), metallic=0.20, roughness=0.55)
+kettle_knob = sphere(0.018, at=(0.18, -0.18, 1.09)) | mat("BurnerIron", color=(0.08, 0.08, 0.09), metallic=0.20, roughness=0.55)

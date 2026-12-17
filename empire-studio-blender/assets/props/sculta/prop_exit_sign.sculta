@@ -1,0 +1,6 @@
+# Glowing Institutional American School EXIT Sign — Fits cleanly inside frame!
+
+housing = box(0.48, 0.055, 0.21, at=(0, 0, 0)) | bevel(all, 0.008, 1) | mat("HousingWhite", color=(0.90, 0.91, 0.93), metallic=0.10, roughness=0.35)
+canopy = box(0.14, 0.04, 0.04, at=(0, 0, 0.12)) | mat("MountDark", color=(0.14, 0.16, 0.19), metallic=0.50, roughness=0.40)
+txt_front = text3d("EXIT", height=0.095, depth=0.012) | rot(90, 0, 0) | align(x, center, 0) | align(z, center, 0) | move(0, -0.026, 0) | mat("ExitRedGlow", color=(1.00, 0.12, 0.14), metallic=0.0, roughness=0.15, emissive=(1.0, 0.12, 0.12))
+txt_back = text3d("EXIT", height=0.095, depth=0.012) | rot(90, 0, 180) | align(x, center, 0) | align(z, center, 0) | move(0, 0.026, 0) | mat("ExitRedGlow", color=(1.00, 0.12, 0.14), metallic=0.0, roughness=0.15, emissive=(1.0, 0.12, 0.12))

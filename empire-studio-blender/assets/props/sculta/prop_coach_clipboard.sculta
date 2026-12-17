@@ -1,0 +1,6 @@
+# Coach Josh Clipboard & Silver Whistle (Block 4 Training Montage)
+board = box(0.24, 0.33, 0.010, at=(0, 0, 0.005)) | bevel(all, 0.003, 1) | mat("ClipWood", color=(0.58, 0.38, 0.20), metallic=0.0, roughness=0.62)
+paper = box(0.21, 0.28, 0.004, at=(0, -0.012, 0.012)) | mat("PaperWhite", color=(0.95, 0.95, 0.92), metallic=0.0, roughness=0.72)
+clip_base = box(0.11, 0.036, 0.014, at=(0, 0.145, 0.015)) | bevel(all, 0.002, 1) | mat("ChromeSilver", color=(0.82, 0.85, 0.89), metallic=0.92, roughness=0.20)
+whistle_drum = cyl(0.018, 0.022, segs=16, axis=x, at=(0.17, 0.0, 0.018)) | mat("ChromeSilver", color=(0.84, 0.87, 0.91), metallic=0.94, roughness=0.18)
+whistle_tip = box(0.016, 0.036, 0.014, at=(0.17, 0.024, 0.022)) | mat("ChromeSilver", color=(0.84, 0.87, 0.91), metallic=0.94, roughness=0.18)

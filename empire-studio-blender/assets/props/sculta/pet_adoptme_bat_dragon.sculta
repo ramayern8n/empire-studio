@@ -1,0 +1,44 @@
+# Adopt Me Iconic Pet: Bat Dragon (Facing -Y, Z-up, ~0.72m tall)
+# Chunky stylized orange-tan dragon, cream belly, chocolate bat wings, fangs, curved horns & glowing amber eyes!
+
+body = sphere(0.24) | scale(1.0, 1.35, 0.92) | move(0, 0.04, 0.30) | mat("DragonOrange", color=(0.86, 0.44, 0.16), roughness=0.48)
+belly = sphere(0.19) | scale(0.86, 1.15, 0.72) | move(0, 0.02, 0.24) | mat("DragonCream", color=(0.96, 0.87, 0.70), roughness=0.52)
+chest_fluff = sphere(0.16) | scale(0.92, 0.80, 0.90) | move(0, -0.22, 0.34) | mat("DragonCream", color=(0.96, 0.87, 0.70), roughness=0.52)
+
+head = sphere(0.22) | scale(1.08, 1.02, 0.94) | move(0, -0.26, 0.56) | mat("DragonOrange", color=(0.86, 0.44, 0.16), roughness=0.48)
+snout = box(0.22, 0.18, 0.14, at=(0, -0.46, 0.50)) | bevel(all, 0.045, 2) | mat("DragonCream", color=(0.96, 0.87, 0.70), roughness=0.50)
+nose = sphere(0.036) | scale(1.2, 0.8, 0.8) | move(0, -0.555, 0.53) | mat("ChocDark", color=(0.24, 0.13, 0.08), roughness=0.32)
+
+# Cute little fangs peeking under the snout
+fangs = cone(0.020, 0.002, 0.055, at=(-0.068, -0.515, 0.425), rot=(180, 0, 0)) | mirror(x) | mat("FangWhite", color=(0.98, 0.97, 0.94), roughness=0.22)
+
+# Glowing amber-yellow Adopt Me Bat Dragon eyes + glossy dark pupils
+eyes_glow = sphere(0.046) | scale(0.95, 0.65, 1.08) | move(-0.105, -0.445, 0.60) | mirror(x) | mat("EyeGlowAmber", color=(1.0, 0.78, 0.12), roughness=0.14, emissive=(1.0, 0.72, 0.08))
+eyes_pupil = sphere(0.022) | scale(0.9, 0.6, 1.1) | move(-0.105, -0.474, 0.605) | mirror(x) | mat("EyeInk", color=(0.06, 0.04, 0.04), roughness=0.10)
+
+# Pointed bat ears with warm inner ear lining
+ears_out = cone(0.085, 0.012, 0.22, at=(-0.19, -0.22, 0.77), rot=(8, -28, 0)) | mirror(x) | mat("ChocDark", color=(0.24, 0.13, 0.08), roughness=0.45)
+ears_in = cone(0.052, 0.008, 0.15, at=(-0.185, -0.255, 0.75), rot=(8, -28, 0)) | mirror(x) | mat("DragonOrange", color=(0.90, 0.52, 0.22), roughness=0.48)
+
+# Curved cream horns
+horns = arc_tube(center=(-0.10, -0.20, 0.74), rx=0.075, rz=0.11, start=-10, end=125, r=0.026) | mirror(x) | mat("DragonCream", color=(0.96, 0.87, 0.70), roughness=0.38)
+
+# Chunky paws
+legs_f = cyl(0.065, 0.20, segs=18, at=(-0.13, -0.14, 0.11)) | mirror(x) | mat("DragonOrange", color=(0.86, 0.44, 0.16), roughness=0.48)
+legs_b = cyl(0.070, 0.20, segs=18, at=(-0.14, 0.18, 0.11)) | mirror(x) | mat("DragonOrange", color=(0.86, 0.44, 0.16), roughness=0.48)
+paws_f = sphere(0.072) | scale(1.0, 1.25, 0.65) | move(-0.13, -0.17, 0.045) | mirror(x) | mat("ChocDark", color=(0.24, 0.13, 0.08), roughness=0.45)
+paws_b = sphere(0.076) | scale(1.0, 1.25, 0.65) | move(-0.14, 0.16, 0.045) | mirror(x) | mat("ChocDark", color=(0.24, 0.13, 0.08), roughness=0.45)
+
+# Sculpted scalloped bat wings with dark chocolate bone frame & warm peach webbing!
+wing_frame_u = tube([(-0.16, 0.04, 0.38), (-0.36, 0.10, 0.62), (-0.64, 0.16, 0.54)], r=0.022) | mirror(x) | mat("ChocDark", color=(0.24, 0.13, 0.08), roughness=0.42)
+wing_finger1 = tube([(-0.36, 0.10, 0.62), (-0.54, 0.14, 0.34)], r=0.015) | mirror(x) | mat("ChocDark", color=(0.24, 0.13, 0.08), roughness=0.42)
+wing_finger2 = tube([(-0.36, 0.10, 0.62), (-0.36, 0.11, 0.30)], r=0.015) | mirror(x) | mat("ChocDark", color=(0.24, 0.13, 0.08), roughness=0.42)
+wing_web = extrude2d([
+    (-0.16, 0.38), (-0.36, 0.62), (-0.64, 0.54),
+    (-0.56, 0.42), (-0.54, 0.34), (-0.44, 0.37),
+    (-0.36, 0.30), (-0.26, 0.33), (-0.18, 0.26)
+], -0.012, 0.012) | rot(90, 0, 14) | move(0.0, 0.10, 0.0) | mirror(x) | mat("WingPeach", color=(0.92, 0.66, 0.40), roughness=0.50)
+
+# Curving tail with dark bat-spade tip
+tail = tube([(0, 0.30, 0.28), (0, 0.48, 0.30), (0, 0.62, 0.42)], r=0.042) | mat("DragonOrange", color=(0.86, 0.44, 0.16), roughness=0.48)
+tail_tip = cone(0.075, 0.008, 0.14, at=(0, 0.66, 0.48), rot=(-45, 0, 0)) | mat("ChocDark", color=(0.24, 0.13, 0.08), roughness=0.42)
