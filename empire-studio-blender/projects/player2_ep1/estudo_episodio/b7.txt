@@ -1,0 +1,17 @@
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f0060.png'
+duration 6.667
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f0200.png'
+duration 5.167
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f0355.png'
+duration 5.500
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f0520.png'
+duration 9.000
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f0790.png'
+duration 3.667
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f0900.png'
+duration 5.000
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f1050.png'
+duration 3.000
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f1140.png'
+duration 1.233
+file 'C:/Users/Administrador/Desktop/Empire studio videos/empire-studio-blender/projects/player2_ep1/b7_board/b7_f1140.png'

@@ -1,0 +1,4 @@
+# Bone-shaped dog biscuit, ~6cm long. Facing +X, Z-up.
+shaft = cylinder(0.011, 0.05) | rot(0, 90, 0) | move(0, 0, 0.012) | mat("BiscuitTan", color=(0.86, 0.60, 0.28), roughness=0.7)
+knobs = sphere(0.016) | move(-0.03, 0.009, 0.012) | mirror(x) | mat("BiscuitTan", color=(0.86, 0.60, 0.28), roughness=0.7)
+knobs2 = sphere(0.016) | move(-0.03, -0.009, 0.012) | mirror(x) | mat("BiscuitTan", color=(0.86, 0.60, 0.28), roughness=0.7)

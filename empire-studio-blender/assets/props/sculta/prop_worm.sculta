@@ -1,0 +1,10 @@
+﻿# Cartoon pink worm, upright, peeks out of the cone. ~0.06 m tall. Bottom at z=0
+b1 = sphere(0.011, at=(0,0,0.011)) | mat("WormPink", color=(0.96,0.62,0.68), metallic=0, roughness=0.4)
+b2 = sphere(0.0105, at=(0.002,0,0.026)) | mat("WormPink", color=(0.96,0.62,0.68), metallic=0, roughness=0.4)
+b3 = sphere(0.010, at=(0.004,0,0.040)) | mat("WormPink", color=(0.96,0.62,0.68), metallic=0, roughness=0.4)
+b4 = sphere(0.010, at=(0.002,0,0.053)) | mat("WormPink", color=(0.96,0.62,0.68), metallic=0, roughness=0.4)
+head = sphere(0.0125, at=(0,0.001,0.067)) | mat("WormPink", color=(0.96,0.62,0.68), metallic=0, roughness=0.4)
+eyeL = sphere(0.0058, at=(-0.0055,0.010,0.071)) | mat("EyeWhite", color=(0.98,0.98,0.98), metallic=0, roughness=0.2)
+eyeR = sphere(0.0058, at=(0.0055,0.010,0.071)) | mat("EyeWhite", color=(0.98,0.98,0.98), metallic=0, roughness=0.2)
+pupL = sphere(0.0027, at=(-0.0055,0.0148,0.0715)) | mat("Pupil", color=(0.02,0.02,0.02), metallic=0, roughness=0.2)
+pupR = sphere(0.0027, at=(0.0055,0.0148,0.0715)) | mat("Pupil", color=(0.02,0.02,0.02), metallic=0, roughness=0.2)

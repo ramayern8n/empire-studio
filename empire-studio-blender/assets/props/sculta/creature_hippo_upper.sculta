@@ -1,0 +1,104 @@
+# Realistic Giant Hippo — Upper Head, Neck, Body & Upper Mouth (v2 refined — articulated pair with creature_hippo_lower)
+# Facing -Y, Z-up. Origin (0, 0, 0) = EXACT JAW HINGE PIVOT!
+
+# --- 1. ORGANIC FUSED UPPER HEAD, MUZZLE, EYE RIDGES, EARS & NECK ---
+_cranium = sphere(0.42) | scale(1.08, 1.18, 0.94) | move(0, 0.08, 0.25)
+_brow_mound = sphere(0.195) | scale(0.95, 1.08, 1.18) | move(-0.275, -0.11, 0.56) | mirror(x)
+_forehead_bridge = sphere(0.28) | scale(1.16, 1.05, 0.80) | move(0, -0.12, 0.42)
+_snout_bridge = sphere(0.36) | scale(1.20, 1.38, 0.80) | move(0, -0.46, 0.28)
+_snout_front = sphere(0.36) | scale(1.42, 0.90, 0.76) | move(0, -0.80, 0.24)
+_lip_pad = sphere(0.25) | scale(1.06, 1.14, 0.80) | move(-0.29, -0.86, 0.14) | mirror(x)
+_lip_center = sphere(0.23) | scale(1.38, 0.88, 0.66) | move(0, -0.94, 0.16)
+_nostril_dome = sphere(0.145) | scale(0.96, 1.12, 0.90) | move(-0.21, -0.90, 0.43) | mirror(x)
+_cheek_upper = sphere(0.28) | scale(0.88, 1.38, 0.84) | move(-0.35, -0.32, 0.16) | mirror(x)
+_ear_base = sphere(0.11) | scale(0.68, 0.60, 1.38) | rot(18, -16, -12) | move(-0.34, 0.24, 0.58) | mirror(x)
+_neck_top = sphere(0.48) | scale(1.06, 1.20, 0.94) | move(0, 0.56, 0.16)
+_neck_fold1 = torus(0.42, 0.12) | rot(82, 0, 0) | scale(1.06, 1.0, 0.88) | move(0, 0.38, 0.14)
+_neck_fold2 = torus(0.45, 0.12) | rot(84, 0, 0) | scale(1.08, 1.0, 0.90) | move(0, 0.68, 0.12)
+# Submerged lower shoulders so front-facing head silhouette stays clean & commanding above water
+_shoulders = sphere(0.62) | scale(1.08, 1.55, 0.86) | move(0, 1.32, -0.06)
+
+# Carve out nostril pits, eye sockets & concave upper mouth cavity
+_nostril_cut = cyl(0.055, 0.18, axis=y) | rot(24, 0, -14) | move(-0.21, -0.98, 0.44) | mirror(x)
+_mouth_roof_cut = sphere(0.36) | scale(1.12, 1.56, 0.64) | move(0, -0.56, -0.04)
+_throat_cut = sphere(0.29) | scale(1.05, 1.12, 0.82) | move(0, -0.10, -0.02)
+_eye_socket_cut = sphere(0.122) | move(-0.285, -0.23, 0.54) | mirror(x)
+
+hippo_upper_skin = (
+    _cranium
+    | add(_brow_mound)
+    | add(_forehead_bridge)
+    | add(_snout_bridge)
+    | add(_snout_front)
+    | add(_lip_pad)
+    | add(_lip_center)
+    | add(_nostril_dome)
+    | add(_cheek_upper)
+    | add(_ear_base)
+    | add(_neck_top)
+    | add(_neck_fold1)
+    | add(_neck_fold2)
+    | add(_shoulders)
+    | remesh(voxel_size=0.030)
+    | cut(_mouth_roof_cut)
+    | cut(_throat_cut)
+    | cut(_nostril_cut)
+    | cut(_eye_socket_cut)
+    | smooth(angle=85)
+    | mat("HippoSkin", color=(0.39, 0.31, 0.28), roughness=0.38)
+)
+
+# --- 2. PINK PALATE, RIDGES & UPPER GUMS ---
+_palate_dome = sphere(0.32) | scale(1.06, 1.48, 0.42) | move(0, -0.54, 0.10)
+_palate_cut = sphere(0.30) | scale(0.98, 1.42, 0.42) | move(0, -0.54, 0.03)
+_gum_rim = torus(0.32, 0.068) | scale(1.06, 1.38, 0.72) | move(0, -0.54, 0.05)
+_ridge1 = cyl(0.022, 0.42, axis=x) | scale(1.0, 1.4, 0.65) | move(0, -0.34, 0.17)
+_ridge2 = cyl(0.022, 0.46, axis=x) | scale(1.0, 1.4, 0.65) | move(0, -0.46, 0.16)
+_ridge3 = cyl(0.022, 0.48, axis=x) | scale(1.0, 1.4, 0.65) | move(0, -0.58, 0.15)
+_ridge4 = cyl(0.022, 0.46, axis=x) | scale(1.0, 1.4, 0.65) | move(0, -0.70, 0.14)
+_throat_back = sphere(0.24) | scale(1.05, 0.75, 0.95) | move(0, -0.04, 0.04)
+
+hippo_upper_palate = (
+    _palate_dome
+    | cut(_palate_cut)
+    | add(_gum_rim)
+    | add(_ridge1)
+    | add(_ridge2)
+    | add(_ridge3)
+    | add(_ridge4)
+    | add(_throat_back)
+    | smooth(angle=75)
+    | mat("HippoMouthPink", color=(0.76, 0.43, 0.47), roughness=0.20)
+)
+
+# --- 3. UPPER IVORY TUSKS, INCISORS & MOLARS ---
+_u_tusk = tube([(-0.30, -0.74, 0.06), (-0.31, -0.77, -0.02), (-0.29, -0.76, -0.11)], r=0.040) | mirror(x)
+_u_inc_inner = cone(0.030, 0.015, 0.095) | rot(168, 0, 0) | move(-0.075, -0.90, 0.05) | mirror(x)
+_u_inc_outer = cone(0.032, 0.016, 0.100) | rot(166, 0, 0) | move(-0.185, -0.87, 0.05) | mirror(x)
+_u_molar1 = box(0.065, 0.075, 0.058) | bevel(all, 0.014, 1) | move(-0.24, -0.55, 0.04) | mirror(x)
+_u_molar2 = box(0.068, 0.078, 0.058) | bevel(all, 0.014, 1) | move(-0.23, -0.44, 0.045) | mirror(x)
+_u_molar3 = box(0.068, 0.078, 0.058) | bevel(all, 0.014, 1) | move(-0.22, -0.33, 0.05) | mirror(x)
+
+hippo_upper_teeth = (
+    _u_tusk
+    | add(_u_inc_inner)
+    | add(_u_inc_outer)
+    | add(_u_molar1)
+    | add(_u_molar2)
+    | add(_u_molar3)
+    | smooth(angle=65)
+    | mat("HippoIvory", color=(0.95, 0.90, 0.75), roughness=0.16)
+)
+
+# --- 4. EXPRESSIVE GLOSSY AMBER EYES, PUPILS & ARTICULATED EYELIDS ---
+hippo_eyeballs = sphere(0.092) | move(-0.285, -0.21, 0.54) | mirror(x) | smooth(angle=85) | mat("HippoEyeAmber", color=(0.54, 0.30, 0.10), roughness=0.05)
+hippo_pupils = sphere(0.048) | scale(1.0, 0.72, 1.0) | move(-0.302, -0.278, 0.54) | mirror(x) | smooth(angle=85) | mat("HippoPupil", color=(0.02, 0.015, 0.015), roughness=0.03)
+# Separate lower & upper eyelids (upper starts slightly open so glossy amber eye shines in S3 close-up!)
+hippo_eyelid_upper = (
+    sphere(0.108)
+    | cut(box(0.32, 0.32, 0.18) | move(0, 0, -0.075))
+    | move(-0.285, -0.21, 0.555)
+    | mirror(x)
+    | smooth(angle=85)
+    | mat("HippoSkinLid", color=(0.36, 0.28, 0.25), roughness=0.40)
+)

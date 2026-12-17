@@ -1,0 +1,18 @@
+﻿# 'Fixed' dirty cone: scoop smashed with mulch bits and sticks poking out. Put prop_worm at (0,0,0.255). Tip of cone at z=0
+waffle = cone(0.006, 0.040, 0.17, segs=24, at=(0,0,0.085)) | mat("Waffle", color=(0.86,0.58,0.22), metallic=0, roughness=0.7)
+rim = torus(0.039, 0.006, at=(0,0,0.17)) | mat("Waffle", color=(0.86,0.58,0.22), metallic=0, roughness=0.7)
+scoop = sphere(0.052) | scale(1.05,1,0.85) | move(0,0,0.20) | mat("VanillaDirty", color=(0.80,0.72,0.58), metallic=0, roughness=0.55)
+top = sphere(0.032) | scale(1,1,0.8) | move(0,0,0.236) | mat("VanillaDirty", color=(0.80,0.72,0.58), metallic=0, roughness=0.55)
+bit1 = sphere(0.008) | scale(1.4,1,0.7) | move(0.03,0.02,0.225) | mat("Mulch", color=(0.30,0.17,0.08), metallic=0, roughness=0.9)
+bit2 = sphere(0.008) | scale(1.4,1,0.7) | move(-0.025,0.03,0.215) | mat("Mulch", color=(0.30,0.17,0.08), metallic=0, roughness=0.9)
+bit3 = sphere(0.008) | scale(1.4,1,0.7) | move(0.01,-0.04,0.215) | mat("Mulch", color=(0.30,0.17,0.08), metallic=0, roughness=0.9)
+bit4 = sphere(0.008) | scale(1.4,1,0.7) | move(-0.035,-0.015,0.235) | mat("Mulch", color=(0.30,0.17,0.08), metallic=0, roughness=0.9)
+bit5 = sphere(0.008) | scale(1.4,1,0.7) | move(0.04,-0.02,0.2) | mat("Mulch", color=(0.30,0.17,0.08), metallic=0, roughness=0.9)
+bit6 = sphere(0.008) | scale(1.4,1,0.7) | move(0.005,0.01,0.25) | mat("Mulch", color=(0.30,0.17,0.08), metallic=0, roughness=0.9)
+stick1 = cyl(0.003, 0.055, segs=8) | rot(0,70,10) | move(0.052,0.01,0.222) | mat("Stick", color=(0.45,0.28,0.12), metallic=0, roughness=0.85)
+stick2 = cyl(0.003, 0.055, segs=8) | rot(0,-65,-20) | move(-0.05,0.025,0.232) | mat("Stick", color=(0.45,0.28,0.12), metallic=0, roughness=0.85)
+stick3 = cyl(0.003, 0.055, segs=8) | rot(60,0,0) | move(0.015,-0.05,0.238) | mat("Stick", color=(0.45,0.28,0.12), metallic=0, roughness=0.85)
+stick4 = cyl(0.003, 0.055, segs=8) | rot(-45,20,0) | move(-0.03,-0.035,0.25) | mat("Stick", color=(0.45,0.28,0.12), metallic=0, roughness=0.85)
+stick5 = cyl(0.003, 0.055, segs=8) | rot(40,-25,0) | move(0.03,0.035,0.255) | mat("Stick", color=(0.45,0.28,0.12), metallic=0, roughness=0.85)
+stick6 = cyl(0.003, 0.055, segs=8) | rot(8,6,0) | move(0,0,0.262) | mat("Stick", color=(0.45,0.28,0.12), metallic=0, roughness=0.85)
+

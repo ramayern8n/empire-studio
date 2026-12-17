@@ -1,0 +1,13 @@
+# Modular Humanoid Combat Robot — Upper Leg / Thigh (Pivot at Hip 0,0,0; extends down to Knee z=-0.38)
+
+hip_ball = sphere(0.068, segs=16, at=(0, 0, 0.0)) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+thigh_frame = cyl(0.052, 0.34, segs=14, at=(0, 0, -0.18)) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+thigh_armor = loft([
+    (-0.34, [(-0.056, -0.062), (0.056, -0.062), (0.064, 0.0), (0.054, 0.060), (-0.054, 0.060), (-0.064, 0.0)]),
+    (-0.18, [(-0.072, -0.082), (0.072, -0.082), (0.082, 0.0), (0.068, 0.076), (-0.068, 0.076), (-0.082, 0.0)]),
+    (-0.03, [(-0.068, -0.074), (0.068, -0.074), (0.076, 0.0), (0.064, 0.070), (-0.064, 0.070), (-0.076, 0.0)]),
+]) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+
+thigh_piston = cyl(0.016, 0.28, segs=10, at=(0.0, 0.068, -0.18)) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)
+knee_drum = cyl(0.056, 0.115, segs=16, at=(0, 0, -0.38), rot=(0, 90, 0)) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)
+knee_cap = box(0.092, 0.045, 0.085, at=(0, -0.065, -0.375)) | bevel(all, 0.015, 1) | mat("CarbonDark", color=(0.14, 0.16, 0.19), metallic=0.45, roughness=0.36)

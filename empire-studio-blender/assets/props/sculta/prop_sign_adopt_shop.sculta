@@ -1,0 +1,8 @@
+# Shop sign "ADOPT ME PET SHOP" (Vet Escape easter egg). Z-up, meters, 2.4 x 0.7 m, faces -Y (readable from the -Y side). Origin = bottom center.
+board = box(2.40, 0.10, 0.70) | bevel(all, 0.05, 2) | move(0, 0, 0.35) | mat("SignPink", color=(1.0, 0.45, 0.72), roughness=0.4)
+border = box(2.28, 0.11, 0.58) | bevel(all, 0.04, 2) | move(0, 0.0, 0.35) | mat("SignWhite", color=(1.0, 0.97, 0.92), roughness=0.4)
+inner = box(2.18, 0.12, 0.48) | bevel(all, 0.035, 2) | move(0, 0.0, 0.35) | mat("SignSky", color=(0.35, 0.72, 1.0), roughness=0.4)
+txt = text3d("ADOPT ME", height=0.20, depth=0.03) | rot(90, 0, 0) | align(x, center, 0) | move(0, -0.07, 0.47) | mat("SignText", color=(1.0, 1.0, 1.0), roughness=0.3, emissive=(0.6, 0.6, 0.6))
+txt2 = text3d("PET SHOP", height=0.14, depth=0.03) | rot(90, 0, 0) | align(x, center, 0) | move(0, -0.07, 0.22) | mat("SignText2", color=(1.0, 0.90, 0.25), roughness=0.3, emissive=(0.5, 0.4, 0.05))
+paw1 = sphere(0.05) | scale(1, 0.4, 1) | move(-1.0, -0.07, 0.35) | mat("SignPaw", color=(1.0, 0.45, 0.72), roughness=0.4)
+paw2 = sphere(0.05) | scale(1, 0.4, 1) | move(1.0, -0.07, 0.35) | mat("SignPaw", color=(1.0, 0.45, 0.72), roughness=0.4)

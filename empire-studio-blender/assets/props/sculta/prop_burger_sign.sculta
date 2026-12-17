@@ -1,0 +1,8 @@
+# Shop sign for BIG BUN BURGERS: red plate, white 3D letters, yellow mini burger icon. Z up, front faces -Y, plate base at z=0, 2.6 m wide, 0.55 m tall.
+plate = box(2.60,0.12,0.55) | move(0,0,0.275) | mat("SignRed", color=(0.80,0.08,0.07), metallic=0, roughness=0.45)
+rim_top = box(2.68,0.14,0.04) | move(0,0,0.57) | mat("SignYellow", color=(1.0,0.78,0.10), metallic=0, roughness=0.4)
+rim_bot = box(2.68,0.14,0.04) | move(0,0,-0.02) | mat("SignYellow", color=(1.0,0.78,0.10), metallic=0, roughness=0.4)
+label = text3d("BIG BUN BURGERS", height=0.16, depth=0.04) | rot(90,0,0) | align(x,center,-0.22) | move(0,-0.062,0.275) | mat("SignWhite", color=(0.98,0.96,0.92), metallic=0, roughness=0.4)
+icon_bun_top = sphere(0.085) | scale(1,0.35,0.55) | move(1.05,-0.09,0.43) | mat("IconBun", color=(1.0,0.74,0.20), metallic=0, roughness=0.5)
+icon_patty = cyl(0.085,0.025,segs=24) | rot(90,0,0) | move(1.05,-0.09,0.34) | mat("IconPatty", color=(0.35,0.17,0.08), metallic=0, roughness=0.6)
+icon_bun_bot = cyl(0.08,0.03,segs=24) | rot(90,0,0) | move(1.05,-0.09,0.305) | mat("IconBun", color=(1.0,0.74,0.20), metallic=0, roughness=0.5)

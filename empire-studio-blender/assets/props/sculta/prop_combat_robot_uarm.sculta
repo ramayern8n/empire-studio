@@ -1,0 +1,12 @@
+# Modular Humanoid Combat Robot — Upper Arm (Pivot at Shoulder Joint 0,0,0; extends down to Elbow z=-0.28)
+
+shoulder_cap = sphere(0.072, segs=16, at=(0, 0, 0.0)) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+pauldron = loft([
+    (-0.07, [(-0.068, -0.065), (0.068, -0.065), (0.078, 0.0), (0.068, 0.065), (-0.068, 0.065), (-0.078, 0.0)]),
+    (0.02,  [(-0.078, -0.074), (0.078, -0.074), (0.086, 0.0), (0.078, 0.074), (-0.078, 0.074), (-0.086, 0.0)]),
+    (0.085, [(-0.052, -0.050), (0.052, -0.050), (0.060, 0.0), (0.052, 0.050), (-0.052, 0.050), (-0.060, 0.0)]),
+]) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+
+bicep_frame = cyl(0.044, 0.24, segs=14, at=(0, 0, -0.14)) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+bicep_armor = box(0.105, 0.102, 0.16, at=(0, 0, -0.155)) | bevel(all, 0.022, 1) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+elbow_drum = cyl(0.046, 0.095, segs=16, at=(0, 0, -0.28), rot=(0, 90, 0)) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)

@@ -1,0 +1,34 @@
+# Modular Humanoid Combat Robot — Torso & Pelvis (Pivot at Hip Center 0,0,0; faces -Y)
+# Matches sleek white-ceramic & dark-carbon humanoid robotics look from hook-4.mp4!
+
+pelvis_core = box(0.24, 0.16, 0.14, at=(0, 0, 0.02)) | bevel(all, 0.025, 1) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+pelvis_front = loft([
+    (-0.04, [(-0.07, -0.10), (0.07, -0.10), (0.12, -0.02), (0.09, 0.08), (-0.09, 0.08), (-0.12, -0.02)]),
+    (0.08,  [(-0.13, -0.11), (0.13, -0.11), (0.15, 0.0),   (0.12, 0.10), (-0.12, 0.10), (-0.15, 0.0)]),
+]) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+
+hip_sockets = cyl(0.055, 0.08, segs=16, at=(-0.12, 0, -0.02), rot=(0, 90, 0)) | mirror(x) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)
+
+waist_spine = cyl(0.075, 0.18, segs=16, at=(0, 0.01, 0.18)) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+waist_pistons = cyl(0.022, 0.17, segs=12, at=(-0.08, -0.04, 0.18), rot=(0, 8, 0)) | mirror(x) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)
+abs_plates = box(0.16, 0.06, 0.045, at=(0, -0.075, 0.14)) | bevel(all, 0.008, 1) | array(3, (0, -0.005, 0.055)) | mat("CarbonDark", color=(0.14, 0.16, 0.19), metallic=0.45, roughness=0.36)
+
+chest_inner = box(0.32, 0.21, 0.34, at=(0, 0.01, 0.44)) | bevel(all, 0.03, 1) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+chest_armor = loft([
+    (0.27, [(-0.14, -0.12), (0.14, -0.12), (0.16, 0.0), (0.14, 0.12), (-0.14, 0.12), (-0.16, 0.0)]),
+    (0.45, [(-0.20, -0.15), (0.20, -0.15), (0.23, 0.0), (0.19, 0.14), (-0.19, 0.14), (-0.23, 0.0)]),
+    (0.61, [(-0.18, -0.12), (0.18, -0.12), (0.21, 0.0), (0.17, 0.12), (-0.17, 0.12), (-0.21, 0.0)]),
+]) | cut(box(0.11, 0.12, 0.11, at=(0, -0.14, 0.47))) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+
+chest_collar = torus(0.095, 0.022, at=(0, 0.0, 0.63)) | mat("CarbonDark", color=(0.14, 0.16, 0.19), metallic=0.45, roughness=0.36)
+core_bezel = torus(0.055, 0.012, at=(0, -0.138, 0.47), rot=(90, 0, 0)) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)
+core_glow = cyl(0.045, 0.025, segs=20, at=(0, -0.132, 0.47), rot=(90, 0, 0)) | mat("HoloCyan", color=(0.12, 0.90, 1.00), metallic=0.0, roughness=0.12, emissive=(0.15, 0.92, 1.0))
+
+chest_stripes = box(0.065, 0.018, 0.016, at=(-0.125, -0.142, 0.44), rot=(0, -22, 0)) | array(2, (0, 0, 0.045)) | mirror(x) | mat("HoloCyan", color=(0.12, 0.90, 1.00), metallic=0.0, roughness=0.12, emissive=(0.15, 0.92, 1.0))
+
+shoulder_mounts = cyl(0.062, 0.09, segs=16, at=(-0.22, 0.0, 0.53), rot=(0, 90, 0)) | mirror(x) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)
+
+# Twin back thruster pack (lights up in S3-S5 Overdrive!)
+back_pack = box(0.24, 0.09, 0.24, at=(0, 0.155, 0.46)) | bevel(all, 0.018, 1) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+thruster_nozzles = cyl(0.042, 0.07, segs=16, at=(-0.075, 0.185, 0.37), rot=(22, 0, 0)) | mirror(x) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)
+thruster_cores = cyl(0.028, 0.02, segs=16, at=(-0.075, 0.195, 0.345), rot=(22, 0, 0)) | mirror(x) | mat("HoloCyan", color=(0.12, 0.90, 1.00), metallic=0.0, roughness=0.12, emissive=(0.15, 0.92, 1.0))

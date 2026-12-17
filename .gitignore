@@ -6,6 +6,10 @@
 !/ESTADO-ATUAL-PROJETOS.md
 !/empire-studio-blender/
 !/ideias/
+!/.claude/
+/.claude/**
+!/.claude/skills/
+!/.claude/skills/**
 /empire-studio-blender/**
 !/empire-studio-blender/**/
 !/empire-studio-blender/**/*.py

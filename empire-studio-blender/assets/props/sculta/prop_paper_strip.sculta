@@ -1,0 +1,8 @@
+# Torn strip of burger-print paper that hangs from Brian's mouth. Z up, hangs down from z=0.
+band0 = box(0.022,0.002,0.022) | move(0,0,-0.011) | mat("Print0", color=(0.93,0.62,0.24), metallic=0, roughness=0.6)
+band1 = box(0.022,0.002,0.022) | move(0,0,-0.033) | mat("Print1", color=(0.38,0.74,0.15), metallic=0, roughness=0.6)
+band2 = box(0.022,0.002,0.022) | move(0,0,-0.055) | mat("Print2", color=(0.85,0.11,0.08), metallic=0, roughness=0.6)
+band3 = box(0.022,0.002,0.022) | move(0,0,-0.077) | mat("Print3", color=(0.3,0.15,0.08), metallic=0, roughness=0.6)
+band4 = box(0.022,0.002,0.022) | move(0,0,-0.099) | mat("Print4", color=(1.0,0.74,0.1), metallic=0, roughness=0.6)
+band5 = box(0.022,0.002,0.022) | move(0,0,-0.121) | mat("Print5", color=(0.93,0.62,0.24), metallic=0, roughness=0.6)
+band6 = box(0.022,0.002,0.022) | move(0,0,-0.143) | mat("Print6", color=(0.38,0.74,0.15), metallic=0, roughness=0.6)

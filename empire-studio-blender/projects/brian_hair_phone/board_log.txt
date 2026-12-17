@@ -1,0 +1,288 @@
+BlenderMCP addon registered
+[stage    0.0s] start
+00:03.125  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\animate_hair_phone.py:123: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+BlenderMCP addon unregistered
+[stage    0.4s] bathroom built
+C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\animate_hair_phone.py:143: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+[stage    0.9s] foam built
+[stage    0.9s] lights done
+11:03:23 | INFO: Data are loaded, start creating Blender stuff
+11:03:23 | INFO: Blender create Mesh node 0
+11:03:23 | INFO: Blender create Mesh node 1
+11:03:23 | INFO: Blender create Mesh node 2
+11:03:23 | INFO: Blender create Mesh node 3
+11:03:23 | INFO: Blender create Mesh node 4
+11:03:23 | INFO: Blender create Mesh node 5
+11:03:23 | INFO: Blender create Mesh node 6
+11:03:23 | INFO: Blender create Mesh node 7
+11:03:23 | INFO: Blender create Mesh node 8
+11:03:23 | INFO: Blender create Mesh node 9
+11:03:23 | INFO: Blender create Mesh node 10
+11:03:23 | INFO: Blender create Mesh node 11
+11:03:23 | INFO: Blender create Mesh node 12
+11:03:23 | INFO: Blender create Mesh node 13
+11:03:23 | INFO: Blender create Mesh node 14
+11:03:23 | INFO: Blender create Mesh node 15
+11:03:23 | INFO: Blender create Mesh node 16
+11:03:23 | INFO: Blender create Mesh node 17
+11:03:23 | INFO: Blender create Mesh node 18
+11:03:23 | INFO: Blender create Mesh node 19
+11:03:23 | INFO: Blender create Mesh node 20
+11:03:23 | INFO: Blender create Mesh node 21
+11:03:23 | INFO: Blender create Mesh node 22
+11:03:23 | INFO: Blender create Mesh node 23
+11:03:23 | INFO: Blender create Mesh node 24
+11:03:23 | INFO: Blender create Mesh node 25
+11:03:23 | INFO: Blender create Mesh node 26
+11:03:23 | INFO: Blender create Mesh node 27
+11:03:23 | INFO: Blender create Mesh node 28
+11:03:23 | INFO: Blender create Mesh node 29
+11:03:23 | INFO: Blender create Mesh node 30
+11:03:23 | INFO: Blender create Mesh node 31
+11:03:23 | INFO: Blender create Mesh node 32
+11:03:24 | INFO: Blender create Mesh node 33
+11:03:24 | INFO: Blender create Mesh node 34
+11:03:24 | INFO: Blender create Mesh node 35
+11:03:24 | INFO: Blender create Mesh node 36
+11:03:24 | INFO: Blender create Mesh node 37
+11:03:24 | INFO: Blender create Mesh node 38
+11:03:24 | INFO: Blender create Mesh node 39
+11:03:24 | INFO: Blender create Mesh node 40
+11:03:24 | INFO: Blender create Mesh node 41
+11:03:24 | INFO: Blender create Mesh node 42
+11:03:24 | INFO: Blender create Mesh node 43
+11:03:24 | INFO: Blender create Mesh node 44
+11:03:24 | INFO: Blender create Mesh node 45
+11:03:24 | INFO: Blender create Mesh node 46
+11:03:24 | INFO: Blender create Mesh node 47
+11:03:24 | INFO: Blender create Mesh node 48
+11:03:24 | INFO: Blender create Mesh node 49
+11:03:24 | INFO: Blender create Mesh node 50
+11:03:24 | INFO: Blender create Mesh node 51
+11:03:24 | INFO: Blender create Mesh node 52
+11:03:24 | INFO: Blender create Mesh node 53
+11:03:24 | INFO: Blender create Mesh node 54
+11:03:24 | INFO: Blender create Mesh node 55
+11:03:24 | INFO: Blender create Mesh node 56
+11:03:24 | INFO: Blender create Mesh node 57
+11:03:24 | INFO: Blender create Mesh node 58
+11:03:24 | INFO: Blender create Mesh node 59
+11:03:24 | INFO: Blender create Mesh node 60
+11:03:24 | INFO: Blender create Mesh node 61
+11:03:24 | INFO: Blender create Mesh node 62
+11:03:24 | INFO: Blender create Mesh node 63
+11:03:24 | INFO: Blender create Mesh node 64
+11:03:24 | INFO: Blender create Mesh node 65
+11:03:24 | INFO: Blender create Mesh node 66
+11:03:24 | INFO: Blender create Mesh node 67
+11:03:24 | INFO: Blender create Mesh node 68
+11:03:24 | INFO: Blender create Mesh node 69
+11:03:24 | INFO: Blender create Mesh node 70
+11:03:24 | INFO: Blender create Mesh node 71
+11:03:24 | INFO: Blender create Mesh node 72
+11:03:24 | INFO: Blender create Mesh node 73
+11:03:24 | INFO: Blender create Mesh node 74
+11:03:24 | INFO: Blender create Mesh node 75
+11:03:24 | INFO: Blender create Mesh node 76
+11:03:24 | INFO: Blender create Mesh node 77
+11:03:24 | INFO: Blender create Mesh node 78
+11:03:24 | INFO: Blender create Mesh node 79
+11:03:24 | INFO: Blender create Mesh node 80
+11:03:24 | INFO: Blender create Mesh node 81
+11:03:24 | INFO: Blender create Mesh node 82
+11:03:24 | INFO: Blender create Mesh node 83
+11:03:24 | INFO: Blender create Mesh node 84
+11:03:24 | INFO: Blender create Mesh node 85
+11:03:24 | INFO: Blender create Mesh node 86
+11:03:24 | INFO: Blender create Mesh node 87
+11:03:24 | INFO: Blender create Mesh node 88
+11:03:24 | INFO: Blender create Mesh node 89
+11:03:24 | INFO: Blender create Mesh node 90
+11:03:24 | INFO: Blender create Mesh node 91
+11:03:24 | INFO: Blender create Mesh node 92
+11:03:24 | INFO: Blender create Mesh node 93
+11:03:24 | INFO: Blender create Mesh node 94
+11:03:24 | INFO: Blender create Mesh node 95
+11:03:24 | INFO: Blender create Mesh node 96
+11:03:24 | INFO: Blender create Mesh node 97
+11:03:24 | INFO: Blender create Mesh node 98
+11:03:24 | INFO: Blender create Mesh node 99
+11:03:24 | INFO: Blender create Mesh node 100
+11:03:24 | INFO: Blender create Mesh node 101
+11:03:24 | INFO: Blender create Mesh node 102
+11:03:24 | INFO: Blender create Mesh node 103
+11:03:24 | INFO: Blender create Mesh node 104
+11:03:24 | INFO: Blender create Mesh node 105
+11:03:24 | INFO: Blender create Mesh node 106
+11:03:24 | INFO: Blender create Mesh node 107
+11:03:24 | INFO: Blender create Mesh node 108
+11:03:24 | INFO: Blender create Mesh node 109
+11:03:24 | INFO: Blender create Mesh node 110
+11:03:24 | INFO: Blender create Mesh node 111
+11:03:24 | INFO: Blender create Mesh node 112
+11:03:24 | INFO: Blender create Mesh node 113
+11:03:24 | INFO: Blender create Mesh node 114
+11:03:24 | INFO: Blender create Mesh node 115
+11:03:24 | INFO: Blender create Mesh node 116
+11:03:24 | INFO: Blender create Mesh node 117
+11:03:24 | INFO: Blender create Mesh node 118
+11:03:24 | INFO: Blender create Mesh node 119
+11:03:24 | INFO: Blender create Mesh node 120
+11:03:24 | INFO: Blender create Mesh node 121
+11:03:24 | INFO: Blender create Mesh node 122
+11:03:24 | INFO: Blender create Mesh node 123
+11:03:24 | INFO: Blender create Mesh node 124
+11:03:24 | INFO: Blender create Mesh node 125
+11:03:24 | INFO: Blender create Mesh node 126
+11:03:24 | INFO: Blender create Mesh node 127
+11:03:24 | INFO: Blender create Mesh node 128
+11:03:24 | INFO: Blender create Mesh node 129
+11:03:24 | INFO: Blender create Mesh node 130
+11:03:24 | INFO: Blender create Mesh node 131
+11:03:24 | INFO: Blender create Mesh node 132
+11:03:24 | INFO: Blender create Mesh node 133
+11:03:24 | INFO: Blender create Mesh node 134
+11:03:24 | INFO: Blender create Mesh node 135
+11:03:24 | INFO: Blender create Mesh node 136
+11:03:25 | INFO: glTF import finished in 1.57s
+[stage    3.7s] brian loaded + hair
+[stage    3.7s] bare torso
+11:03:25 | INFO: Data are loaded, start creating Blender stuff
+11:03:25 | INFO: Blender create Mesh node 0
+11:03:25 | INFO: Blender create Mesh node 1
+11:03:25 | INFO: Blender create Mesh node 2
+11:03:25 | INFO: Blender create Mesh node 3
+11:03:25 | INFO: Blender create Mesh node 4
+11:03:25 | INFO: Blender create Mesh node 5
+11:03:25 | INFO: Blender create Mesh node 6
+11:03:25 | INFO: Blender create Mesh node 7
+11:03:25 | INFO: Blender create Mesh node 8
+11:03:25 | INFO: Blender create Mesh node 9
+11:03:25 | INFO: Blender create Mesh node 10
+11:03:25 | INFO: Blender create Mesh node 11
+11:03:25 | INFO: Blender create Mesh node 12
+11:03:25 | INFO: Blender create Mesh node 13
+11:03:25 | INFO: Blender create Mesh node 14
+11:03:25 | INFO: Blender create Mesh node 15
+11:03:25 | INFO: Blender create Mesh node 16
+11:03:25 | INFO: Blender create Mesh node 17
+11:03:25 | INFO: Blender create Mesh node 18
+11:03:25 | INFO: Blender create Mesh node 19
+11:03:25 | INFO: Blender create Mesh node 20
+11:03:25 | INFO: Blender create Mesh node 21
+11:03:25 | INFO: Blender create Mesh node 22
+11:03:25 | INFO: Blender create Mesh node 23
+11:03:25 | INFO: Blender create Mesh node 24
+11:03:25 | INFO: Blender create Mesh node 25
+11:03:25 | INFO: Blender create Mesh node 26
+11:03:25 | INFO: Blender create Mesh node 27
+11:03:25 | INFO: Blender create Mesh node 28
+11:03:25 | INFO: Blender create Mesh node 29
+11:03:25 | INFO: Blender create Mesh node 30
+11:03:25 | INFO: Blender create Mesh node 31
+11:03:25 | INFO: Blender create Mesh node 32
+11:03:25 | INFO: Blender create Mesh node 33
+11:03:25 | INFO: Blender create Mesh node 34
+11:03:25 | INFO: Blender create Mesh node 35
+11:03:25 | INFO: Blender create Mesh node 36
+11:03:25 | INFO: Blender create Mesh node 37
+11:03:25 | INFO: Blender create Mesh node 38
+11:03:25 | INFO: Blender create Mesh node 39
+11:03:25 | INFO: Blender create Mesh node 40
+11:03:25 | INFO: Blender create Mesh node 41
+11:03:26 | INFO: Blender create Mesh node 42
+11:03:26 | INFO: Blender create Mesh node 43
+11:03:26 | INFO: Blender create Mesh node 44
+11:03:26 | INFO: Blender create Mesh node 45
+11:03:26 | INFO: Blender create Mesh node 46
+11:03:26 | INFO: Blender create Mesh node 47
+11:03:26 | INFO: Blender create Mesh node 48
+11:03:26 | INFO: Blender create Mesh node 49
+11:03:26 | INFO: Blender create Mesh node 50
+11:03:26 | INFO: Blender create Mesh node 51
+11:03:26 | INFO: Blender create Mesh node 52
+11:03:26 | INFO: Blender create Mesh node 53
+11:03:26 | INFO: Blender create Mesh node 54
+11:03:26 | INFO: Blender create Mesh node 55
+11:03:26 | INFO: Blender create Mesh node 56
+11:03:26 | INFO: Blender create Mesh node 57
+11:03:26 | INFO: Blender create Mesh node 58
+11:03:26 | INFO: Blender create Mesh node 59
+11:03:26 | INFO: Blender create Mesh node 60
+11:03:26 | INFO: Blender create Mesh node 61
+11:03:26 | INFO: Blender create Mesh node 62
+11:03:26 | INFO: Blender create Mesh node 63
+11:03:26 | INFO: Blender create Mesh node 64
+11:03:26 | INFO: Blender create Mesh node 65
+11:03:26 | INFO: Blender create Mesh node 66
+11:03:26 | INFO: Blender create Mesh node 67
+11:03:26 | INFO: Blender create Mesh node 68
+11:03:26 | INFO: Blender create Mesh node 69
+11:03:26 | INFO: Blender create Mesh node 70
+11:03:26 | INFO: Blender create Mesh node 71
+11:03:26 | INFO: Blender create Mesh node 72
+11:03:26 | INFO: Blender create Mesh node 73
+11:03:26 | INFO: Blender create Mesh node 74
+11:03:26 | INFO: Blender create Mesh node 75
+11:03:26 | INFO: Blender create Mesh node 76
+11:03:26 | INFO: Blender create Mesh node 77
+11:03:26 | INFO: Blender create Mesh node 78
+11:03:26 | INFO: Blender create Mesh node 79
+11:03:26 | INFO: Blender create Mesh node 80
+11:03:26 | INFO: Blender create Mesh node 81
+11:03:26 | INFO: Blender create Mesh node 82
+11:03:26 | INFO: Blender create Mesh node 83
+11:03:26 | INFO: Blender create Mesh node 84
+11:03:26 | INFO: Blender create Mesh node 85
+11:03:26 | INFO: Blender create Mesh node 86
+11:03:26 | INFO: Blender create Mesh node 87
+11:03:26 | INFO: glTF import finished in 0.86s
+[stage    5.0s] nana loaded
+11:03:26 | INFO: Data are loaded, start creating Blender stuff
+11:03:26 | INFO: Blender create Mesh node body
+11:03:26 | INFO: Blender create Mesh node cam_bump
+11:03:26 | INFO: Blender create Mesh node lens1
+11:03:26 | INFO: Blender create Mesh node screen
+11:03:26 | INFO: glTF import finished in 0.03s
+11:03:26 | INFO: Data are loaded, start creating Blender stuff
+11:03:26 | INFO: Blender create Mesh node body
+11:03:26 | INFO: Blender create Mesh node cam_bump
+11:03:26 | INFO: Blender create Mesh node ears
+11:03:26 | INFO: Blender create Mesh node eyes
+11:03:26 | INFO: Blender create Mesh node face
+11:03:26 | INFO: Blender create Mesh node muzzle
+11:03:27 | INFO: Blender create Mesh node nose
+11:03:27 | INFO: Blender create Mesh node panel
+11:03:27 | INFO: Blender create Mesh node screen
+11:03:27 | INFO: glTF import finished in 0.06s
+11:03:27 | INFO: Data are loaded, start creating Blender stuff
+11:03:27 | INFO: Blender create Mesh node beak
+11:03:27 | INFO: Blender create Mesh node body
+11:03:27 | INFO: Blender create Mesh node eyes
+11:03:27 | INFO: Blender create Mesh node wings
+11:03:27 | INFO: glTF import finished in 0.05s
+11:03:27 | INFO: Data are loaded, start creating Blender stuff
+11:03:27 | INFO: Blender create Mesh node coffee
+11:03:27 | INFO: Blender create Mesh node cup
+11:03:27 | INFO: Blender create Mesh node handle
+11:03:27 | INFO: glTF import finished in 0.04s
+C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\animate_hair_phone.py:143: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+[stage    5.3s] props + plop done
+[stage    5.4s] head foam done
+[stage    5.4s] setup complete
+00:19.844  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\board\board_008.png'
+[board] 1/14 -> board_008.png
+00:29.719  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\board\board_034.png'
+[board] 2/14 -> board_034.png
+00:40.360  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\board\board_052.png'
+[board] 3/14 -> board_052.png
+00:50.204  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\board\board_070.png'
+[board] 4/14 -> board_070.png
+00:59.141  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\board\board_078.png'
+[board] 5/14 -> board_078.png
+01:08.704  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_hair_phone\board\board_100.png'
+[board] 6/14 -> board_100.png

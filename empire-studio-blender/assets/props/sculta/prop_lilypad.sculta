@@ -1,0 +1,11 @@
+# Floating Pond Lily Pad + White Lotus Flower (reusable marsh/pond prop)
+# Z-up, origin at waterline Z=0.
+_pad_disc = cyl(0.28, 0.016, segs=32, axis=z) | move(0, 0, 0.008)
+_pad_rim = torus(0.275, 0.010) | move(0, 0, 0.015)
+_pad_notch = box(0.18, 0.34, 0.06) | rot(0, 0, 22) | move(0.18, -0.14, 0.01)
+lily_pad = _pad_disc | add(_pad_rim) | cut(_pad_notch) | smooth(angle=65) | mat("LilyPadGreen", color=(0.14, 0.36, 0.12), roughness=0.35)
+
+# Blooming white lotus flower (separate outer/inner rings for clean watertight petals)
+lotus_outer = sphere(0.055) | scale(0.55, 1.45, 0.24) | rot(-20, 0, 0) | move(0, -0.062, 0.036) | radial(8, r=0.0, axis=z) | smooth(angle=75) | mat("LotusWhite", color=(0.97, 0.96, 0.93), roughness=0.32)
+lotus_inner = sphere(0.040) | scale(0.50, 1.25, 0.26) | rot(-46, 0, 22) | move(0, -0.036, 0.054) | radial(6, r=0.0, axis=z) | smooth(angle=75) | mat("LotusWhite", color=(0.99, 0.97, 0.95), roughness=0.30)
+lotus_center = sphere(0.026) | scale(1.0, 1.0, 0.72) | move(0, 0, 0.048) | smooth(angle=75) | mat("LotusGold", color=(0.96, 0.78, 0.18), roughness=0.42)

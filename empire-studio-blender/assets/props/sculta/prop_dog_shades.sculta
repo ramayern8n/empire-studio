@@ -1,0 +1,9 @@
+# Tiny cool sunglasses for Buddy (prop_pet... cute dog). SAME ORIGIN AS pet_adoptme_cute_dog: parent them to the dog's head. Lenses sit just in front of the eyes (y -0.42, z 0.468).
+lens_l = box(0.115, 0.016, 0.085) | bevel(all, 0.025, 2) | move(-0.088, -0.425, 0.468) | mat("ShadeLens", color=(0.02, 0.02, 0.04), metallic=0.3, roughness=0.08)
+lens_r = box(0.115, 0.016, 0.085) | bevel(all, 0.025, 2) | move(0.088, -0.425, 0.468) | mat("ShadeLens", color=(0.02, 0.02, 0.04), metallic=0.3, roughness=0.08)
+rim_l = box(0.128, 0.012, 0.098) | bevel(all, 0.03, 2) | move(-0.088, -0.419, 0.468) | mat("ShadeFrame", color=(0.95, 0.80, 0.10), metallic=0.6, roughness=0.3)
+rim_r = box(0.128, 0.012, 0.098) | bevel(all, 0.03, 2) | move(0.088, -0.419, 0.468) | mat("ShadeFrame", color=(0.95, 0.80, 0.10), metallic=0.6, roughness=0.3)
+bridge = box(0.03, 0.012, 0.012) | move(0, -0.425, 0.485) | mat("ShadeFrame", color=(0.95, 0.80, 0.10), metallic=0.6, roughness=0.3)
+arm_l = box(0.012, 0.22, 0.012) | move(-0.150, -0.320, 0.480) | mat("ShadeFrame", color=(0.95, 0.80, 0.10), metallic=0.6, roughness=0.3)
+arm_r = box(0.012, 0.22, 0.012) | move(0.150, -0.320, 0.480) | mat("ShadeFrame", color=(0.95, 0.80, 0.10), metallic=0.6, roughness=0.3)
+glint = box(0.03, 0.004, 0.008) | rot(0, -35, 0) | move(-0.105, -0.434, 0.490) | mat("ShadeGlint", color=(1, 1, 1), roughness=0.1, emissive=(1, 1, 1))

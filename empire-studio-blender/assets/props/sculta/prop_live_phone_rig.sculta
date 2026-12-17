@@ -1,0 +1,11 @@
+# Live-stream selfie stick + ring light (Speed's live in the cafeteria B1 and the courtyard race B5). Z-up, handle bottom at Z=0, ~0.62 m tall, phone faces -Y.
+
+grip = cyl(0.017, 0.15, segs=14, at=(0, 0, 0.075)) | mat("RigGrip", color=(0.08, 0.08, 0.10), roughness=0.7)
+stick = cyl(0.009, 0.36, segs=12, at=(0, 0, 0.33)) | mat("RigStick", color=(0.72, 0.74, 0.78), metallic=0.9, roughness=0.25)
+collar = cyl(0.014, 0.02, segs=12, at=(0, 0, 0.16)) | mat("RigGrip", color=(0.08, 0.08, 0.10), roughness=0.7)
+head_ball = sphere(0.016) | move(0, 0, 0.525) | mat("RigStick", color=(0.72, 0.74, 0.78), metallic=0.9, roughness=0.25)
+clamp = box(0.09, 0.02, 0.05, at=(0, 0, 0.565)) | bevel(all, 0.005, 1) | mat("RigGrip", color=(0.08, 0.08, 0.10), roughness=0.7)
+phone = box(0.075, 0.009, 0.155, at=(0, -0.016, 0.585)) | bevel(all, 0.004, 1) | mat("PhoneMetal", color=(0.14, 0.16, 0.20), metallic=0.82, roughness=0.26)
+lens = cyl(0.007, 0.004, segs=14, axis=y, at=(0.02, -0.022, 0.64)) | mat("GlassLens", color=(0.04, 0.12, 0.22), metallic=0.1, roughness=0.06)
+ring = torus(0.052, 0.007, at=(0, 0.02, 0.585), rot=(90, 0, 0)) | mat("RigRingLight", color=(1.0, 0.95, 0.88), roughness=0.2, emissive=(1.0, 0.95, 0.85))
+rec_dot = sphere(0.006) | move(-0.028, -0.0225, 0.655) | mat("RigRecRed", color=(1.0, 0.05, 0.05), roughness=0.2, emissive=(1.0, 0.05, 0.05))

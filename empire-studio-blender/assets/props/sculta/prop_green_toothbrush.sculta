@@ -1,0 +1,7 @@
+# Sage-Green Hippo Dentist Toothbrush (matches real viral clip toothbrush!)
+# Z-up, handle along +Y, origin at hand grip center, ~0.44m readable cartoon-real scale for 9:16 video.
+handle_main = box(0.028, 0.28, 0.018, at=(0, -0.02, 0.0)) | bevel(all, 0.007, 2) | smooth(angle=60) | mat("SageBrush", color=(0.54, 0.74, 0.56), roughness=0.34)
+handle_neck = box(0.018, 0.10, 0.013, at=(0, 0.16, 0.004)) | bevel(all, 0.004, 2) | smooth(angle=60) | mat("SageBrush", color=(0.54, 0.74, 0.56), roughness=0.34)
+brush_head = cyl(0.036, 0.016, segs=24, axis=z) | scale(0.88, 1.38, 1.0) | move(0, 0.24, 0.004) | bevel(all, 0.004, 1) | smooth(angle=60) | mat("SageBrush", color=(0.54, 0.74, 0.56), roughness=0.34)
+bristles_pad = cyl(0.028, 0.034, segs=20, axis=z) | scale(0.84, 1.32, 1.0) | move(0, 0.24, 0.026) | smooth(angle=55) | mat("BristlesCream", color=(0.95, 0.93, 0.84), roughness=0.68)
+bristles_ring = torus(0.024, 0.006) | scale(0.84, 1.30, 1.2) | move(0, 0.24, 0.041) | smooth(angle=65) | mat("BristlesCream", color=(0.96, 0.94, 0.86), roughness=0.72)

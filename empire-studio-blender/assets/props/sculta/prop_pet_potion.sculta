@@ -1,0 +1,8 @@
+# Adopt Me style PET POTION (pink, sparkly). Z-up, ~0.22 m tall, origin = bottom center. Sits in the car door pocket, falls out when the door is ripped off.
+glass = revolve([(0.0, 0.0), (0.050, 0.0), (0.056, 0.02), (0.056, 0.10), (0.030, 0.145), (0.022, 0.185), (0.026, 0.195), (0.0, 0.195)], segs=28) | mat("PotionGlass", color=(0.85, 0.95, 1.0), roughness=0.05, alpha=0.35, double_sided=true)
+liquid = revolve([(0.0, 0.006), (0.046, 0.006), (0.051, 0.022), (0.051, 0.095), (0.028, 0.130), (0.0, 0.130)], segs=28) | mat("PotionPink", color=(1.0, 0.42, 0.78), roughness=0.2, emissive=(0.9, 0.25, 0.6))
+cork = cyl(0.026, 0.040, segs=20) | move(0, 0, 0.215) | mat("PotionCork", color=(0.72, 0.52, 0.30), roughness=0.8)
+label = box(0.062, 0.006, 0.05) | bevel(all, 0.003, 1) | move(0, -0.057, 0.06) | mat("PotionLabel", color=(1.0, 0.97, 0.9), roughness=0.5)
+heart = sphere(0.011) | move(-0.008, -0.062, 0.066) | mat("PotionHeart", color=(1.0, 0.1, 0.3), roughness=0.3, emissive=(0.8, 0.05, 0.2))
+heart2 = sphere(0.011) | move(0.008, -0.062, 0.066) | mat("PotionHeart", color=(1.0, 0.1, 0.3), roughness=0.3, emissive=(0.8, 0.05, 0.2))
+sparkle = sphere(0.010) | move(0.03, -0.03, 0.115) | mat("PotionSparkle", color=(1, 1, 1), roughness=0.1, emissive=(1, 1, 1))

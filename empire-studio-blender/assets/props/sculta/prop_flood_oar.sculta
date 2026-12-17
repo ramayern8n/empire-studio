@@ -1,0 +1,5 @@
+# Red paddle for a rubber dinghy (Z-up, shaft along Z, ~0.85 m, blade at +Z end).
+
+shaft = cyl(0.014, 0.62, segs=14) | move(0, 0, 0.31) | mat("OarWhite", color=(0.92, 0.92, 0.90), roughness=0.45)
+blade = sphere(0.075) | scale(0.35, 1.0, 1.9) | move(0, 0, 0.72) | mat("OarRed", color=(0.88, 0.10, 0.08), roughness=0.38)
+grip = sphere(0.02) | move(0, 0, 0.0) | mat("OarRed", color=(0.88, 0.10, 0.08), roughness=0.4)

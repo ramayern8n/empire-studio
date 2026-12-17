@@ -443,8 +443,20 @@ def setup_scene(board_mode: bool = True):
     if board_mode:
         ed.setup_render_gpu(engine="CYCLES", width=540, height=960, samples=20, exposure=0.14, look="AgX - Punchy", motion_blur=False)
     else:
-        ed.setup_render_gpu(engine="CYCLES", width=1080, height=1920, samples=24, exposure=0.14, look="AgX - Punchy", motion_blur=True, shutter=0.45)
-        bpy.context.scene.cycles.adaptive_threshold = 0.032
+        ed.setup_render_gpu(engine="CYCLES", width=1080, height=1920, samples=18, exposure=0.14, look="AgX - Punchy", motion_blur=False)
+        scene = bpy.context.scene
+        scene.cycles.adaptive_threshold = 0.045
+        scene.cycles.max_bounces = 6
+        scene.cycles.diffuse_bounces = 3
+        scene.cycles.glossy_bounces = 3
+        scene.cycles.transmission_bounces = 4
+        scene.cycles.transparent_max_bounces = 6
+        # Halve VRAM footprint on RTX 4060 8GB (kills PCIe swap & makes 1080p ~4x faster!)
+        scene.render.use_simplify = True
+        try:
+            scene.cycles.texture_limit_render = "1024"
+        except Exception:
+            pass
 
     ed.setup_hdri_world("kiara_interior_2k.exr", strength=0.34, rot_z_deg=35.0, bg_visible=False)
     comp = ed.setup_cinema_compositor(bloom_threshold=1.18, bloom_strength=0.34, bloom_size=0.60, chroma_disp=0.002)
@@ -575,6 +587,33 @@ def pose_standing_walk(char, phase: float, amp: float = 1.0, lean_rot=(0, 0, 0),
         cc.pose_joint(char, "fore_R", (-14, 0, 0))
 
 
+def fast_set_canonical_face(char: dict, expr: str):
+    """Fast face swap that ONLY updates tex.image when expr actually changes — avoids Cycles shader re-sync!"""
+    if char.get("_last_face_expr") == expr:
+        return
+    mat = char.get("face_mat")
+    img_path = cc.FACES_CANONICAL_DIR / f"face_{expr}.png"
+    if not img_path.exists():
+        return
+    if mat and mat.use_nodes and char.get("_last_face_expr") is not None:
+        tex = next((n for n in mat.node_tree.nodes if n.type == "TEX_IMAGE" and n.name != "FaceEmitTex"), None)
+        if tex:
+            tex.image = bpy.data.images.load(str(img_path), check_existing=True)
+            char["_last_face_expr"] = expr
+            return
+    cc.set_canonical_face(char, expr)
+    char["_last_face_expr"] = expr
+
+
+def fast_set_voice_face(char: dict, base_expr: str, syllable: str):
+    suffix = {"closed": "", "E": "_talkE", "A": "_talkA", "O": "_talkO", "shout": "_talkShout", "blink": "_blink"}.get(syllable, "")
+    cand = f"{base_expr}{suffix}"
+    if (cc.FACES_CANONICAL_DIR / f"face_{cand}.png").exists():
+        fast_set_canonical_face(char, cand)
+    else:
+        fast_set_canonical_face(char, base_expr)
+
+
 def talk_syllable_default(f: int, start_f: int, end_f: int, pattern="AEAOE"):
     if f < start_f or f > end_f:
         return "closed"
@@ -671,7 +710,7 @@ def update_scene_for_frame(f: int, st: dict):
             l_sh=(-42, 0, 14), r_sh=(-44, 0, -14),
             l_fo=(-36, 0, 0), r_fo=(-38, 0, 0),
         )
-        cc.set_canonical_face(speed, "speedSideEye_blink" if f in (30, 31) else "speedSideEye")
+        fast_set_canonical_face(speed, "speedSideEye_blink" if f in (30, 31) else "speedSideEye")
 
         # Brian walks up from right (+X) FACING LEFT (-X, negative rot_z!) straight toward Speed carrying the steaming teapot!
         bx = lerp(1.38, 0.72, t_walk)
@@ -690,7 +729,7 @@ def update_scene_for_frame(f: int, st: dict):
         cc.pose_joint(brian, "shoulder_R", (-40, 0, 14))
         cc.pose_joint(brian, "fore_R", (-40, 0, 0))
         syl_b = get_syl("brian", 22, 58, "OAEAOE")
-        cc.set_voice_face(brian, base_expr="smug", syllable=syl_b)
+        fast_set_voice_face(brian, base_expr="smug", syllable=syl_b)
 
         # Anchor tray & steaming teapot cleanly onto Brian's hands (naturally pointing toward Speed!)
         hand_l = cc.get_hand_world_pos(brian, "L")
@@ -734,7 +773,7 @@ def update_scene_for_frame(f: int, st: dict):
         cc.pose_joint(brian, "fore_L", (-26, 0, 0))
         cc.pose_joint(brian, "shoulder_R", (lerp(-44, -74, t_trip), 0, 14))
         cc.pose_joint(brian, "fore_R", (-24, 0, 0))
-        cc.set_canonical_face(brian, "playful" if f < 93 else "surprised")
+        fast_set_canonical_face(brian, "playful" if f < 93 else "surprised")
 
         # Tray tips dramatically forward toward Speed in Brian's hands (stays clear of Speed's face!)
         hand_bl = cc.get_hand_world_pos(brian, "L")
@@ -755,7 +794,7 @@ def update_scene_for_frame(f: int, st: dict):
             l_sh=(-46, 0, 18), r_sh=(r_sh_x, 0, r_sh_z),
             l_fo=(-40, 0, 0), r_fo=(r_fo_x, 0, 0),
         )
-        cc.set_canonical_face(speed, "speedSideEye" if f < 91 else "speedCrazyGrin")
+        fast_set_canonical_face(speed, "speedSideEye" if f < 91 else "speedCrazyGrin")
         if 90 <= f <= 100:
             set_hair_amp(st["speed_hair_mods"], 0.072)
 
@@ -806,7 +845,7 @@ def update_scene_for_frame(f: int, st: dict):
         cc.pose_joint(brian, "fore_L", (-28, 0, 0))
         cc.pose_joint(brian, "shoulder_R", (-28, 0, -10))
         cc.pose_joint(brian, "fore_R", (-32, 0, 0))
-        cc.set_canonical_face(brian, "worried" if f < 216 else "smug")
+        fast_set_canonical_face(brian, "worried" if f < 216 else "smug")
         hand_bl = cc.get_hand_world_pos(brian, "L")
         tray.location = hand_bl + Vector((-0.02, -0.02, -0.05))
         tray.rotation_euler = Euler((math.radians(78), 0.0, math.radians(-44)), "XYZ")
@@ -832,9 +871,9 @@ def update_scene_for_frame(f: int, st: dict):
         # Speed talking smugly with real audio-driven lip-sync, then holds iconic `speedLaughHold` after "It's EMPTY!"
         if f < 232:
             syl_s = get_syl("speed", 114, 230, "AEOAEAOE")
-            cc.set_voice_face(speed, base_expr="speedCrazyGrin", syllable=syl_s)
+            fast_set_voice_face(speed, base_expr="speedCrazyGrin", syllable=syl_s)
         else:
-            cc.set_canonical_face(speed, "speedLaughHold")
+            fast_set_canonical_face(speed, "speedLaughHold")
 
         hand_sp_r = cc.get_hand_world_pos(speed, "R")
         pot_hand_pos = hand_sp_r + Vector((0.06, -0.02, -0.08))
@@ -857,7 +896,7 @@ def update_scene_for_frame(f: int, st: dict):
         brian["world"].location = Vector((0.80, 1.20, 0.0))
         brian["world"].rotation_euler = Euler((0.0, 0.0, math.radians(-44.0)), "XYZ")
         pose_standing_walk(brian, phase=0.0, amp=0.0, head_rot=(-4.0, 0.0, -14.0), hold_tray=False)
-        cc.set_canonical_face(brian, "smug")
+        fast_set_canonical_face(brian, "smug")
         set_tree_hide(tray, True)
 
         # Speed still holding pot upside down above head — grin freezes into SURPRISED when drip hits nose at F262!
@@ -871,7 +910,7 @@ def update_scene_for_frame(f: int, st: dict):
             l_sh=(-48, 0, 18), r_sh=(-168, 0, 14),
             l_fo=(-32, 0, 0), r_fo=(-14, 0, 0),
         )
-        cc.set_canonical_face(speed, "speedLaughHold" if f < 261 else ("surprised" if f < 274 else "sweatPanic"))
+        fast_set_canonical_face(speed, "speedLaughHold" if f < 261 else ("surprised" if f < 274 else "sweatPanic"))
 
         vib = 0.0
         swell = 1.0
@@ -922,7 +961,7 @@ def update_scene_for_frame(f: int, st: dict):
         pose_standing_walk(brian, phase=0.0, amp=0.0, lean_rot=(-4.0, 0.0, 0.0), head_rot=(-4.0, 0.0, -18.0), hold_tray=False)
         cc.pose_joint(brian, "shoulder_L", (-30, 0, 18))
         cc.pose_joint(brian, "shoulder_R", (-34, 0, -18))
-        cc.set_canonical_face(brian, "laugh" if f < 345 else "smug")
+        fast_set_canonical_face(brian, "laugh" if f < 345 else "smug")
         set_tree_hide(tray, True)
 
         set_wet_skin(st["speed_skin_mat"], smoothstep((f - 284) / 10.0))
@@ -950,7 +989,7 @@ def update_scene_for_frame(f: int, st: dict):
         cc.pose_joint(speed, "knee_R", (45, 0, 0))
 
         syl_scream = get_syl("speed", 288, 368, "SASAAS")
-        cc.set_canonical_face(speed, "speedBark" if syl_scream in ("A", "shout") else "terror")
+        fast_set_canonical_face(speed, "speedBark" if syl_scream in ("A", "shout") else "terror")
 
         ch_fall = smoothstep((f - 294) / 30.0)
         chair.location = Vector((0.0, lerp(0.78, 1.18, ch_fall), lerp(0.0, 0.24, ch_fall)))
@@ -1021,7 +1060,7 @@ def update_scene_for_frame(f: int, st: dict):
         speed["world"].location = Vector((-0.55, 1.75, 0.14))
         speed["world"].rotation_euler = Euler((math.radians(-78), 0.0, math.radians(-18)), "XYZ")
         set_wet_skin(st["speed_skin_mat"], 1.0)
-        cc.set_canonical_face(speed, "knockedOut")
+        fast_set_canonical_face(speed, "knockedOut")
 
         chair.location = Vector((-0.10, 1.25, 0.24))
         chair.rotation_euler = Euler((math.radians(-86), 0.0, math.radians(14)), "XYZ")
@@ -1044,7 +1083,7 @@ def update_scene_for_frame(f: int, st: dict):
         cc.pose_joint(brian, "fore_R", (lerp(-42.0, -64.0, t_sip), 0, 0))
 
         syl_b = get_syl("brian", 384, 428, "OAEAO")
-        cc.set_voice_face(brian, base_expr="smug", syllable=syl_b)
+        fast_set_voice_face(brian, base_expr="smug", syllable=syl_b)
 
         set_tree_hide(brian_glass, False)
         hand_br = cc.get_hand_world_pos(brian, "R")
@@ -1074,7 +1113,7 @@ def update_scene_for_frame(f: int, st: dict):
         pose_standing_walk(brian, phase=0.0, amp=0.0, hold_tray=False)
         cc.pose_joint(brian, "shoulder_R", (-46, 0, -18))
         cc.pose_joint(brian, "fore_R", (-52, 0, 0))
-        cc.set_canonical_face(brian, "smug")
+        fast_set_canonical_face(brian, "smug")
         set_tree_hide(brian_glass, False)
         brian_glass.location = cc.get_hand_world_pos(brian, "R") + Vector((-0.02, -0.02, 0.01))
         brian_glass.rotation_euler = Euler((0.0, 0.0, 0.0), "XYZ")
@@ -1106,13 +1145,13 @@ def update_scene_for_frame(f: int, st: dict):
         # Expression locked to real voice lip-sync: simmering `speedSideEye` -> frantic `speedBark` on "ARF! ARF! BRO!"
         syl_bark = get_syl("speed", 444, 486, "SASAAS")
         if f < 444:
-            cc.set_canonical_face(speed, "speedSideEye")
+            fast_set_canonical_face(speed, "speedSideEye")
         elif syl_bark in ("A", "O", "shout"):
-            cc.set_canonical_face(speed, "speedBark")
+            fast_set_canonical_face(speed, "speedBark")
         elif syl_bark == "E":
-            cc.set_canonical_face(speed, "speedSiuuu_talkE")
+            fast_set_canonical_face(speed, "speedSiuuu_talkE")
         else:
-            cc.set_canonical_face(speed, "speedSideEye")
+            fast_set_canonical_face(speed, "speedSideEye")
 
         # Compute exact world-space front face center from Av_FaceShell bounding box -> ZERO guesswork!
         bpy.context.view_layer.update()

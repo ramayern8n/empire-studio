@@ -1,0 +1,12 @@
+# Modular Humanoid Combat Robot — Forearm & Articulated Fist (Pivot at Elbow 0,0,0; hand ends at z=-0.30)
+
+forearm_frame = cyl(0.038, 0.22, segs=14, at=(0, 0, -0.11)) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+gauntlet = loft([
+    (-0.22, [(-0.044, -0.046), (0.044, -0.046), (0.050, 0.0), (0.044, 0.046), (-0.044, 0.046), (-0.050, 0.0)]),
+    (-0.04, [(-0.055, -0.058), (0.055, -0.058), (0.062, 0.0), (0.055, 0.058), (-0.055, 0.058), (-0.062, 0.0)]),
+]) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+
+wrist_ring = torus(0.046, 0.008, at=(0, 0, -0.22)) | mat("HoloCyan", color=(0.12, 0.90, 1.00), metallic=0.0, roughness=0.12, emissive=(0.15, 0.92, 1.0))
+hand_palm = box(0.072, 0.088, 0.075, at=(0, -0.005, -0.268)) | bevel(all, 0.014, 1) | mat("CarbonDark", color=(0.14, 0.16, 0.19), metallic=0.45, roughness=0.36)
+knuckle_guard = box(0.078, 0.032, 0.042, at=(0, -0.042, -0.278)) | bevel(all, 0.008, 1) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+thumb_guard = box(0.028, 0.045, 0.048, at=(0.038, -0.035, -0.258), rot=(15, 0, -20)) | bevel(all, 0.006, 1) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)

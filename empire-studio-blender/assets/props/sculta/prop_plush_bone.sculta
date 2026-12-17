@@ -1,0 +1,8 @@
+# Adopt Me style plush dog bone toy. Z-up, ~0.28 m long along X, origin = center on the floor (z0). Sits on the rear seat.
+shaft = cyl(0.030, 0.20, segs=20, axis=x) | move(0, 0, 0.045) | mat("PlushCream", color=(1.0, 0.93, 0.78), roughness=0.9)
+knob_a = sphere(0.045) | move(-0.115, 0.028, 0.045) | mat("PlushCream", color=(1.0, 0.93, 0.78), roughness=0.9)
+knob_b = sphere(0.045) | move(-0.115, -0.028, 0.045) | mat("PlushCream", color=(1.0, 0.93, 0.78), roughness=0.9)
+knob_c = sphere(0.045) | move(0.115, 0.028, 0.045) | mat("PlushCream", color=(1.0, 0.93, 0.78), roughness=0.9)
+knob_d = sphere(0.045) | move(0.115, -0.028, 0.045) | mat("PlushCream", color=(1.0, 0.93, 0.78), roughness=0.9)
+bow = box(0.05, 0.012, 0.035) | bevel(all, 0.005, 1) | move(0, -0.032, 0.05) | mat("PlushBow", color=(1.0, 0.45, 0.72), roughness=0.8)
+stitch = box(0.12, 0.004, 0.004) | move(0, -0.031, 0.025) | mat("PlushStitch", color=(0.5, 0.35, 0.2), roughness=0.9)

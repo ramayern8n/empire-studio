@@ -434,7 +434,12 @@ def build_master_scene(is_board: bool = True):
     if is_board:
         ed.setup_render_gpu(engine="CYCLES", width=540, height=960, samples=20, exposure=-0.12, look="AgX - Punchy", motion_blur=False)
     else:
-        ed.setup_render_gpu(engine="CYCLES", width=1080, height=1920, samples=28, exposure=-0.12, look="AgX - Punchy", motion_blur=True, shutter=0.45)
+        ed.setup_render_gpu(engine="CYCLES", width=1080, height=1920, samples=20, exposure=-0.12, look="AgX - Punchy", motion_blur=False, shutter=0.45)
+        bpy.context.scene.cycles.adaptive_threshold = 0.04
+        bpy.context.scene.cycles.max_bounces = 5
+        bpy.context.scene.cycles.diffuse_bounces = 2
+        bpy.context.scene.cycles.glossy_bounces = 2
+        bpy.context.scene.cycles.transmission_bounces = 4
 
     comp = ed.setup_cinema_compositor(bloom_threshold=1.18, bloom_strength=0.36, bloom_size=0.62, chroma_disp=0.003)
     ed.setup_hdri_world("kiara_interior_2k.exr", strength=0.48, rot_z_deg=35.0, bg_visible=True)
@@ -487,8 +492,8 @@ def build_master_scene(is_board: bool = True):
         mat_foam, mat_cocoa, mat_eye_w, mat_eye_b, mat_eye_c, is_mega=True
     )
 
-    # 3C. RED TURBO LEAF BLOWER (Sculta watertight GLB!)
-    blower = sp.load_prop("prop_leaf_blower", col_hero, location=(0.35, 0.40, 1.32), rot_z_deg=180.0, scale=1.0, instance_name="Hero_LeafBlower")
+    # 3C. RED TURBO LEAF BLOWER (Sculta watertight GLB — 0.92x scale so nozzle hovers cleanly above the Mega Mug foam!)
+    blower = sp.load_prop("prop_leaf_blower", col_hero, location=(0.35, 0.40, 1.32), rot_z_deg=180.0, scale=0.92, instance_name="Hero_LeafBlower")
 
     # 3D. Air Blast Streaks (S3 — fine translucent cyan-white curves, ZERO blocky cones!)
     m_air = make_emissive_alpha_mat("VFX_AirStreak", "#d8f5ff", strength=5.5, alpha=0.45)
@@ -812,29 +817,31 @@ def apply_frame(S: dict, f: int):
             lift_t = ease_out((f - 93) / 18.0)
             rev_j = 0.006 * math.sin(f * 4.5) if f >= 112 else 0.0
 
-            # Pose Speed's arms FIRST so left hand holds rear trigger handle & right hand supports front assist bar!
-            cc.pose_joint(speed, "lean", (6.0 + breath, 0, -10.0))
-            cc.pose_joint(speed, "head", (-4.0, 0, 10.0))
-            cc.pose_joint(speed, "shoulder_L", (lerp(-40.0, -96.0, lift_t), -16.0, 12.0))
-            cc.pose_joint(speed, "fore_L", (lerp(-20.0, -34.0, lift_t), 0, 0))
-            cc.pose_joint(speed, "shoulder_R", (lerp(-30.0, -78.0, lift_t), 28.0, -32.0))
-            cc.pose_joint(speed, "fore_R", (-44.0, 0, 0))
+            # Pose Speed cleanly: Left arm raised HIGH & swung OUTWARD (+34° Y!) so hand NEVER blocks face & barrel aims cleanly ABOVE foam!
+            cc.pose_joint(speed, "lean", (4.0 + breath, 0, -8.0))
+            cc.pose_joint(speed, "head", (-4.0, 0, 8.0))
+            cc.pose_joint(speed, "shoulder_L", (lerp(-40.0, -132.0, lift_t), 34.0, -10.0))
+            cc.pose_joint(speed, "fore_L", (lerp(-12.0, -10.0, lift_t), 0, 0))
+            cc.pose_joint(speed, "shoulder_R", (-46.0, -16.0, 8.0))
+            cc.pose_joint(speed, "fore_R", (-20.0, 0, 0))
             cc.set_canonical_face(speed, "speedCrazyGrin" if f < 114 else "speedSiuuu")
             if f >= 114:
                 for m in S["speed_hair"]:
                     m.height = 0.075
 
-            # PHYSICALLY LOCK leaf blower's top trigger handle (local 0, -0.025, 0.325) DIRECTLY INSIDE Speed's Left Hand!
+            # MILLIMETER HAND-TO-HANDLE LOCK:
+            # Speed's palm sits cleanly ON TOP of h_grip (local Z=0.385), nozzle aims cleanly ABOVE the white foam O-mouth!
             hand_l = cc.get_hand_world_pos(speed, "L") + Vector((rev_j, 0.0, rev_j * 0.6))
-            b_tgt = Vector((0.0, -0.14, lerp(1.42, 1.15, lift_t)))
+            b_tgt = Vector((0.0, -0.14, lerp(1.52, 1.38, lift_t)))
             q_bl = (b_tgt - hand_l).to_track_quat("Y", "Z")
             S["blower"].rotation_euler = q_bl.to_euler()
-            S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025, 0.325)))
+            S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025 * 0.92, 0.385)))
 
+            # Hero RIGHT 3/4 angle (+X) framing Speed's full unobstructed face, his hand gripping the top handle, the full blower ABOVE the mug & the #7 Mega Mug!
             t_push = smoothstep((f - 93) / 36.0)
-            c_loc = lerp_vec((0.34, -1.62, 1.44), (-0.42, -1.72, 1.46), t_push)
-            c_tgt = lerp_vec((0.0, 0.22, 1.15), (0.12, 0.24, 1.24), t_push)
-            aim_camera(cam, c_loc, c_tgt, lens=32.0, dof_fstop=3.4, shake_amp=0.005 if f >= 114 else 0.0, f=f)
+            c_loc = lerp_vec((0.34, -1.62, 1.44), (1.42, -1.48, 1.56), t_push)
+            c_tgt = lerp_vec((0.0, 0.22, 1.15), (0.14, 0.16, 1.28), t_push)
+            aim_camera(cam, c_loc, c_tgt, lens=30.0, dof_fstop=3.8, shake_amp=0.005 if f >= 114 else 0.0, f=f)
 
     # ------------------------------------------------------------------
     # S3 (130..186): MACRO ON MEGA MUG — BLOWER BLAST OPENS HUGE MOUTH!
@@ -846,22 +853,22 @@ def apply_frame(S: dict, f: int):
 
         speed["world"].location = Vector((0.0, 0.72, 0.0))
         speed["world"].rotation_euler = Euler((0, 0, 0), "XYZ")
-        cc.pose_joint(speed, "lean", (14.0, 0, -8.0))
-        cc.pose_joint(speed, "shoulder_L", (-98.0, -14.0, 12.0))
-        cc.pose_joint(speed, "fore_L", (-32.0, 0, 0))
-        cc.pose_joint(speed, "shoulder_R", (-78.0, 26.0, -30.0))
-        cc.pose_joint(speed, "fore_R", (-42.0, 0, 0))
+        cc.pose_joint(speed, "lean", (12.0, 0, -8.0))
+        cc.pose_joint(speed, "shoulder_L", (-132.0, 34.0, -10.0))
+        cc.pose_joint(speed, "fore_L", (-10.0, 0, 0))
+        cc.pose_joint(speed, "shoulder_R", (-46.0, -16.0, 8.0))
+        cc.pose_joint(speed, "fore_R", (-20.0, 0, 0))
         cc.set_canonical_face(speed, "speedSiuuu")
         for m in S["speed_hair"]:
             m.height = lerp(0.08, 0.14, t3)
 
-        # Leaf blower LOCKED directly inside Speed's Left Hand, vibrating at MAX aimed straight into Mega Mug foam!
+        # Leaf blower cleanly gripped by top handle ABOVE mug, vibrating at MAX aimed straight into Mega Mug foam!
         j_amp = lerp(0.005, 0.014, t3)
         hand_l = cc.get_hand_world_pos(speed, "L") + Vector((math.sin(f * 5.2) * j_amp, 0.0, math.cos(f * 6.3) * j_amp))
-        b_tgt = Vector((0.0, -0.14, 1.21))
+        b_tgt = Vector((0.0, -0.14, 1.38))
         q_bl = (b_tgt - hand_l).to_track_quat("Y", "Z")
         S["blower"].rotation_euler = q_bl.to_euler()
-        S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025, 0.325)))
+        S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025 * 0.92, 0.385)))
 
         # Mega mug rattles violently & swells slightly under extreme air pressure!
         cup_jx = math.sin(f * 7.1) * lerp(0.002, 0.010, t3)
@@ -913,11 +920,11 @@ def apply_frame(S: dict, f: int):
         S["mega_cup"]["root"].location = Vector((0.0, -0.14, 0.800))
         S["mega_cup"]["root"].scale = (1.09, 1.09, 1.04)
         set_cup_mouth(S["mega_cup"], 1.75)
-        # Lock leaf blower cleanly to Speed's hand in S4 too!
+        # Lock leaf blower cleanly to Speed's hand in S4 too (zero clipping)!
         hand_l = cc.get_hand_world_pos(speed, "L")
-        q_bl = (Vector((0.0, -0.14, 1.22)) - hand_l).to_track_quat("Y", "Z")
+        q_bl = (Vector((0.0, -0.14, 1.24)) - hand_l).to_track_quat("Y", "Z")
         S["blower"].rotation_euler = q_bl.to_euler()
-        S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025, 0.325)))
+        S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025 * 0.92, 0.395)))
 
         # Clean razor-sharp tight close-up on Speed's hyped face (full face + waving dreads + shoulders!)
         c_loc = lerp_vec((0.18, -0.68, 1.48), (0.12, -0.54, 1.45), t4)
@@ -1026,11 +1033,11 @@ def apply_frame(S: dict, f: int):
 
         # Wider kinetic side-3/4 tracking camera so BOTH Mega Mug erupting AND Speed's FULL head/body flying fit cleanly!
         cam_t = smoothstep((f - 229) / 60.0)
-        c_loc = lerp_vec((-2.68, 0.85, 1.24), (-1.92, 0.68, 1.18), cam_t)
-        c_tgt = lerp_vec((0.0, 0.62, 1.14), (0.0, 1.38, 1.14), cam_t)
+        c_loc = lerp_vec((-2.95, 1.02, 1.24), (-1.92, 0.72, 1.18), cam_t)
+        c_tgt = lerp_vec((0.0, 0.84, 1.12), (0.0, 1.38, 1.14), cam_t)
         sh_blast = 0.040 * math.exp(-(f - 231) / 8.0) if f >= 231 else 0.0
         sh_wall = 0.034 * math.exp(-(f - 274) / 6.0) if f >= 274 else 0.0
-        aim_camera(cam, c_loc, c_tgt, lens=23.0, dof_fstop=3.6, roll_deg=-4.5 * (1.0 - cam_t), shake_amp=sh_blast + sh_wall, f=f)
+        aim_camera(cam, c_loc, c_tgt, lens=22.0, dof_fstop=3.6, roll_deg=-4.0 * (1.0 - cam_t), shake_amp=sh_blast + sh_wall, f=f)
 
     # ------------------------------------------------------------------
     # S7 (307..378): HELD 2.40s FINAL REACTION CLOSE-UP ON FOAM-COVERED SPEED!
@@ -1144,8 +1151,13 @@ def main():
     else:
         FRAMES_DIR.mkdir(parents=True, exist_ok=True)
         for fr in range(args.start, args.end + 1):
+            out_png = FRAMES_DIR / f"frame_{fr:04d}.png"
+            if out_png.exists() and out_png.stat().st_size > 50000:
+                continue
+            # Enable Cinema Motion Blur ONLY during high-speed S6 foam blast (229..276) -> saves ~35% VRAM & render time!
+            bpy.context.scene.render.use_motion_blur = (229 <= fr <= 276)
             apply_frame(S, fr)
-            bpy.context.scene.render.filepath = str(FRAMES_DIR / f"frame_{fr:04d}.png")
+            bpy.context.scene.render.filepath = str(out_png)
             bpy.ops.render.render(write_still=True)
 
 

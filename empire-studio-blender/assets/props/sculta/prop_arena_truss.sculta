@@ -1,0 +1,21 @@
+# Reusable Industrial Stage Lighting Truss (4.2 m span along X) + 3 Square LED Arena Softboxes
+# Matches the bright overhead truss & LED panels in hook-4.mp4!
+
+chord_tl = cyl(0.024, 4.2, segs=10, at=(0, -0.16,  0.16), rot=(0, 90, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+chord_tr = cyl(0.024, 4.2, segs=10, at=(0,  0.16,  0.16), rot=(0, 90, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+chord_bl = cyl(0.024, 4.2, segs=10, at=(0, -0.16, -0.16), rot=(0, 90, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+chord_br = cyl(0.024, 4.2, segs=10, at=(0,  0.16, -0.16), rot=(0, 90, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+
+vert_front = cyl(0.014, 0.32, segs=8, at=(-1.95, -0.16, 0)) | array(11, (0.39, 0, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+vert_back  = cyl(0.014, 0.32, segs=8, at=(-1.95,  0.16, 0)) | array(11, (0.39, 0, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+cross_top  = cyl(0.014, 0.32, segs=8, at=(-1.95, 0,  0.16), rot=(90, 0, 0)) | array(11, (0.39, 0, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+cross_bot  = cyl(0.014, 0.32, segs=8, at=(-1.95, 0, -0.16), rot=(90, 0, 0)) | array(11, (0.39, 0, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+
+diag_front = cyl(0.011, 0.48, segs=8, at=(-1.755, -0.16, 0), rot=(0, 48, 0)) | array(10, (0.39, 0, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+diag_back  = cyl(0.011, 0.48, segs=8, at=(-1.755,  0.16, 0), rot=(0, -48, 0)) | array(10, (0.39, 0, 0)) | mat("AlumTruss", color=(0.68, 0.71, 0.75), metallic=0.88, roughness=0.28)
+
+# Underside LED light bar strip + 3 overhead square LED housings
+led_strip = box(4.0, 0.07, 0.035, at=(0, 0, -0.195)) | mat("LedWhite", color=(0.98, 0.99, 1.0), metallic=0.0, roughness=0.15, emissive=(1.0, 1.0, 1.0))
+
+lamp_housings = box(0.56, 0.56, 0.14, at=(-1.30, 0, 0.25)) | bevel(all, 0.018, 1) | array(3, (1.30, 0, 0)) | mat("MatteBlack", color=(0.06, 0.06, 0.07), metallic=0.4, roughness=0.45)
+lamp_faces = box(0.48, 0.48, 0.03, at=(-1.30, 0, 0.175)) | array(3, (1.30, 0, 0)) | mat("LedWarm", color=(1.0, 0.97, 0.92), metallic=0.0, roughness=0.15, emissive=(1.0, 0.96, 0.90))

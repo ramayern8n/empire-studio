@@ -1,0 +1,17 @@
+# Mythic Pet Egg of ICE (drops when the 99 Nights Deer dissolves in B4; hatches Byte the Frost Dragon). Z-up, ~0.30 m tall egg on a ring of frost shards.
+
+egg_shell = revolve([
+    (0.001, 0.04), (0.06, 0.055), (0.098, 0.105), (0.106, 0.165),
+    (0.09, 0.222), (0.058, 0.265), (0.02, 0.292), (0.001, 0.298)
+], segs=32) | mat("FrostEggShell", color=(0.70, 0.90, 1.0), metallic=0.0, roughness=0.10)
+core_glow = sphere(0.062) | scale(0.9, 0.9, 1.25) | move(0, 0, 0.165) | mat("FrostEggCore", color=(0.25, 0.85, 1.0), roughness=0.2, emissive=(0.2, 0.8, 1.0))
+band_a = torus(0.101, 0.006, at=(0, 0, 0.115)) | mat("FrostEggBand", color=(0.95, 0.98, 1.0), metallic=0.2, roughness=0.18)
+band_b = torus(0.082, 0.006, at=(0, 0, 0.225)) | mat("FrostEggBand", color=(0.95, 0.98, 1.0), metallic=0.2, roughness=0.18)
+crack = box(0.006, 0.004, 0.09, at=(0.01, -0.104, 0.17), rot=(0, 18, 0)) | mat("FrostEggCrack", color=(0.9, 1.0, 1.0), roughness=0.1, emissive=(0.7, 0.95, 1.0))
+shard1 = cone(0.028, 0.004, 0.11, segs=6, at=(0.14, -0.02, 0.055), rot=(0, 24, 0)) | mat("FrostShard", color=(0.78, 0.94, 1.0), roughness=0.12)
+shard2 = shard1 | rot(0, 0, 120) | mat("FrostShard", color=(0.78, 0.94, 1.0), roughness=0.12)
+shard3 = shard1 | rot(0, 0, 240) | mat("FrostShard", color=(0.78, 0.94, 1.0), roughness=0.12)
+shard4 = cone(0.02, 0.003, 0.07, segs=6, at=(0.12, 0.07, 0.035), rot=(0, 18, 0)) | rot(0, 0, 60) | mat("FrostShard", color=(0.78, 0.94, 1.0), roughness=0.12)
+shard5 = shard4 | rot(0, 0, 120) | mat("FrostShard", color=(0.78, 0.94, 1.0), roughness=0.12)
+shard6 = shard4 | rot(0, 0, 240) | mat("FrostShard", color=(0.78, 0.94, 1.0), roughness=0.12)
+base_snow = cyl(0.16, 0.05, segs=28, at=(0, 0, 0.025)) | mat("FrostSnow", color=(0.94, 0.97, 1.0), roughness=0.55)

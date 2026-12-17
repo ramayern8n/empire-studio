@@ -1,0 +1,16 @@
+# Flood-gag penguin with swim goggles (Facing -Y, Z-up, ~0.50 m tall). Chubby Adelie-style, black back + white belly.
+
+body = sphere(0.17) | scale(0.95, 0.88, 1.28) | move(0, 0.01, 0.27) | mat("PengBlack", color=(0.035, 0.04, 0.05), roughness=0.5)
+belly = sphere(0.145) | scale(0.92, 0.70, 1.20) | move(0, -0.055, 0.265) | mat("PengWhite", color=(0.96, 0.96, 0.95), roughness=0.62)
+head = sphere(0.112) | scale(1.0, 0.96, 0.98) | move(0, -0.01, 0.545) | mat("PengBlack", color=(0.035, 0.04, 0.05), roughness=0.5)
+eyering = sphere(0.034) | scale(1.0, 0.45, 1.0) | move(-0.058, -0.095, 0.565) | mirror(x) | mat("PengWhite", color=(0.96, 0.96, 0.95), roughness=0.55)
+pupil = sphere(0.016) | move(-0.058, -0.112, 0.563) | mirror(x) | mat("PupilInk", color=(0.01, 0.01, 0.012), roughness=0.08)
+spark = sphere(0.006) | move(-0.052, -0.124, 0.57) | mirror(x) | mat("PengWhite", color=(1, 1, 1), roughness=0.1)
+beak = cone(0.034, 0.008, 0.085) | rot(90, 0, 0) | move(0, -0.115, 0.525) | mat("BeakOrange", color=(1.0, 0.46, 0.06), roughness=0.38)
+gogglering = torus(0.038, 0.0085) | rot(90, 0, 0) | move(-0.058, -0.105, 0.568) | mirror(x) | mat("GoggleFrame", color=(0.05, 0.12, 0.45), roughness=0.3)
+gogglelens = cyl(0.040, 0.012, segs=28, axis=y) | move(-0.058, -0.108, 0.568) | mirror(x) | mat("GoggleLens", color=(0.5, 0.88, 1.0), roughness=0.04, alpha=0.55, metallic=0.1)
+bridge = box(0.03, 0.012, 0.012) | move(0, -0.108, 0.568) | mat("GoggleFrame", color=(0.05, 0.12, 0.45), roughness=0.3)
+strap = torus(0.118, 0.0075) | scale(1.0, 0.96, 1.0) | move(0, -0.012, 0.566) | mat("GoggleFrame", color=(0.05, 0.12, 0.45), roughness=0.3)
+flippers = sphere(0.06) | scale(0.28, 0.6, 1.9) | rot(0, 14, 0) | move(-0.185, 0.0, 0.29) | mirror(x) | mat("PengBlack", color=(0.035, 0.04, 0.05), roughness=0.5)
+feet = box(0.07, 0.115, 0.022) | move(-0.075, -0.07, 0.011) | mirror(x) | mat("BeakOrange", color=(1.0, 0.46, 0.06), roughness=0.4)
+tail = cone(0.07, 0.015, 0.11) | rot(-70, 0, 0) | move(0, 0.17, 0.06) | mat("PengBlack", color=(0.035, 0.04, 0.05), roughness=0.5)

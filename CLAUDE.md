@@ -27,14 +27,14 @@ Cada arquivo traz índice numerado, nome do arquivo, título, descrição/tags d
 - A saída precisa terminar com `Drive ok`. Se aparecer `WARNING`, rode o script com `--sync`; se continuar, avise o usuário.
 - Não copie nem apague arquivos no Drive à mão sem o usuário pedir.
 
-# Padrão Gráfico Empire Cinema 2.5 — Blender 5.2 Fotorrealista + Sculta + Handoff Multi-IA (OBRIGATÓRIO em TODO vídeo)
+# Padrão Gráfico Empire Cinema 2.5 — Blender 5.2 Fotorrealista + Sculta + Handoff Multi-IA (rota Blender; a rota Código está no guia acima)
 
 > **LEITURA OBRIGATÓRIA PARA TODAS AS IAs (Gemini, Claude e GPT — NUNCA começar do zero nem cair de volta para Three.js!):**
 > 1. Leia **`ESTADO-ATUAL-PROJETOS.md`** na raiz da pasta para ver todos os vídeos já feitos/em andamento (`player2_ep1`, `player2_open`, `brian_cinema25_test`, Shorts `001–037`), cenários `.blend`, 19 cameos `cast/viral/`, criaturas/pets (`deer_99nights`, `owl_99nights`, `frost_dragon`), 13+ props Sculta, vozes aprovadas e **Roteiro v4** (`PLAYER-2-ROTEIRO-LEITURA.md`).
 > 2. Siga **`empire-studio/docs/empire-cinema-master-playbook.md`** (Cinema 2.5: Sculta primeiro para props/bosses, `ed.setup_cinema_compositor()` Fog Glow + Glitch, `cc.enable_hair_motion()`, denoiser GPU `OPTIX`, 1 prancha única no QC e economia de 70–80% da cota semanal!).
 > 3. **SOMENTE os personagens são Roblox quadradinhos canônicos; TODO o cenário, iluminação, céu, árvores, vegetação, calçadas, prédios, veículos e animais são REALISTAS (Poly Haven 2K PBR + modelos 3D fotogramétricos + Cycles OptiX / EEVEE Raytracing + AgX - Punchy)!**
 
-- **Engine obrigatório:** `C:\Program Files\Blender Foundation\Blender 5.2\blender.exe` via `empire-studio-blender/scripts/empire_director.py` (`CYCLES` OptiX `24–48 spp` + `OPENIMAGEDENOISE` em `1080×1920` para Shorts; `BLENDER_EEVEE` Raytracing para Historinhas e Vídeos Longos; sempre `AgX - Punchy` + Depth of Field real `f/2.8–f/5.0`). **PROIBIDO** renderizar vídeo novo em Three.js/Remotion (Three.js fica apenas como legado/exportador de `.glb` do elenco; FFmpeg faz montagem final e áudio).
+- **Engine obrigatório:** `C:\Program Files\Blender Foundation\Blender 5.2\blender.exe` via `empire-studio-blender/scripts/empire_director.py` (`CYCLES` OptiX `24–48 spp` + `OPENIMAGEDENOISE` em `1080×1920` para Shorts; `BLENDER_EEVEE` Raytracing para Historinhas e Vídeos Longos; sempre `AgX - Punchy` + Depth of Field real `f/2.8–f/5.0`). Three.js/Remotion é a **rota Código**, igual em elenco e muito mais rápida (Short 1080×1920 em ~2–3 min contra ~36 min no Blender). **Antes de cada vídeo escolha a rota** com `empire-studio/docs/escolher-rota-codigo-ou-blender.md` (regra: Mac e vídeos longos/Historinhas = Código; vidro, líquido, fogo, DOF e natureza realista = Blender; importantes = híbrido) e diga a escolha ao dono em 1 frase. FFmpeg faz montagem final e áudio nas duas.
 - **Elenco 100% canônico intacto:** carregue Brian e o elenco SEMPRE via `canonical_cast.load_canonical_character()` a partir de `empire-studio-blender/cast/glb/*.glb` (exportados de `empire-studio/data/cast.json` com `npx tsx scripts/export_cast_glb.ts`), preservando mãos quadradas clássicas, roupas, boné `ES` e trocando as 26 expressões oficiais de `cast/faces_canonical/` com `set_canonical_face()`. Upgrade automático de shader (SSS na pele + micro-trama/sheen na cor do tecido).
 - **Cenários, texturas e natureza REALISTAS (zero cenário de "blocos Roblox/Lego"):**
   - **HDRIs 360° reais 2K CC0 (Poly Haven)** em `empire-studio-blender/assets/hdris/` (céu com nuvens reais, luz solar física).
@@ -45,6 +45,7 @@ Cada arquivo traz índice numerado, nome do arquivo, título, descrição/tags d
 
 # Roteamento de skills de vídeo
 
+- **Roteador (2026-12-17):** para QUALQUER vídeo, carregue primeiro a skill `empire-video` (em `.claude/skills/`): ela decide formato (`empire-format-historinha`, `empire-format-episode`, remix) e rota de render (`empire-route-studio` = Roblox Studio em tempo real, Código ou Blender) e usa `empire-core` para regras comuns. As skills `empire-studios-*` abaixo continuam valendo como detalhe de remix e de elenco.
 - **Padrão:** se o usuário mandar um clipe ou pedir um vídeo normal sem citar outro estilo, use `empire-studios-funny-remix` (clipe viral + versão Roblox) ou `empire-studios-story-video` (história narrada com o Brian).
 - **Apoio técnico:** `remotion-best-practices` e `motion-design` (timing/easing/Disney; ignorar Creator MCP) podem apoiar nos bastidores sem mudar a identidade da Empire Studios.
 - **`cinetic` (só sob demanda):** nunca ative por padrão nos Shorts Roblox e nunca imponha as regras editoriais do `cinetic` (sem shake/flash/ALL CAPS) sobre eles. Só use quando o usuário pedir explicitamente esse estilo (launch film, UI demo, tipografia cinética, vinheta/trailer editorial) ou aprovar uma sugestão sua.

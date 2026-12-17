@@ -1,0 +1,15 @@
+# Modular Humanoid Combat Robot — Lower Leg & Combat Boot (Pivot at Knee 0,0,0; sole rests at z=-0.42)
+
+shin_frame = cyl(0.045, 0.34, segs=14, at=(0, 0.01, -0.18)) | mat("CarbonJoint", color=(0.09, 0.10, 0.12), metallic=0.55, roughness=0.42)
+shin_greave = loft([
+    (-0.34, [(-0.048, -0.058), (0.048, -0.058), (0.054, 0.005), (0.044, 0.055), (-0.044, 0.055), (-0.054, 0.005)]),
+    (-0.15, [(-0.062, -0.075), (0.062, -0.075), (0.068, 0.005), (0.058, 0.068), (-0.058, 0.068), (-0.068, 0.005)]),
+    (-0.02, [(-0.058, -0.068), (0.058, -0.068), (0.064, 0.005), (0.052, 0.060), (-0.052, 0.060), (-0.064, 0.005)]),
+]) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+
+shin_glow = box(0.024, 0.014, 0.14, at=(0, -0.074, -0.17)) | bevel(all, 0.004, 1) | mat("HoloCyan", color=(0.12, 0.90, 1.00), metallic=0.0, roughness=0.12, emissive=(0.15, 0.92, 1.0))
+
+ankle_joint = cyl(0.044, 0.098, segs=14, at=(0, 0.0, -0.355), rot=(0, 90, 0)) | mat("Titanium", color=(0.45, 0.48, 0.53), metallic=0.88, roughness=0.24)
+boot_upper = box(0.115, 0.215, 0.055, at=(0, -0.042, -0.382)) | bevel(all, 0.014, 1) | mat("CeramicWhite", color=(0.91, 0.92, 0.94), metallic=0.14, roughness=0.22)
+boot_sole = box(0.124, 0.232, 0.026, at=(0, -0.044, -0.407)) | bevel(all, 0.006, 1) | mat("CarbonDark", color=(0.10, 0.11, 0.13), metallic=0.35, roughness=0.55)
+boot_toe = box(0.105, 0.065, 0.042, at=(0, -0.125, -0.392)) | bevel(all, 0.012, 1) | mat("CarbonDark", color=(0.14, 0.16, 0.19), metallic=0.45, roughness=0.36)

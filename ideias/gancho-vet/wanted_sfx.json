@@ -1,0 +1,8 @@
+[
+ {"name":"vet_metal_scrape_sparks","query":"metal scraping on asphalt sparks","kind":"loop","min":2,"max":30},
+ {"name":"vet_car_door_rip","query":"car door metal tear crash","kind":"oneshot","min":0.5,"max":6},
+ {"name":"vet_ding_sparkle","query":"sparkle ding chime","kind":"oneshot","min":0.3,"max":4},
+ {"name":"vet_dog_whimper","query":"small dog whimper","kind":"oneshot","min":0.5,"max":6},
+ {"name":"vet_car_engine_idle","query":"car engine idle interior","kind":"loop","min":4,"max":60},
+ {"name":"vet_street_traffic","query":"city street traffic ambience","kind":"loop","min":8,"max":90}
+]

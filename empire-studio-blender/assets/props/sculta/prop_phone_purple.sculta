@@ -1,0 +1,6 @@
+# Purple glossy smartphone, screen facing -Y (glowing white-blue), Z up, ~0.15 x 0.075 m. Brian hides it in the foam (hair-wash remix).
+body = box(0.076, 0.010, 0.152, at=(0, 0, 0.076)) | bevel(all, 0.0045, 1) | mat("PhonePurpleCase", color=(0.30, 0.06, 0.62), metallic=0.25, roughness=0.18)
+screen = box(0.068, 0.002, 0.142, at=(0, -0.0052, 0.076)) | mat("PhoneScreenGlow", color=(0.62, 0.80, 1.0), metallic=0.0, roughness=0.10)
+cam_bump = box(0.026, 0.004, 0.030, at=(0.018, 0.0068, 0.134)) | bevel(all, 0.003, 1) | mat("PhoneCamIsland", color=(0.07, 0.07, 0.09), metallic=0.65, roughness=0.22)
+lens1 = cyl(0.0055, 0.003, segs=14, axis=y, at=(0.014, 0.0095, 0.139)) | mat("GlassLens", color=(0.04, 0.12, 0.22), metallic=0.1, roughness=0.06)
+lens2 = cyl(0.0055, 0.003, segs=14, axis=y, at=(0.014, 0.0095, 0.128)) | mat("GlassLens", color=(0.04, 0.12, 0.22), metallic=0.1, roughness=0.06)

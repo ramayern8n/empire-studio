@@ -1,0 +1,18 @@
+# Detachable rear-right door of the red hatchback (Vet Escape). Z-up, meters.
+# ORIGIN = bottom of the hinge edge (front edge of the door). Outer skin faces +X, door extends toward +Y (rear), interior side is -X.
+# Place in the car at (0.82, 0.075, 0). Rotate about Z at the origin to swing it open; the dog surfs on the outer skin when it lies flat.
+
+skin = box(0.060, 0.95, 0.46) | bevel(all, 0.012, 2) | move(0.030, 0.475, 0.680) | mat("CarRed", color=(0.86, 0.03, 0.05), metallic=0.45, roughness=0.26)
+crease = box(0.014, 0.88, 0.03) | bevel(all, 0.004, 1) | move(0.066, 0.475, 0.78) | mat("CarRedDark", color=(0.62, 0.02, 0.04), metallic=0.45, roughness=0.3)
+frame_top = box(0.055, 0.95, 0.045) | bevel(all, 0.01, 2) | move(0.028, 0.475, 1.375) | mat("CarRed", color=(0.86, 0.03, 0.05), metallic=0.45, roughness=0.26)
+frame_front = box(0.055, 0.05, 0.50) | bevel(all, 0.01, 2) | move(0.028, 0.025, 1.14) | mat("CarRed", color=(0.86, 0.03, 0.05), metallic=0.45, roughness=0.26)
+frame_rear = box(0.055, 0.06, 0.50) | bevel(all, 0.01, 2) | move(0.028, 0.92, 1.14) | mat("CarRed", color=(0.86, 0.03, 0.05), metallic=0.45, roughness=0.26)
+glass = box(0.012, 0.83, 0.43) | move(0.026, 0.47, 1.145) | mat("CarGlass", color=(0.60, 0.80, 0.90), roughness=0.05, alpha=0.30, double_sided=true)
+
+# Interior card (black) + pocket where the Adopt Me pet potion sits
+card = box(0.030, 0.92, 0.42) | bevel(all, 0.008, 1) | move(-0.025, 0.475, 0.680) | mat("CarBlack", color=(0.04, 0.04, 0.05), roughness=0.55)
+card_red = box(0.020, 0.50, 0.10) | bevel(all, 0.006, 1) | move(-0.045, 0.40, 0.75) | mat("CarRedSeat", color=(0.70, 0.04, 0.06), roughness=0.7)
+pocket = box(0.070, 0.30, 0.20) | bevel(all, 0.012, 2) | move(-0.075, 0.62, 0.56) | mat("CarBlack", color=(0.03, 0.03, 0.04), roughness=0.55)
+handle_out = box(0.030, 0.17, 0.035) | bevel(all, 0.008, 2) | move(0.075, 0.76, 0.88) | mat("CarChrome", color=(0.85, 0.85, 0.9), metallic=0.9, roughness=0.2)
+handle_in = box(0.040, 0.14, 0.030) | bevel(all, 0.008, 2) | move(-0.060, 0.78, 0.84) | mat("CarChrome", color=(0.85, 0.85, 0.9), metallic=0.9, roughness=0.2)
+lock = cyl(0.008, 0.05, segs=12, axis=z) | move(-0.04, 0.88, 0.94) | mat("CarChrome", color=(0.85, 0.85, 0.9), metallic=0.9, roughness=0.2)

@@ -1,0 +1,8 @@
+# Glossy bath rubber duck (Facing -Y, Z-up, ~0.16 m long). Hero prop of the bath-flood gag.
+
+body = sphere(0.07) | scale(0.95, 1.18, 0.82) | move(0, 0.01, 0.06) | mat("DuckYellow", color=(1.0, 0.68, 0.0), roughness=0.16)
+tail = sphere(0.032) | scale(0.8, 1.2, 1.2) | rot(-30, 0, 0) | move(0, 0.085, 0.10) | mat("DuckYellow", color=(1.0, 0.68, 0.0), roughness=0.16)
+head = sphere(0.048) | move(0, -0.045, 0.135) | mat("DuckYellow", color=(1.0, 0.68, 0.0), roughness=0.16)
+beak = sphere(0.022) | scale(1.5, 1.35, 0.6) | move(0, -0.092, 0.125) | mat("DuckBeak", color=(1.0, 0.40, 0.04), roughness=0.3)
+eyes = sphere(0.0105) | move(-0.028, -0.078, 0.148) | mirror(x) | mat("DuckEye", color=(0.01, 0.01, 0.01), roughness=0.05)
+wings = sphere(0.032) | scale(0.4, 1.1, 0.8) | move(-0.066, 0.0, 0.065) | mirror(x) | mat("DuckYellow", color=(1.0, 0.64, 0.0), roughness=0.16)

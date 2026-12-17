@@ -1,0 +1,1465 @@
+﻿00:03.562  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+10:19:31 | INFO: Data are loaded, start creating Blender stuff
+10:19:31 | INFO: Blender create Mesh node 0
+10:19:31 | INFO: Blender create Mesh node 1
+10:19:31 | INFO: Blender create Mesh node 2
+10:19:31 | INFO: Blender create Mesh node 3
+10:19:31 | INFO: Blender create Mesh node 4
+10:19:31 | INFO: Blender create Mesh node 5
+10:19:31 | INFO: Blender create Mesh node 6
+10:19:31 | INFO: Blender create Mesh node 7
+10:19:31 | INFO: Blender create Mesh node 8
+10:19:31 | INFO: Blender create Mesh node 9
+10:19:31 | INFO: Blender create Mesh node 10
+10:19:31 | INFO: Blender create Mesh node 11
+10:19:31 | INFO: Blender create Mesh node 12
+10:19:31 | INFO: Blender create Mesh node 13
+10:19:31 | INFO: Blender create Mesh node 14
+10:19:31 | INFO: Blender create Mesh node 15
+10:19:31 | INFO: Blender create Mesh node 16
+10:19:31 | INFO: Blender create Mesh node 17
+10:19:31 | INFO: Blender create Mesh node 18
+10:19:31 | INFO: Blender create Mesh node 19
+10:19:31 | INFO: Blender create Mesh node 20
+10:19:31 | INFO: Blender create Mesh node 21
+10:19:31 | INFO: Blender create Mesh node 22
+10:19:31 | INFO: Blender create Mesh node 23
+10:19:31 | INFO: Blender create Mesh node 24
+10:19:31 | INFO: Blender create Mesh node 25
+10:19:31 | INFO: Blender create Mesh node 26
+10:19:31 | INFO: Blender create Mesh node 27
+10:19:31 | INFO: Blender create Mesh node 28
+10:19:31 | INFO: Blender create Mesh node 29
+10:19:31 | INFO: Blender create Mesh node 30
+10:19:31 | INFO: Blender create Mesh node 31
+10:19:31 | INFO: Blender create Mesh node 32
+10:19:31 | INFO: Blender create Mesh node 33
+10:19:31 | INFO: Blender create Mesh node 34
+10:19:31 | INFO: Blender create Mesh node 35
+10:19:31 | INFO: Blender create Mesh node 36
+10:19:31 | INFO: Blender create Mesh node 37
+10:19:31 | INFO: Blender create Mesh node 38
+10:19:31 | INFO: Blender create Mesh node 39
+10:19:31 | INFO: Blender create Mesh node 40
+10:19:31 | INFO: Blender create Mesh node 41
+10:19:31 | INFO: Blender create Mesh node 42
+10:19:31 | INFO: Blender create Mesh node 43
+10:19:31 | INFO: Blender create Mesh node 44
+10:19:31 | INFO: Blender create Mesh node 45
+10:19:31 | INFO: Blender create Mesh node 46
+10:19:31 | INFO: Blender create Mesh node 47
+10:19:31 | INFO: Blender create Mesh node 48
+10:19:31 | INFO: Blender create Mesh node 49
+10:19:31 | INFO: Blender create Mesh node 50
+10:19:31 | INFO: Blender create Mesh node 51
+10:19:31 | INFO: Blender create Mesh node 52
+10:19:31 | INFO: Blender create Mesh node 53
+10:19:31 | INFO: Blender create Mesh node 54
+10:19:31 | INFO: Blender create Mesh node 55
+10:19:31 | INFO: Blender create Mesh node 56
+10:19:31 | INFO: Blender create Mesh node 57
+10:19:31 | INFO: Blender create Mesh node 58
+10:19:31 | INFO: Blender create Mesh node 59
+10:19:31 | INFO: Blender create Mesh node 60
+10:19:31 | INFO: Blender create Mesh node 61
+10:19:31 | INFO: Blender create Mesh node 62
+10:19:31 | INFO: Blender create Mesh node 63
+10:19:31 | INFO: Blender create Mesh node 64
+10:19:31 | INFO: Blender create Mesh node 65
+10:19:31 | INFO: Blender create Mesh node 66
+10:19:31 | INFO: Blender create Mesh node 67
+10:19:31 | INFO: Blender create Mesh node 68
+10:19:31 | INFO: Blender create Mesh node 69
+10:19:31 | INFO: Blender create Mesh node 70
+10:19:31 | INFO: Blender create Mesh node 71
+10:19:31 | INFO: Blender create Mesh node 72
+10:19:31 | INFO: Blender create Mesh node 73
+10:19:31 | INFO: Blender create Mesh node 74
+10:19:31 | INFO: Blender create Mesh node 75
+10:19:31 | INFO: Blender create Mesh node 76
+10:19:31 | INFO: Blender create Mesh node 77
+10:19:32 | INFO: Blender create Mesh node 78
+10:19:32 | INFO: Blender create Mesh node 79
+10:19:32 | INFO: Blender create Mesh node 80
+10:19:32 | INFO: Blender create Mesh node 81
+10:19:32 | INFO: Blender create Mesh node 82
+10:19:32 | INFO: Blender create Mesh node 83
+10:19:32 | INFO: Blender create Mesh node 84
+10:19:32 | INFO: Blender create Mesh node 85
+10:19:32 | INFO: Blender create Mesh node 86
+10:19:32 | INFO: Blender create Mesh node 87
+10:19:32 | INFO: Blender create Mesh node 88
+10:19:32 | INFO: Blender create Mesh node 89
+10:19:32 | INFO: Blender create Mesh node 90
+10:19:32 | INFO: Blender create Mesh node 91
+10:19:32 | INFO: Blender create Mesh node 92
+10:19:32 | INFO: Blender create Mesh node 93
+10:19:32 | INFO: Blender create Mesh node 94
+10:19:32 | INFO: Blender create Mesh node 95
+10:19:32 | INFO: Blender create Mesh node 96
+10:19:32 | INFO: Blender create Mesh node 97
+10:19:32 | INFO: Blender create Mesh node 98
+10:19:32 | INFO: Blender create Mesh node 99
+10:19:32 | INFO: Blender create Mesh node 100
+10:19:32 | INFO: Blender create Mesh node 101
+10:19:32 | INFO: Blender create Mesh node 102
+10:19:32 | INFO: Blender create Mesh node 103
+10:19:32 | INFO: Blender create Mesh node 104
+10:19:32 | INFO: Blender create Mesh node 105
+10:19:32 | INFO: Blender create Mesh node 106
+10:19:32 | INFO: Blender create Mesh node 107
+10:19:32 | INFO: Blender create Mesh node 108
+10:19:32 | INFO: Blender create Mesh node 109
+10:19:32 | INFO: Blender create Mesh node 110
+10:19:32 | INFO: Blender create Mesh node 111
+10:19:32 | INFO: Blender create Mesh node 112
+10:19:32 | INFO: Blender create Mesh node 113
+10:19:32 | INFO: Blender create Mesh node 114
+10:19:32 | INFO: Blender create Mesh node 115
+10:19:32 | INFO: Blender create Mesh node 116
+10:19:32 | INFO: Blender create Mesh node 117
+10:19:32 | INFO: Blender create Mesh node 118
+10:19:32 | INFO: Blender create Mesh node 119
+10:19:32 | INFO: Blender create Mesh node 120
+10:19:32 | INFO: Blender create Mesh node 121
+10:19:32 | INFO: Blender create Mesh node 122
+10:19:32 | INFO: Blender create Mesh node 123
+10:19:32 | INFO: Blender create Mesh node 124
+10:19:32 | INFO: Blender create Mesh node 125
+10:19:32 | INFO: Blender create Mesh node 126
+10:19:32 | INFO: Blender create Mesh node 127
+10:19:32 | INFO: Blender create Mesh node 128
+10:19:32 | INFO: Blender create Mesh node 129
+10:19:32 | INFO: Blender create Mesh node 130
+10:19:32 | INFO: Blender create Mesh node 131
+10:19:32 | INFO: Blender create Mesh node 132
+10:19:32 | INFO: Blender create Mesh node 133
+10:19:32 | INFO: Blender create Mesh node 134
+10:19:32 | INFO: Blender create Mesh node 135
+10:19:32 | INFO: Blender create Mesh node 136
+10:19:32 | INFO: glTF import finished in 0.83s
+10:19:33 | INFO: Data are loaded, start creating Blender stuff
+10:19:33 | INFO: Blender create Mesh node beak
+10:19:33 | INFO: Blender create Mesh node body
+10:19:33 | INFO: Blender create Mesh node eyes
+10:19:33 | INFO: Blender create Mesh node wings
+10:19:33 | INFO: glTF import finished in 0.04s
+10:19:33 | INFO: Data are loaded, start creating Blender stuff
+10:19:33 | INFO: Blender create Mesh node bow
+10:19:33 | INFO: Blender create Mesh node floor
+10:19:33 | INFO: Blender create Mesh node stripe
+10:19:33 | INFO: Blender create Mesh node thwart1
+10:19:33 | INFO: Blender create Mesh node tube
+10:19:33 | INFO: Blender create Mesh node valve
+10:19:33 | INFO: glTF import finished in 0.04s
+10:19:33 | INFO: Data are loaded, start creating Blender stuff
+10:19:33 | INFO: Blender create Mesh node beak
+10:19:33 | INFO: Blender create Mesh node belly
+10:19:33 | INFO: Blender create Mesh node body
+10:19:33 | INFO: Blender create Mesh node bridge
+10:19:33 | INFO: Blender create Mesh node eyering
+10:19:33 | INFO: Blender create Mesh node feet
+10:19:33 | INFO: Blender create Mesh node flippers
+10:19:33 | INFO: Blender create Mesh node gogglelens
+10:19:33 | INFO: Blender create Mesh node gogglering
+10:19:33 | INFO: Blender create Mesh node pupil
+10:19:33 | INFO: Blender create Mesh node spark
+10:19:33 | INFO: Blender create Mesh node strap
+10:19:33 | INFO: Blender create Mesh node tail
+10:19:33 | INFO: glTF import finished in 0.08s
+10:19:33 | INFO: Data are loaded, start creating Blender stuff
+10:19:33 | INFO: Blender create Mesh node beak
+10:19:33 | INFO: Blender create Mesh node belly
+10:19:33 | INFO: Blender create Mesh node body
+10:19:33 | INFO: Blender create Mesh node bridge
+10:19:33 | INFO: Blender create Mesh node eyering
+10:19:33 | INFO: Blender create Mesh node feet
+10:19:33 | INFO: Blender create Mesh node flippers
+10:19:33 | INFO: Blender create Mesh node gogglelens
+10:19:33 | INFO: Blender create Mesh node gogglering
+10:19:33 | INFO: Blender create Mesh node pupil
+10:19:33 | INFO: Blender create Mesh node spark
+10:19:33 | INFO: Blender create Mesh node strap
+10:19:33 | INFO: Blender create Mesh node tail
+10:19:33 | INFO: glTF import finished in 0.08s
+10:19:33 | INFO: Data are loaded, start creating Blender stuff
+10:19:33 | INFO: Blender create Mesh node beak
+10:19:33 | INFO: Blender create Mesh node belly
+10:19:33 | INFO: Blender create Mesh node body
+10:19:33 | INFO: Blender create Mesh node bridge
+10:19:33 | INFO: Blender create Mesh node eyering
+10:19:33 | INFO: Blender create Mesh node feet
+10:19:33 | INFO: Blender create Mesh node flippers
+10:19:33 | INFO: Blender create Mesh node gogglelens
+10:19:33 | INFO: Blender create Mesh node gogglering
+10:19:33 | INFO: Blender create Mesh node pupil
+10:19:33 | INFO: Blender create Mesh node spark
+10:19:33 | INFO: Blender create Mesh node strap
+10:19:33 | INFO: Blender create Mesh node tail
+10:19:33 | INFO: glTF import finished in 0.08s
+10:19:33 | INFO: Data are loaded, start creating Blender stuff
+10:19:33 | INFO: Blender create Mesh node blade
+10:19:33 | INFO: Blender create Mesh node grip
+10:19:33 | INFO: Blender create Mesh node shaft
+10:19:33 | INFO: glTF import finished in 0.04s
+powershell : C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:105: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+No linha:1 caractere:749
++ ... lyContinue; powershell -NoProfile -ExecutionPolicy Bypass -File .\ren ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Admini... in Blender 6.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:135: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:158: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:169: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:238: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:274: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:594: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not mat or not mat.use_nodes:
+00:19.046  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_001.png'
+[render] 1/80 -> frame_001.png
+00:25.578  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_002.png'
+[render] 2/80 -> frame_002.png
+00:32.156  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_003.png'
+[render] 3/80 -> frame_003.png
+00:39.421  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_004.png'
+[render] 4/80 -> frame_004.png
+00:46.234  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_005.png'
+[render] 5/80 -> frame_005.png
+00:53.250  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_006.png'
+[render] 6/80 -> frame_006.png
+00:59.671  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_007.png'
+[render] 7/80 -> frame_007.png
+01:06.468  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_008.png'
+[render] 8/80 -> frame_008.png
+01:13.031  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_009.png'
+[render] 9/80 -> frame_009.png
+01:19.406  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_010.png'
+[render] 10/80 -> frame_010.png
+01:25.859  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_011.png'
+[render] 11/80 -> frame_011.png
+01:32.328  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_012.png'
+[render] 12/80 -> frame_012.png
+01:38.765  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_013.png'
+[render] 13/80 -> frame_013.png
+01:45.250  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_014.png'
+[render] 14/80 -> frame_014.png
+01:51.921  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_015.png'
+[render] 15/80 -> frame_015.png
+01:58.734  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_016.png'
+[render] 16/80 -> frame_016.png
+02:05.546  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_017.png'
+[render] 17/80 -> frame_017.png
+02:12.375  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_018.png'
+[render] 18/80 -> frame_018.png
+02:19.078  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_019.png'
+[render] 19/80 -> frame_019.png
+02:25.734  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_020.png'
+[render] 20/80 -> frame_020.png
+02:31.812  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_021.png'
+[render] 21/80 -> frame_021.png
+02:37.859  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_022.png'
+[render] 22/80 -> frame_022.png
+02:44.312  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_023.png'
+[render] 23/80 -> frame_023.png
+02:50.890  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_024.png'
+[render] 24/80 -> frame_024.png
+02:57.984  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_025.png'
+[render] 25/80 -> frame_025.png
+03:04.578  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_026.png'
+[render] 26/80 -> frame_026.png
+03:11.000  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_027.png'
+[render] 27/80 -> frame_027.png
+03:17.406  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_028.png'
+[render] 28/80 -> frame_028.png
+03:23.828  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_029.png'
+[render] 29/80 -> frame_029.png
+03:30.593  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_030.png'
+[render] 30/80 -> frame_030.png
+03:37.390  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_031.png'
+[render] 31/80 -> frame_031.png
+03:44.031  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_032.png'
+[render] 32/80 -> frame_032.png
+03:50.875  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_033.png'
+[render] 33/80 -> frame_033.png
+03:58.109  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_034.png'
+[render] 34/80 -> frame_034.png
+04:04.765  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_035.png'
+[render] 35/80 -> frame_035.png
+04:11.375  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_036.png'
+[render] 36/80 -> frame_036.png
+04:17.890  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_037.png'
+[render] 37/80 -> frame_037.png
+04:25.500  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_038.png'
+[render] 38/80 -> frame_038.png
+04:32.703  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_039.png'
+[render] 39/80 -> frame_039.png
+04:41.031  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_040.png'
+[render] 40/80 -> frame_040.png
+04:48.312  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_041.png'
+[render] 41/80 -> frame_041.png
+04:55.218  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_042.png'
+[render] 42/80 -> frame_042.png
+05:02.531  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_043.png'
+[render] 43/80 -> frame_043.png
+05:09.921  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_044.png'
+[render] 44/80 -> frame_044.png
+05:16.609  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_045.png'
+[render] 45/80 -> frame_045.png
+05:24.562  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_046.png'
+[render] 46/80 -> frame_046.png
+05:34.078  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_047.png'
+[render] 47/80 -> frame_047.png
+05:44.656  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_048.png'
+[render] 48/80 -> frame_048.png
+05:56.375  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_049.png'
+[render] 49/80 -> frame_049.png
+06:08.000  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_050.png'
+[render] 50/80 -> frame_050.png
+06:22.015  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_051.png'
+[render] 51/80 -> frame_051.png
+06:30.750  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_052.png'
+[render] 52/80 -> frame_052.png
+06:38.109  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_053.png'
+[render] 53/80 -> frame_053.png
+06:46.578  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_054.png'
+[render] 54/80 -> frame_054.png
+06:54.843  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_055.png'
+[render] 55/80 -> frame_055.png
+07:03.671  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_056.png'
+[render] 56/80 -> frame_056.png
+07:11.937  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_057.png'
+[render] 57/80 -> frame_057.png
+07:21.671  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_058.png'
+[render] 58/80 -> frame_058.png
+07:34.000  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_059.png'
+[render] 59/80 -> frame_059.png
+07:46.125  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_060.png'
+[render] 60/80 -> frame_060.png
+08:08.937  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_061.png'
+[render] 61/80 -> frame_061.png
+08:18.703  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_062.png'
+[render] 62/80 -> frame_062.png
+08:28.328  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_063.png'
+[render] 63/80 -> frame_063.png
+08:36.843  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_064.png'
+[render] 64/80 -> frame_064.png
+08:46.000  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_065.png'
+[render] 65/80 -> frame_065.png
+08:55.218  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_066.png'
+[render] 66/80 -> frame_066.png
+09:06.609  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_067.png'
+[render] 67/80 -> frame_067.png
+09:20.046  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_068.png'
+[render] 68/80 -> frame_068.png
+09:33.187  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_069.png'
+[render] 69/80 -> frame_069.png
+09:44.765  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_070.png'
+[render] 70/80 -> frame_070.png
+10:03.812  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_071.png'
+[render] 71/80 -> frame_071.png
+10:20.468  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_072.png'
+[render] 72/80 -> frame_072.png
+10:36.687  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_073.png'
+[render] 73/80 -> frame_073.png
+10:47.281  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_074.png'
+[render] 74/80 -> frame_074.png
+10:57.812  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_075.png'
+[render] 75/80 -> frame_075.png
+11:15.453  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_076.png'
+[render] 76/80 -> frame_076.png
+11:27.687  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_077.png'
+[render] 77/80 -> frame_077.png
+11:36.593  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_078.png'
+[render] 78/80 -> frame_078.png
+11:45.453  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_079.png'
+[render] 79/80 -> frame_079.png
+11:54.156  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_080.png'
+[render] 80/80 -> frame_080.png
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
+00:02.937  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+10:31:25 | INFO: Data are loaded, start creating Blender stuff
+10:31:25 | INFO: Blender create Mesh node 0
+10:31:25 | INFO: Blender create Mesh node 1
+10:31:25 | INFO: Blender create Mesh node 2
+10:31:25 | INFO: Blender create Mesh node 3
+10:31:25 | INFO: Blender create Mesh node 4
+10:31:25 | INFO: Blender create Mesh node 5
+10:31:25 | INFO: Blender create Mesh node 6
+10:31:25 | INFO: Blender create Mesh node 7
+10:31:25 | INFO: Blender create Mesh node 8
+10:31:25 | INFO: Blender create Mesh node 9
+10:31:25 | INFO: Blender create Mesh node 10
+10:31:25 | INFO: Blender create Mesh node 11
+10:31:25 | INFO: Blender create Mesh node 12
+10:31:25 | INFO: Blender create Mesh node 13
+10:31:25 | INFO: Blender create Mesh node 14
+10:31:25 | INFO: Blender create Mesh node 15
+10:31:25 | INFO: Blender create Mesh node 16
+10:31:25 | INFO: Blender create Mesh node 17
+10:31:25 | INFO: Blender create Mesh node 18
+10:31:25 | INFO: Blender create Mesh node 19
+10:31:25 | INFO: Blender create Mesh node 20
+10:31:25 | INFO: Blender create Mesh node 21
+10:31:25 | INFO: Blender create Mesh node 22
+10:31:25 | INFO: Blender create Mesh node 23
+10:31:26 | INFO: Blender create Mesh node 24
+10:31:26 | INFO: Blender create Mesh node 25
+10:31:26 | INFO: Blender create Mesh node 26
+10:31:26 | INFO: Blender create Mesh node 27
+10:31:26 | INFO: Blender create Mesh node 28
+10:31:26 | INFO: Blender create Mesh node 29
+10:31:26 | INFO: Blender create Mesh node 30
+10:31:26 | INFO: Blender create Mesh node 31
+10:31:26 | INFO: Blender create Mesh node 32
+10:31:26 | INFO: Blender create Mesh node 33
+10:31:26 | INFO: Blender create Mesh node 34
+10:31:26 | INFO: Blender create Mesh node 35
+10:31:26 | INFO: Blender create Mesh node 36
+10:31:26 | INFO: Blender create Mesh node 37
+10:31:26 | INFO: Blender create Mesh node 38
+10:31:26 | INFO: Blender create Mesh node 39
+10:31:26 | INFO: Blender create Mesh node 40
+10:31:26 | INFO: Blender create Mesh node 41
+10:31:26 | INFO: Blender create Mesh node 42
+10:31:26 | INFO: Blender create Mesh node 43
+10:31:26 | INFO: Blender create Mesh node 44
+10:31:26 | INFO: Blender create Mesh node 45
+10:31:26 | INFO: Blender create Mesh node 46
+10:31:26 | INFO: Blender create Mesh node 47
+10:31:26 | INFO: Blender create Mesh node 48
+10:31:26 | INFO: Blender create Mesh node 49
+10:31:26 | INFO: Blender create Mesh node 50
+10:31:26 | INFO: Blender create Mesh node 51
+10:31:26 | INFO: Blender create Mesh node 52
+10:31:26 | INFO: Blender create Mesh node 53
+10:31:26 | INFO: Blender create Mesh node 54
+10:31:26 | INFO: Blender create Mesh node 55
+10:31:26 | INFO: Blender create Mesh node 56
+10:31:26 | INFO: Blender create Mesh node 57
+10:31:26 | INFO: Blender create Mesh node 58
+10:31:26 | INFO: Blender create Mesh node 59
+10:31:26 | INFO: Blender create Mesh node 60
+10:31:26 | INFO: Blender create Mesh node 61
+10:31:26 | INFO: Blender create Mesh node 62
+10:31:26 | INFO: Blender create Mesh node 63
+10:31:26 | INFO: Blender create Mesh node 64
+10:31:26 | INFO: Blender create Mesh node 65
+10:31:26 | INFO: Blender create Mesh node 66
+10:31:26 | INFO: Blender create Mesh node 67
+10:31:26 | INFO: Blender create Mesh node 68
+10:31:26 | INFO: Blender create Mesh node 69
+10:31:26 | INFO: Blender create Mesh node 70
+10:31:26 | INFO: Blender create Mesh node 71
+10:31:26 | INFO: Blender create Mesh node 72
+10:31:26 | INFO: Blender create Mesh node 73
+10:31:26 | INFO: Blender create Mesh node 74
+10:31:26 | INFO: Blender create Mesh node 75
+10:31:26 | INFO: Blender create Mesh node 76
+10:31:26 | INFO: Blender create Mesh node 77
+10:31:26 | INFO: Blender create Mesh node 78
+10:31:26 | INFO: Blender create Mesh node 79
+10:31:26 | INFO: Blender create Mesh node 80
+10:31:26 | INFO: Blender create Mesh node 81
+10:31:26 | INFO: Blender create Mesh node 82
+10:31:26 | INFO: Blender create Mesh node 83
+10:31:26 | INFO: Blender create Mesh node 84
+10:31:26 | INFO: Blender create Mesh node 85
+10:31:26 | INFO: Blender create Mesh node 86
+10:31:26 | INFO: Blender create Mesh node 87
+10:31:26 | INFO: Blender create Mesh node 88
+10:31:26 | INFO: Blender create Mesh node 89
+10:31:26 | INFO: Blender create Mesh node 90
+10:31:26 | INFO: Blender create Mesh node 91
+10:31:26 | INFO: Blender create Mesh node 92
+10:31:26 | INFO: Blender create Mesh node 93
+10:31:26 | INFO: Blender create Mesh node 94
+10:31:26 | INFO: Blender create Mesh node 95
+10:31:26 | INFO: Blender create Mesh node 96
+10:31:26 | INFO: Blender create Mesh node 97
+10:31:26 | INFO: Blender create Mesh node 98
+10:31:26 | INFO: Blender create Mesh node 99
+10:31:26 | INFO: Blender create Mesh node 100
+10:31:26 | INFO: Blender create Mesh node 101
+10:31:26 | INFO: Blender create Mesh node 102
+10:31:26 | INFO: Blender create Mesh node 103
+10:31:26 | INFO: Blender create Mesh node 104
+10:31:26 | INFO: Blender create Mesh node 105
+10:31:26 | INFO: Blender create Mesh node 106
+10:31:26 | INFO: Blender create Mesh node 107
+10:31:26 | INFO: Blender create Mesh node 108
+10:31:26 | INFO: Blender create Mesh node 109
+10:31:26 | INFO: Blender create Mesh node 110
+10:31:26 | INFO: Blender create Mesh node 111
+10:31:26 | INFO: Blender create Mesh node 112
+10:31:26 | INFO: Blender create Mesh node 113
+10:31:26 | INFO: Blender create Mesh node 114
+10:31:26 | INFO: Blender create Mesh node 115
+10:31:26 | INFO: Blender create Mesh node 116
+10:31:26 | INFO: Blender create Mesh node 117
+10:31:26 | INFO: Blender create Mesh node 118
+10:31:26 | INFO: Blender create Mesh node 119
+10:31:26 | INFO: Blender create Mesh node 120
+10:31:26 | INFO: Blender create Mesh node 121
+10:31:26 | INFO: Blender create Mesh node 122
+10:31:26 | INFO: Blender create Mesh node 123
+10:31:26 | INFO: Blender create Mesh node 124
+10:31:26 | INFO: Blender create Mesh node 125
+10:31:26 | INFO: Blender create Mesh node 126
+10:31:26 | INFO: Blender create Mesh node 127
+10:31:26 | INFO: Blender create Mesh node 128
+10:31:26 | INFO: Blender create Mesh node 129
+10:31:26 | INFO: Blender create Mesh node 130
+10:31:26 | INFO: Blender create Mesh node 131
+10:31:26 | INFO: Blender create Mesh node 132
+10:31:26 | INFO: Blender create Mesh node 133
+10:31:26 | INFO: Blender create Mesh node 134
+10:31:26 | INFO: Blender create Mesh node 135
+10:31:26 | INFO: Blender create Mesh node 136
+10:31:26 | INFO: glTF import finished in 0.76s
+10:31:27 | INFO: Data are loaded, start creating Blender stuff
+10:31:27 | INFO: Blender create Mesh node beak
+10:31:27 | INFO: Blender create Mesh node body
+10:31:27 | INFO: Blender create Mesh node eyes
+10:31:27 | INFO: Blender create Mesh node wings
+10:31:27 | INFO: glTF import finished in 0.04s
+10:31:27 | INFO: Data are loaded, start creating Blender stuff
+10:31:27 | INFO: Blender create Mesh node bow
+10:31:27 | INFO: Blender create Mesh node floor
+10:31:27 | INFO: Blender create Mesh node stripe
+10:31:27 | INFO: Blender create Mesh node thwart1
+10:31:27 | INFO: Blender create Mesh node tube
+10:31:27 | INFO: Blender create Mesh node valve
+10:31:27 | INFO: glTF import finished in 0.03s
+10:31:27 | INFO: Data are loaded, start creating Blender stuff
+10:31:27 | INFO: Blender create Mesh node beak
+10:31:27 | INFO: Blender create Mesh node belly
+10:31:27 | INFO: Blender create Mesh node body
+10:31:27 | INFO: Blender create Mesh node bridge
+10:31:27 | INFO: Blender create Mesh node eyering
+10:31:27 | INFO: Blender create Mesh node feet
+10:31:27 | INFO: Blender create Mesh node flippers
+10:31:27 | INFO: Blender create Mesh node gogglelens
+10:31:27 | INFO: Blender create Mesh node gogglering
+10:31:27 | INFO: Blender create Mesh node pupil
+10:31:27 | INFO: Blender create Mesh node spark
+10:31:27 | INFO: Blender create Mesh node strap
+10:31:27 | INFO: Blender create Mesh node tail
+10:31:27 | INFO: glTF import finished in 0.07s
+10:31:27 | INFO: Data are loaded, start creating Blender stuff
+10:31:27 | INFO: Blender create Mesh node beak
+10:31:27 | INFO: Blender create Mesh node belly
+10:31:27 | INFO: Blender create Mesh node body
+10:31:27 | INFO: Blender create Mesh node bridge
+10:31:27 | INFO: Blender create Mesh node eyering
+10:31:27 | INFO: Blender create Mesh node feet
+10:31:27 | INFO: Blender create Mesh node flippers
+10:31:27 | INFO: Blender create Mesh node gogglelens
+10:31:27 | INFO: Blender create Mesh node gogglering
+10:31:27 | INFO: Blender create Mesh node pupil
+10:31:27 | INFO: Blender create Mesh node spark
+10:31:27 | INFO: Blender create Mesh node strap
+10:31:27 | INFO: Blender create Mesh node tail
+10:31:27 | INFO: glTF import finished in 0.07s
+10:31:27 | INFO: Data are loaded, start creating Blender stuff
+10:31:27 | INFO: Blender create Mesh node beak
+10:31:27 | INFO: Blender create Mesh node belly
+10:31:27 | INFO: Blender create Mesh node body
+10:31:27 | INFO: Blender create Mesh node bridge
+10:31:27 | INFO: Blender create Mesh node eyering
+10:31:27 | INFO: Blender create Mesh node feet
+10:31:27 | INFO: Blender create Mesh node flippers
+10:31:27 | INFO: Blender create Mesh node gogglelens
+10:31:27 | INFO: Blender create Mesh node gogglering
+10:31:27 | INFO: Blender create Mesh node pupil
+10:31:27 | INFO: Blender create Mesh node spark
+10:31:27 | INFO: Blender create Mesh node strap
+10:31:27 | INFO: Blender create Mesh node tail
+10:31:27 | INFO: glTF import finished in 0.07s
+10:31:27 | INFO: Data are loaded, start creating Blender stuff
+10:31:27 | INFO: Blender create Mesh node blade
+10:31:27 | INFO: Blender create Mesh node grip
+10:31:27 | INFO: Blender create Mesh node shaft
+10:31:27 | INFO: glTF import finished in 0.03s
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:105: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:135: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:158: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:169: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:238: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:274: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:594: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not mat or not mat.use_nodes:
+00:19.140  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_081.png'
+[render] 1/80 -> frame_081.png
+00:30.406  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_082.png'
+[render] 2/80 -> frame_082.png
+00:39.172  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_083.png'
+[render] 3/80 -> frame_083.png
+00:47.640  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_084.png'
+[render] 4/80 -> frame_084.png
+00:56.265  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_085.png'
+[render] 5/80 -> frame_085.png
+01:05.281  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_086.png'
+[render] 6/80 -> frame_086.png
+01:15.531  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_087.png'
+[render] 7/80 -> frame_087.png
+01:24.953  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_088.png'
+[render] 8/80 -> frame_088.png
+01:47.156  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_089.png'
+[render] 9/80 -> frame_089.png
+01:56.469  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_090.png'
+[render] 10/80 -> frame_090.png
+02:12.172  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_091.png'
+[render] 11/80 -> frame_091.png
+02:21.640  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_092.png'
+[render] 12/80 -> frame_092.png
+02:30.406  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_093.png'
+[render] 13/80 -> frame_093.png
+02:39.172  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_094.png'
+[render] 14/80 -> frame_094.png
+02:47.453  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_095.png'
+[render] 15/80 -> frame_095.png
+02:56.094  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_096.png'
+[render] 16/80 -> frame_096.png
+03:04.422  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_097.png'
+[render] 17/80 -> frame_097.png
+03:12.859  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_098.png'
+[render] 18/80 -> frame_098.png
+03:21.453  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_099.png'
+[render] 19/80 -> frame_099.png
+03:29.797  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_100.png'
+[render] 20/80 -> frame_100.png
+03:38.437  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_101.png'
+[render] 21/80 -> frame_101.png
+03:47.047  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_102.png'
+[render] 22/80 -> frame_102.png
+03:55.969  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_103.png'
+[render] 23/80 -> frame_103.png
+04:04.656  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_104.png'
+[render] 24/80 -> frame_104.png
+04:13.672  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_105.png'
+[render] 25/80 -> frame_105.png
+04:23.140  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_106.png'
+[render] 26/80 -> frame_106.png
+04:32.906  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_107.png'
+[render] 27/80 -> frame_107.png
+04:42.734  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_108.png'
+[render] 28/80 -> frame_108.png
+04:52.312  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_109.png'
+[render] 29/80 -> frame_109.png
+05:01.437  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_110.png'
+[render] 30/80 -> frame_110.png
+05:12.312  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_111.png'
+[render] 31/80 -> frame_111.png
+05:23.140  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_112.png'
+[render] 32/80 -> frame_112.png
+05:33.812  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_113.png'
+[render] 33/80 -> frame_113.png
+05:44.890  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_114.png'
+[render] 34/80 -> frame_114.png
+05:55.000  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_115.png'
+[render] 35/80 -> frame_115.png
+06:07.578  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_116.png'
+[render] 36/80 -> frame_116.png
+06:19.672  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_117.png'
+[render] 37/80 -> frame_117.png
+06:32.656  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_118.png'
+[render] 38/80 -> frame_118.png
+06:42.172  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_119.png'
+[render] 39/80 -> frame_119.png
+06:50.937  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_120.png'
+[render] 40/80 -> frame_120.png
+07:01.281  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_121.png'
+[render] 41/80 -> frame_121.png
+07:08.906  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_122.png'
+[render] 42/80 -> frame_122.png
+07:21.047  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_123.png'
+[render] 43/80 -> frame_123.png
+07:30.953  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_124.png'
+[render] 44/80 -> frame_124.png
+07:40.922  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_125.png'
+[render] 45/80 -> frame_125.png
+07:49.031  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_126.png'
+[render] 46/80 -> frame_126.png
+07:56.562  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_127.png'
+[render] 47/80 -> frame_127.png
+08:03.609  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_128.png'
+[render] 48/80 -> frame_128.png
+08:11.203  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_129.png'
+[render] 49/80 -> frame_129.png
+08:19.078  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_130.png'
+[render] 50/80 -> frame_130.png
+08:30.062  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_131.png'
+[render] 51/80 -> frame_131.png
+08:38.812  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_132.png'
+[render] 52/80 -> frame_132.png
+08:46.578  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_133.png'
+[render] 53/80 -> frame_133.png
+08:57.250  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_134.png'
+[render] 54/80 -> frame_134.png
+09:06.156  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_135.png'
+[render] 55/80 -> frame_135.png
+09:14.859  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_136.png'
+[render] 56/80 -> frame_136.png
+09:24.156  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_137.png'
+[render] 57/80 -> frame_137.png
+09:37.890  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_138.png'
+[render] 58/80 -> frame_138.png
+09:51.375  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_139.png'
+[render] 59/80 -> frame_139.png
+10:04.594  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_140.png'
+[render] 60/80 -> frame_140.png
+10:16.656  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_141.png'
+[render] 61/80 -> frame_141.png
+10:32.625  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_142.png'
+[render] 62/80 -> frame_142.png
+10:45.781  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_143.png'
+[render] 63/80 -> frame_143.png
+11:00.703  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_144.png'
+[render] 64/80 -> frame_144.png
+11:13.094  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_145.png'
+[render] 65/80 -> frame_145.png
+11:25.984  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_146.png'
+[render] 66/80 -> frame_146.png
+11:40.203  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_147.png'
+[render] 67/80 -> frame_147.png
+11:58.375  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_148.png'
+[render] 68/80 -> frame_148.png
+12:10.937  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_149.png'
+[render] 69/80 -> frame_149.png
+12:23.406  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_150.png'
+[render] 70/80 -> frame_150.png
+12:33.937  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_151.png'
+[render] 71/80 -> frame_151.png
+12:45.265  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_152.png'
+[render] 72/80 -> frame_152.png
+12:59.500  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_153.png'
+[render] 73/80 -> frame_153.png
+13:19.234  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_154.png'
+[render] 74/80 -> frame_154.png
+13:36.875  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_155.png'
+[render] 75/80 -> frame_155.png
+14:01.719  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_156.png'
+[render] 76/80 -> frame_156.png
+14:18.172  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_157.png'
+[render] 77/80 -> frame_157.png
+14:29.297  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_158.png'
+[render] 78/80 -> frame_158.png
+14:45.547  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_159.png'
+[render] 79/80 -> frame_159.png
+15:02.437  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_160.png'
+[render] 80/80 -> frame_160.png
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
+00:05.125  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+10:46:33 | INFO: Data are loaded, start creating Blender stuff
+10:46:33 | INFO: Blender create Mesh node 0
+10:46:33 | INFO: Blender create Mesh node 1
+10:46:33 | INFO: Blender create Mesh node 2
+10:46:33 | INFO: Blender create Mesh node 3
+10:46:33 | INFO: Blender create Mesh node 4
+10:46:33 | INFO: Blender create Mesh node 5
+10:46:33 | INFO: Blender create Mesh node 6
+10:46:33 | INFO: Blender create Mesh node 7
+10:46:33 | INFO: Blender create Mesh node 8
+10:46:33 | INFO: Blender create Mesh node 9
+10:46:33 | INFO: Blender create Mesh node 10
+10:46:33 | INFO: Blender create Mesh node 11
+10:46:33 | INFO: Blender create Mesh node 12
+10:46:33 | INFO: Blender create Mesh node 13
+10:46:33 | INFO: Blender create Mesh node 14
+10:46:33 | INFO: Blender create Mesh node 15
+10:46:33 | INFO: Blender create Mesh node 16
+10:46:33 | INFO: Blender create Mesh node 17
+10:46:33 | INFO: Blender create Mesh node 18
+10:46:33 | INFO: Blender create Mesh node 19
+10:46:33 | INFO: Blender create Mesh node 20
+10:46:33 | INFO: Blender create Mesh node 21
+10:46:33 | INFO: Blender create Mesh node 22
+10:46:33 | INFO: Blender create Mesh node 23
+10:46:33 | INFO: Blender create Mesh node 24
+10:46:33 | INFO: Blender create Mesh node 25
+10:46:33 | INFO: Blender create Mesh node 26
+10:46:33 | INFO: Blender create Mesh node 27
+10:46:33 | INFO: Blender create Mesh node 28
+10:46:33 | INFO: Blender create Mesh node 29
+10:46:33 | INFO: Blender create Mesh node 30
+10:46:33 | INFO: Blender create Mesh node 31
+10:46:33 | INFO: Blender create Mesh node 32
+10:46:33 | INFO: Blender create Mesh node 33
+10:46:33 | INFO: Blender create Mesh node 34
+10:46:33 | INFO: Blender create Mesh node 35
+10:46:33 | INFO: Blender create Mesh node 36
+10:46:33 | INFO: Blender create Mesh node 37
+10:46:33 | INFO: Blender create Mesh node 38
+10:46:33 | INFO: Blender create Mesh node 39
+10:46:33 | INFO: Blender create Mesh node 40
+10:46:33 | INFO: Blender create Mesh node 41
+10:46:33 | INFO: Blender create Mesh node 42
+10:46:33 | INFO: Blender create Mesh node 43
+10:46:33 | INFO: Blender create Mesh node 44
+10:46:33 | INFO: Blender create Mesh node 45
+10:46:33 | INFO: Blender create Mesh node 46
+10:46:33 | INFO: Blender create Mesh node 47
+10:46:33 | INFO: Blender create Mesh node 48
+10:46:33 | INFO: Blender create Mesh node 49
+10:46:33 | INFO: Blender create Mesh node 50
+10:46:33 | INFO: Blender create Mesh node 51
+10:46:33 | INFO: Blender create Mesh node 52
+10:46:33 | INFO: Blender create Mesh node 53
+10:46:33 | INFO: Blender create Mesh node 54
+10:46:33 | INFO: Blender create Mesh node 55
+10:46:34 | INFO: Blender create Mesh node 56
+10:46:34 | INFO: Blender create Mesh node 57
+10:46:34 | INFO: Blender create Mesh node 58
+10:46:34 | INFO: Blender create Mesh node 59
+10:46:34 | INFO: Blender create Mesh node 60
+10:46:34 | INFO: Blender create Mesh node 61
+10:46:34 | INFO: Blender create Mesh node 62
+10:46:34 | INFO: Blender create Mesh node 63
+10:46:34 | INFO: Blender create Mesh node 64
+10:46:34 | INFO: Blender create Mesh node 65
+10:46:34 | INFO: Blender create Mesh node 66
+10:46:34 | INFO: Blender create Mesh node 67
+10:46:34 | INFO: Blender create Mesh node 68
+10:46:34 | INFO: Blender create Mesh node 69
+10:46:34 | INFO: Blender create Mesh node 70
+10:46:34 | INFO: Blender create Mesh node 71
+10:46:34 | INFO: Blender create Mesh node 72
+10:46:34 | INFO: Blender create Mesh node 73
+10:46:34 | INFO: Blender create Mesh node 74
+10:46:34 | INFO: Blender create Mesh node 75
+10:46:34 | INFO: Blender create Mesh node 76
+10:46:34 | INFO: Blender create Mesh node 77
+10:46:34 | INFO: Blender create Mesh node 78
+10:46:34 | INFO: Blender create Mesh node 79
+10:46:34 | INFO: Blender create Mesh node 80
+10:46:34 | INFO: Blender create Mesh node 81
+10:46:34 | INFO: Blender create Mesh node 82
+10:46:34 | INFO: Blender create Mesh node 83
+10:46:34 | INFO: Blender create Mesh node 84
+10:46:34 | INFO: Blender create Mesh node 85
+10:46:34 | INFO: Blender create Mesh node 86
+10:46:34 | INFO: Blender create Mesh node 87
+10:46:34 | INFO: Blender create Mesh node 88
+10:46:34 | INFO: Blender create Mesh node 89
+10:46:34 | INFO: Blender create Mesh node 90
+10:46:34 | INFO: Blender create Mesh node 91
+10:46:34 | INFO: Blender create Mesh node 92
+10:46:34 | INFO: Blender create Mesh node 93
+10:46:34 | INFO: Blender create Mesh node 94
+10:46:34 | INFO: Blender create Mesh node 95
+10:46:34 | INFO: Blender create Mesh node 96
+10:46:34 | INFO: Blender create Mesh node 97
+10:46:34 | INFO: Blender create Mesh node 98
+10:46:34 | INFO: Blender create Mesh node 99
+10:46:34 | INFO: Blender create Mesh node 100
+10:46:34 | INFO: Blender create Mesh node 101
+10:46:34 | INFO: Blender create Mesh node 102
+10:46:34 | INFO: Blender create Mesh node 103
+10:46:34 | INFO: Blender create Mesh node 104
+10:46:34 | INFO: Blender create Mesh node 105
+10:46:34 | INFO: Blender create Mesh node 106
+10:46:34 | INFO: Blender create Mesh node 107
+10:46:34 | INFO: Blender create Mesh node 108
+10:46:34 | INFO: Blender create Mesh node 109
+10:46:34 | INFO: Blender create Mesh node 110
+10:46:34 | INFO: Blender create Mesh node 111
+10:46:34 | INFO: Blender create Mesh node 112
+10:46:34 | INFO: Blender create Mesh node 113
+10:46:34 | INFO: Blender create Mesh node 114
+10:46:34 | INFO: Blender create Mesh node 115
+10:46:34 | INFO: Blender create Mesh node 116
+10:46:34 | INFO: Blender create Mesh node 117
+10:46:34 | INFO: Blender create Mesh node 118
+10:46:34 | INFO: Blender create Mesh node 119
+10:46:34 | INFO: Blender create Mesh node 120
+10:46:34 | INFO: Blender create Mesh node 121
+10:46:34 | INFO: Blender create Mesh node 122
+10:46:34 | INFO: Blender create Mesh node 123
+10:46:34 | INFO: Blender create Mesh node 124
+10:46:34 | INFO: Blender create Mesh node 125
+10:46:34 | INFO: Blender create Mesh node 126
+10:46:34 | INFO: Blender create Mesh node 127
+10:46:34 | INFO: Blender create Mesh node 128
+10:46:34 | INFO: Blender create Mesh node 129
+10:46:34 | INFO: Blender create Mesh node 130
+10:46:34 | INFO: Blender create Mesh node 131
+10:46:34 | INFO: Blender create Mesh node 132
+10:46:34 | INFO: Blender create Mesh node 133
+10:46:34 | INFO: Blender create Mesh node 134
+10:46:34 | INFO: Blender create Mesh node 135
+10:46:34 | INFO: Blender create Mesh node 136
+10:46:34 | INFO: glTF import finished in 1.17s
+10:46:35 | INFO: Data are loaded, start creating Blender stuff
+10:46:35 | INFO: Blender create Mesh node beak
+10:46:35 | INFO: Blender create Mesh node body
+10:46:35 | INFO: Blender create Mesh node eyes
+10:46:35 | INFO: Blender create Mesh node wings
+10:46:36 | INFO: glTF import finished in 0.09s
+10:46:36 | INFO: Data are loaded, start creating Blender stuff
+10:46:36 | INFO: Blender create Mesh node bow
+10:46:36 | INFO: Blender create Mesh node floor
+10:46:36 | INFO: Blender create Mesh node stripe
+10:46:36 | INFO: Blender create Mesh node thwart1
+10:46:36 | INFO: Blender create Mesh node tube
+10:46:36 | INFO: Blender create Mesh node valve
+10:46:36 | INFO: glTF import finished in 0.08s
+10:46:36 | INFO: Data are loaded, start creating Blender stuff
+10:46:36 | INFO: Blender create Mesh node beak
+10:46:36 | INFO: Blender create Mesh node belly
+10:46:36 | INFO: Blender create Mesh node body
+10:46:36 | INFO: Blender create Mesh node bridge
+10:46:36 | INFO: Blender create Mesh node eyering
+10:46:36 | INFO: Blender create Mesh node feet
+10:46:36 | INFO: Blender create Mesh node flippers
+10:46:36 | INFO: Blender create Mesh node gogglelens
+10:46:36 | INFO: Blender create Mesh node gogglering
+10:46:36 | INFO: Blender create Mesh node pupil
+10:46:36 | INFO: Blender create Mesh node spark
+10:46:36 | INFO: Blender create Mesh node strap
+10:46:36 | INFO: Blender create Mesh node tail
+10:46:36 | INFO: glTF import finished in 0.12s
+10:46:36 | INFO: Data are loaded, start creating Blender stuff
+10:46:36 | INFO: Blender create Mesh node beak
+10:46:36 | INFO: Blender create Mesh node belly
+10:46:36 | INFO: Blender create Mesh node body
+10:46:36 | INFO: Blender create Mesh node bridge
+10:46:36 | INFO: Blender create Mesh node eyering
+10:46:36 | INFO: Blender create Mesh node feet
+10:46:36 | INFO: Blender create Mesh node flippers
+10:46:36 | INFO: Blender create Mesh node gogglelens
+10:46:36 | INFO: Blender create Mesh node gogglering
+10:46:36 | INFO: Blender create Mesh node pupil
+10:46:36 | INFO: Blender create Mesh node spark
+10:46:36 | INFO: Blender create Mesh node strap
+10:46:36 | INFO: Blender create Mesh node tail
+10:46:36 | INFO: glTF import finished in 0.18s
+10:46:36 | INFO: Data are loaded, start creating Blender stuff
+10:46:36 | INFO: Blender create Mesh node beak
+10:46:36 | INFO: Blender create Mesh node belly
+10:46:36 | INFO: Blender create Mesh node body
+10:46:36 | INFO: Blender create Mesh node bridge
+10:46:36 | INFO: Blender create Mesh node eyering
+10:46:36 | INFO: Blender create Mesh node feet
+10:46:36 | INFO: Blender create Mesh node flippers
+10:46:36 | INFO: Blender create Mesh node gogglelens
+10:46:36 | INFO: Blender create Mesh node gogglering
+10:46:36 | INFO: Blender create Mesh node pupil
+10:46:36 | INFO: Blender create Mesh node spark
+10:46:36 | INFO: Blender create Mesh node strap
+10:46:36 | INFO: Blender create Mesh node tail
+10:46:36 | INFO: glTF import finished in 0.15s
+10:46:36 | INFO: Data are loaded, start creating Blender stuff
+10:46:36 | INFO: Blender create Mesh node blade
+10:46:37 | INFO: Blender create Mesh node grip
+10:46:37 | INFO: Blender create Mesh node shaft
+10:46:37 | INFO: glTF import finished in 0.09s
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:105: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:135: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:158: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:169: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:238: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:274: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:594: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not mat or not mat.use_nodes:
+00:27.937  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_161.png'
+[render] 1/80 -> frame_161.png
+00:41.187  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_162.png'
+[render] 2/80 -> frame_162.png
+00:55.484  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_163.png'
+[render] 3/80 -> frame_163.png
+01:06.750  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_164.png'
+[render] 4/80 -> frame_164.png
+01:19.922  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_165.png'
+[render] 5/80 -> frame_165.png
+01:32.187  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_166.png'
+[render] 6/80 -> frame_166.png
+01:45.437  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_167.png'
+[render] 7/80 -> frame_167.png
+02:00.172  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_168.png'
+[render] 8/80 -> frame_168.png
+02:11.875  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_169.png'
+[render] 9/80 -> frame_169.png
+02:24.156  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_170.png'
+[render] 10/80 -> frame_170.png
+02:35.172  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_171.png'
+[render] 11/80 -> frame_171.png
+02:45.250  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_172.png'
+[render] 12/80 -> frame_172.png
+02:56.453  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_173.png'
+[render] 13/80 -> frame_173.png
+03:09.422  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_174.png'
+[render] 14/80 -> frame_174.png
+03:25.719  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_175.png'
+[render] 15/80 -> frame_175.png
+03:38.031  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_176.png'
+[render] 16/80 -> frame_176.png
+03:49.172  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_177.png'
+[render] 17/80 -> frame_177.png
+04:03.984  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_178.png'
+[render] 18/80 -> frame_178.png
+04:18.765  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_179.png'
+[render] 19/80 -> frame_179.png
+04:29.719  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_180.png'
+[render] 20/80 -> frame_180.png
+04:44.672  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_181.png'
+[render] 21/80 -> frame_181.png
+04:57.797  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_182.png'
+[render] 22/80 -> frame_182.png
+05:09.406  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_183.png'
+[render] 23/80 -> frame_183.png
+05:20.375  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_184.png'
+[render] 24/80 -> frame_184.png
+05:33.265  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_185.png'
+[render] 25/80 -> frame_185.png
+05:50.484  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_186.png'
+[render] 26/80 -> frame_186.png
+06:01.984  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_187.png'
+[render] 27/80 -> frame_187.png
+06:13.859  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_188.png'
+[render] 28/80 -> frame_188.png
+06:24.859  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_189.png'
+[render] 29/80 -> frame_189.png
+06:38.156  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_190.png'
+[render] 30/80 -> frame_190.png
+06:49.125  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_191.png'
+[render] 31/80 -> frame_191.png
+06:57.781  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_192.png'
+[render] 32/80 -> frame_192.png
+07:06.500  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_193.png'
+[render] 33/80 -> frame_193.png
+07:15.609  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_194.png'
+[render] 34/80 -> frame_194.png
+07:23.859  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_195.png'
+[render] 35/80 -> frame_195.png
+07:31.984  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_196.png'
+[render] 36/80 -> frame_196.png
+07:40.078  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_197.png'
+[render] 37/80 -> frame_197.png
+07:48.094  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_198.png'
+[render] 38/80 -> frame_198.png
+07:56.140  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_199.png'
+[render] 39/80 -> frame_199.png
+08:04.203  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_200.png'
+[render] 40/80 -> frame_200.png
+08:12.219  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_201.png'
+[render] 41/80 -> frame_201.png
+08:22.031  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_202.png'
+[render] 42/80 -> frame_202.png
+08:30.265  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_203.png'
+[render] 43/80 -> frame_203.png
+08:37.859  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_204.png'
+[render] 44/80 -> frame_204.png
+08:45.359  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_205.png'
+[render] 45/80 -> frame_205.png
+08:53.094  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_206.png'
+[render] 46/80 -> frame_206.png
+09:00.875  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_207.png'
+[render] 47/80 -> frame_207.png
+09:10.515  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_208.png'
+[render] 48/80 -> frame_208.png
+09:21.344  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_209.png'
+[render] 49/80 -> frame_209.png
+09:31.469  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_210.png'
+[render] 50/80 -> frame_210.png
+09:44.719  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_211.png'
+[render] 51/80 -> frame_211.png
+10:01.844  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_212.png'
+[render] 52/80 -> frame_212.png
+10:13.078  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_213.png'
+[render] 53/80 -> frame_213.png
+10:24.078  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_214.png'
+[render] 54/80 -> frame_214.png
+10:34.875  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_215.png'
+[render] 55/80 -> frame_215.png
+10:46.187  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_216.png'
+[render] 56/80 -> frame_216.png
+10:58.609  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_217.png'
+[render] 57/80 -> frame_217.png
+11:07.265  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_218.png'
+[render] 58/80 -> frame_218.png
+11:14.547  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_219.png'
+[render] 59/80 -> frame_219.png
+11:21.875  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_220.png'
+[render] 60/80 -> frame_220.png
+11:29.109  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_221.png'
+[render] 61/80 -> frame_221.png
+11:36.453  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_222.png'
+[render] 62/80 -> frame_222.png
+11:43.687  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_223.png'
+[render] 63/80 -> frame_223.png
+11:51.547  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_224.png'
+[render] 64/80 -> frame_224.png
+11:58.922  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_225.png'
+[render] 65/80 -> frame_225.png
+12:07.984  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_226.png'
+[render] 66/80 -> frame_226.png
+12:18.687  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_227.png'
+[render] 67/80 -> frame_227.png
+12:27.344  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_228.png'
+[render] 68/80 -> frame_228.png
+12:35.750  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_229.png'
+[render] 69/80 -> frame_229.png
+12:43.797  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_230.png'
+[render] 70/80 -> frame_230.png
+12:54.125  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_231.png'
+[render] 71/80 -> frame_231.png
+13:04.390  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_232.png'
+[render] 72/80 -> frame_232.png
+13:12.437  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_233.png'
+[render] 73/80 -> frame_233.png
+13:20.687  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_234.png'
+[render] 74/80 -> frame_234.png
+13:28.422  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_235.png'
+[render] 75/80 -> frame_235.png
+13:36.219  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_236.png'
+[render] 76/80 -> frame_236.png
+13:45.703  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_237.png'
+[render] 77/80 -> frame_237.png
+14:00.203  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_238.png'
+[render] 78/80 -> frame_238.png
+14:10.640  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_239.png'
+[render] 79/80 -> frame_239.png
+14:18.875  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_240.png'
+[render] 80/80 -> frame_240.png
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit
+00:03.750  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+11:00:51 | INFO: Data are loaded, start creating Blender stuff
+11:00:51 | INFO: Blender create Mesh node 0
+11:00:51 | INFO: Blender create Mesh node 1
+11:00:51 | INFO: Blender create Mesh node 2
+11:00:51 | INFO: Blender create Mesh node 3
+11:00:51 | INFO: Blender create Mesh node 4
+11:00:51 | INFO: Blender create Mesh node 5
+11:00:51 | INFO: Blender create Mesh node 6
+11:00:52 | INFO: Blender create Mesh node 7
+11:00:52 | INFO: Blender create Mesh node 8
+11:00:52 | INFO: Blender create Mesh node 9
+11:00:52 | INFO: Blender create Mesh node 10
+11:00:52 | INFO: Blender create Mesh node 11
+11:00:52 | INFO: Blender create Mesh node 12
+11:00:52 | INFO: Blender create Mesh node 13
+11:00:52 | INFO: Blender create Mesh node 14
+11:00:52 | INFO: Blender create Mesh node 15
+11:00:52 | INFO: Blender create Mesh node 16
+11:00:52 | INFO: Blender create Mesh node 17
+11:00:52 | INFO: Blender create Mesh node 18
+11:00:52 | INFO: Blender create Mesh node 19
+11:00:52 | INFO: Blender create Mesh node 20
+11:00:52 | INFO: Blender create Mesh node 21
+11:00:52 | INFO: Blender create Mesh node 22
+11:00:52 | INFO: Blender create Mesh node 23
+11:00:52 | INFO: Blender create Mesh node 24
+11:00:52 | INFO: Blender create Mesh node 25
+11:00:52 | INFO: Blender create Mesh node 26
+11:00:52 | INFO: Blender create Mesh node 27
+11:00:52 | INFO: Blender create Mesh node 28
+11:00:52 | INFO: Blender create Mesh node 29
+11:00:52 | INFO: Blender create Mesh node 30
+11:00:52 | INFO: Blender create Mesh node 31
+11:00:52 | INFO: Blender create Mesh node 32
+11:00:52 | INFO: Blender create Mesh node 33
+11:00:52 | INFO: Blender create Mesh node 34
+11:00:52 | INFO: Blender create Mesh node 35
+11:00:52 | INFO: Blender create Mesh node 36
+11:00:52 | INFO: Blender create Mesh node 37
+11:00:52 | INFO: Blender create Mesh node 38
+11:00:52 | INFO: Blender create Mesh node 39
+11:00:52 | INFO: Blender create Mesh node 40
+11:00:52 | INFO: Blender create Mesh node 41
+11:00:52 | INFO: Blender create Mesh node 42
+11:00:52 | INFO: Blender create Mesh node 43
+11:00:52 | INFO: Blender create Mesh node 44
+11:00:52 | INFO: Blender create Mesh node 45
+11:00:52 | INFO: Blender create Mesh node 46
+11:00:52 | INFO: Blender create Mesh node 47
+11:00:52 | INFO: Blender create Mesh node 48
+11:00:52 | INFO: Blender create Mesh node 49
+11:00:52 | INFO: Blender create Mesh node 50
+11:00:52 | INFO: Blender create Mesh node 51
+11:00:52 | INFO: Blender create Mesh node 52
+11:00:52 | INFO: Blender create Mesh node 53
+11:00:52 | INFO: Blender create Mesh node 54
+11:00:52 | INFO: Blender create Mesh node 55
+11:00:52 | INFO: Blender create Mesh node 56
+11:00:52 | INFO: Blender create Mesh node 57
+11:00:52 | INFO: Blender create Mesh node 58
+11:00:52 | INFO: Blender create Mesh node 59
+11:00:52 | INFO: Blender create Mesh node 60
+11:00:52 | INFO: Blender create Mesh node 61
+11:00:52 | INFO: Blender create Mesh node 62
+11:00:52 | INFO: Blender create Mesh node 63
+11:00:52 | INFO: Blender create Mesh node 64
+11:00:52 | INFO: Blender create Mesh node 65
+11:00:52 | INFO: Blender create Mesh node 66
+11:00:52 | INFO: Blender create Mesh node 67
+11:00:52 | INFO: Blender create Mesh node 68
+11:00:52 | INFO: Blender create Mesh node 69
+11:00:52 | INFO: Blender create Mesh node 70
+11:00:52 | INFO: Blender create Mesh node 71
+11:00:52 | INFO: Blender create Mesh node 72
+11:00:52 | INFO: Blender create Mesh node 73
+11:00:52 | INFO: Blender create Mesh node 74
+11:00:52 | INFO: Blender create Mesh node 75
+11:00:52 | INFO: Blender create Mesh node 76
+11:00:52 | INFO: Blender create Mesh node 77
+11:00:52 | INFO: Blender create Mesh node 78
+11:00:52 | INFO: Blender create Mesh node 79
+11:00:52 | INFO: Blender create Mesh node 80
+11:00:52 | INFO: Blender create Mesh node 81
+11:00:52 | INFO: Blender create Mesh node 82
+11:00:52 | INFO: Blender create Mesh node 83
+11:00:52 | INFO: Blender create Mesh node 84
+11:00:52 | INFO: Blender create Mesh node 85
+11:00:52 | INFO: Blender create Mesh node 86
+11:00:52 | INFO: Blender create Mesh node 87
+11:00:52 | INFO: Blender create Mesh node 88
+11:00:52 | INFO: Blender create Mesh node 89
+11:00:52 | INFO: Blender create Mesh node 90
+11:00:52 | INFO: Blender create Mesh node 91
+11:00:52 | INFO: Blender create Mesh node 92
+11:00:52 | INFO: Blender create Mesh node 93
+11:00:52 | INFO: Blender create Mesh node 94
+11:00:52 | INFO: Blender create Mesh node 95
+11:00:52 | INFO: Blender create Mesh node 96
+11:00:52 | INFO: Blender create Mesh node 97
+11:00:52 | INFO: Blender create Mesh node 98
+11:00:52 | INFO: Blender create Mesh node 99
+11:00:52 | INFO: Blender create Mesh node 100
+11:00:52 | INFO: Blender create Mesh node 101
+11:00:52 | INFO: Blender create Mesh node 102
+11:00:52 | INFO: Blender create Mesh node 103
+11:00:52 | INFO: Blender create Mesh node 104
+11:00:52 | INFO: Blender create Mesh node 105
+11:00:52 | INFO: Blender create Mesh node 106
+11:00:52 | INFO: Blender create Mesh node 107
+11:00:52 | INFO: Blender create Mesh node 108
+11:00:52 | INFO: Blender create Mesh node 109
+11:00:52 | INFO: Blender create Mesh node 110
+11:00:52 | INFO: Blender create Mesh node 111
+11:00:52 | INFO: Blender create Mesh node 112
+11:00:52 | INFO: Blender create Mesh node 113
+11:00:52 | INFO: Blender create Mesh node 114
+11:00:52 | INFO: Blender create Mesh node 115
+11:00:52 | INFO: Blender create Mesh node 116
+11:00:52 | INFO: Blender create Mesh node 117
+11:00:52 | INFO: Blender create Mesh node 118
+11:00:52 | INFO: Blender create Mesh node 119
+11:00:52 | INFO: Blender create Mesh node 120
+11:00:52 | INFO: Blender create Mesh node 121
+11:00:52 | INFO: Blender create Mesh node 122
+11:00:52 | INFO: Blender create Mesh node 123
+11:00:52 | INFO: Blender create Mesh node 124
+11:00:52 | INFO: Blender create Mesh node 125
+11:00:52 | INFO: Blender create Mesh node 126
+11:00:52 | INFO: Blender create Mesh node 127
+11:00:52 | INFO: Blender create Mesh node 128
+11:00:52 | INFO: Blender create Mesh node 129
+11:00:52 | INFO: Blender create Mesh node 130
+11:00:52 | INFO: Blender create Mesh node 131
+11:00:52 | INFO: Blender create Mesh node 132
+11:00:52 | INFO: Blender create Mesh node 133
+11:00:52 | INFO: Blender create Mesh node 134
+11:00:52 | INFO: Blender create Mesh node 135
+11:00:52 | INFO: Blender create Mesh node 136
+11:00:52 | INFO: glTF import finished in 0.98s
+11:00:53 | INFO: Data are loaded, start creating Blender stuff
+11:00:53 | INFO: Blender create Mesh node beak
+11:00:53 | INFO: Blender create Mesh node body
+11:00:53 | INFO: Blender create Mesh node eyes
+11:00:53 | INFO: Blender create Mesh node wings
+11:00:53 | INFO: glTF import finished in 0.05s
+11:00:53 | INFO: Data are loaded, start creating Blender stuff
+11:00:53 | INFO: Blender create Mesh node bow
+11:00:53 | INFO: Blender create Mesh node floor
+11:00:53 | INFO: Blender create Mesh node stripe
+11:00:53 | INFO: Blender create Mesh node thwart1
+11:00:53 | INFO: Blender create Mesh node tube
+11:00:53 | INFO: Blender create Mesh node valve
+11:00:53 | INFO: glTF import finished in 0.05s
+11:00:53 | INFO: Data are loaded, start creating Blender stuff
+11:00:53 | INFO: Blender create Mesh node beak
+11:00:53 | INFO: Blender create Mesh node belly
+11:00:53 | INFO: Blender create Mesh node body
+11:00:53 | INFO: Blender create Mesh node bridge
+11:00:53 | INFO: Blender create Mesh node eyering
+11:00:53 | INFO: Blender create Mesh node feet
+11:00:53 | INFO: Blender create Mesh node flippers
+11:00:53 | INFO: Blender create Mesh node gogglelens
+11:00:53 | INFO: Blender create Mesh node gogglering
+11:00:53 | INFO: Blender create Mesh node pupil
+11:00:53 | INFO: Blender create Mesh node spark
+11:00:53 | INFO: Blender create Mesh node strap
+11:00:53 | INFO: Blender create Mesh node tail
+11:00:53 | INFO: glTF import finished in 0.08s
+11:00:53 | INFO: Data are loaded, start creating Blender stuff
+11:00:53 | INFO: Blender create Mesh node beak
+11:00:53 | INFO: Blender create Mesh node belly
+11:00:53 | INFO: Blender create Mesh node body
+11:00:53 | INFO: Blender create Mesh node bridge
+11:00:53 | INFO: Blender create Mesh node eyering
+11:00:53 | INFO: Blender create Mesh node feet
+11:00:53 | INFO: Blender create Mesh node flippers
+11:00:53 | INFO: Blender create Mesh node gogglelens
+11:00:53 | INFO: Blender create Mesh node gogglering
+11:00:53 | INFO: Blender create Mesh node pupil
+11:00:53 | INFO: Blender create Mesh node spark
+11:00:53 | INFO: Blender create Mesh node strap
+11:00:53 | INFO: Blender create Mesh node tail
+11:00:54 | INFO: glTF import finished in 0.09s
+11:00:54 | INFO: Data are loaded, start creating Blender stuff
+11:00:54 | INFO: Blender create Mesh node beak
+11:00:54 | INFO: Blender create Mesh node belly
+11:00:54 | INFO: Blender create Mesh node body
+11:00:54 | INFO: Blender create Mesh node bridge
+11:00:54 | INFO: Blender create Mesh node eyering
+11:00:54 | INFO: Blender create Mesh node feet
+11:00:54 | INFO: Blender create Mesh node flippers
+11:00:54 | INFO: Blender create Mesh node gogglelens
+11:00:54 | INFO: Blender create Mesh node gogglering
+11:00:54 | INFO: Blender create Mesh node pupil
+11:00:54 | INFO: Blender create Mesh node spark
+11:00:54 | INFO: Blender create Mesh node strap
+11:00:54 | INFO: Blender create Mesh node tail
+11:00:54 | INFO: glTF import finished in 0.09s
+11:00:54 | INFO: Data are loaded, start creating Blender stuff
+11:00:54 | INFO: Blender create Mesh node blade
+11:00:54 | INFO: Blender create Mesh node grip
+11:00:54 | INFO: Blender create Mesh node shaft
+11:00:54 | INFO: glTF import finished in 0.04s
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:105: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:135: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:158: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:169: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:238: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:274: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Administrador\Desktop\Empire studio 
+videos\empire-studio-blender\projects\brian_bath_flood\animate_bath_flood.py:594: DeprecationWarning: 
+'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not mat or not mat.use_nodes:
+00:26.078  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_241.png'
+[render] 1/80 -> frame_241.png
+00:35.625  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_242.png'
+[render] 2/80 -> frame_242.png
+00:44.937  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_243.png'
+[render] 3/80 -> frame_243.png
+00:57.109  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_244.png'
+[render] 4/80 -> frame_244.png
+01:09.046  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_245.png'
+[render] 5/80 -> frame_245.png
+01:18.875  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_246.png'
+[render] 6/80 -> frame_246.png
+01:29.406  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_247.png'
+[render] 7/80 -> frame_247.png
+01:42.515  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_248.png'
+[render] 8/80 -> frame_248.png
+01:56.406  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_249.png'
+[render] 9/80 -> frame_249.png
+02:06.890  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_250.png'
+[render] 10/80 -> frame_250.png
+02:18.390  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_251.png'
+[render] 11/80 -> frame_251.png
+02:29.234  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_252.png'
+[render] 12/80 -> frame_252.png
+02:38.625  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_253.png'
+[render] 13/80 -> frame_253.png
+02:50.218  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_254.png'
+[render] 14/80 -> frame_254.png
+03:03.312  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_255.png'
+[render] 15/80 -> frame_255.png
+03:19.562  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_256.png'
+[render] 16/80 -> frame_256.png
+03:35.921  render           | Saved: 'C:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender\projects\brian_bath_flood\frames\frame_257.png'
+[render] 17/80 -> frame_257.png

@@ -1,0 +1,9 @@
+# Yellow inflatable dinghy (Facing -Y bow, Z-up). ~1.55 m long, 1.05 m wide, with 2 thwarts and grab ropes.
+
+tube = torus(0.40, 0.115) | scale(1.45, 1.0, 1.0) | move(0, 0, 0.115) | mat("RaftYellow", color=(1.0, 0.64, 0.0), roughness=0.34)
+stripe = torus(0.40, 0.118) | scale(1.45, 1.0, 0.30) | move(0, 0, 0.115) | mat("RaftNavy", color=(0.04, 0.12, 0.42), roughness=0.4)
+floor = cyl(0.42, 0.04, segs=40) | scale(1.40, 0.98, 1.0) | move(0, 0, 0.045) | mat("RaftYellowDark", color=(0.88, 0.58, 0.02), roughness=0.5)
+bow = sphere(0.13) | scale(1.0, 1.15, 0.9) | move(0, -0.50, 0.14) | mat("RaftYellow", color=(1.0, 0.64, 0.0), roughness=0.34)
+thwart1 = cyl(0.062, 0.78, segs=24, axis=x) | move(0, -0.12, 0.17) | mat("RaftYellow", color=(1.0, 0.64, 0.0), roughness=0.34)
+thwart2 = cyl(0.062, 0.78, segs=24, axis=x) | move(0, 0.22, 0.17) | mat("RaftYellow", color=(1.0, 0.64, 0.0), roughness=0.34)
+valve = cyl(0.016, 0.04, segs=12) | move(0.55, 0.30, 0.235) | mat("RaftNavy", color=(0.04, 0.12, 0.42), roughness=0.4)

@@ -1,0 +1,10 @@
+# Phone in an orange teddy-cat case: back (+Y) faces the camera when he rubs it on his hair. Z up, ~0.15 x 0.075 m.
+body = box(0.076, 0.010, 0.152, at=(0, 0, 0.076)) | bevel(all, 0.0045, 1) | mat("CaseOrange", color=(1.0, 0.62, 0.10), metallic=0.0, roughness=0.35)
+panel = box(0.064, 0.002, 0.120, at=(0, 0.0058, 0.070)) | bevel(all, 0.002, 1) | mat("CaseCream", color=(1.0, 0.90, 0.66), metallic=0.0, roughness=0.45)
+screen = box(0.068, 0.002, 0.142, at=(0, -0.0052, 0.076)) | mat("PhoneScreenGlow", color=(0.62, 0.80, 1.0), metallic=0.0, roughness=0.10)
+face = sphere(0.021) | scale(1.15, 0.22, 1.0) | move(0, 0.0075, 0.066) | mat("CatFur", color=(0.92, 0.55, 0.14), metallic=0.0, roughness=0.55)
+ears = sphere(0.008) | scale(1.0, 0.3, 1.0) | move(-0.018, 0.0075, 0.087) | mirror(x) | mat("CatFur", color=(0.92, 0.55, 0.14), metallic=0.0, roughness=0.55)
+eyes = sphere(0.0027) | move(-0.008, 0.0090, 0.070) | mirror(x) | mat("CatEye", color=(0.02, 0.02, 0.02), metallic=0.0, roughness=0.2)
+nose = sphere(0.0034) | scale(1.2, 0.8, 0.8) | move(0, 0.0095, 0.063) | mat("CatNose", color=(0.55, 0.15, 0.12), metallic=0.0, roughness=0.3)
+muzzle = sphere(0.009) | scale(1.2, 0.3, 0.8) | move(0, 0.0082, 0.060) | mat("CatMuzzle", color=(1.0, 0.86, 0.62), metallic=0.0, roughness=0.5)
+cam_bump = box(0.026, 0.004, 0.030, at=(0.018, 0.0068, 0.134)) | bevel(all, 0.003, 1) | mat("PhoneCamIsland", color=(0.07, 0.07, 0.09), metallic=0.65, roughness=0.22)

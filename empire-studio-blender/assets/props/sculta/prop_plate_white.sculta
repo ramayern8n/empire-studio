@@ -1,0 +1,4 @@
+# White dinner plate, 26cm diameter, 2cm tall, bottom at z=0.
+rim = cylinder(0.13, 0.008) | move(0, 0, 0.018) | mat("PlateWhite", color=(0.96, 0.96, 0.95), roughness=0.18)
+well = cylinder(0.095, 0.006) | move(0, 0, 0.011) | mat("PlateWhite", color=(0.96, 0.96, 0.95), roughness=0.18)
+foot = cylinder(0.07, 0.01) | move(0, 0, 0.005) | mat("PlateWhite", color=(0.96, 0.96, 0.95), roughness=0.18)

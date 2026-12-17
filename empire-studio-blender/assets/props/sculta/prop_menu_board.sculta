@@ -1,0 +1,9 @@
+# Menu board for the serving window: dark board, wood frame, chalk text. Front faces -Y, 0.9 m wide, 0.7 m tall, base z=0.
+board = box(0.90,0.03,0.70) | move(0,0,0.35) | mat("BoardDark", color=(0.08,0.1,0.09), metallic=0, roughness=0.8)
+frame_t = box(0.96,0.05,0.04) | move(0,0,0.72) | mat("FrameWood", color=(0.55,0.36,0.18), metallic=0, roughness=0.6)
+frame_b = box(0.96,0.05,0.04) | move(0,0,-0.02) | mat("FrameWood", color=(0.55,0.36,0.18), metallic=0, roughness=0.6)
+frame_l = box(0.04,0.05,0.74) | move(-0.46,0,0.35) | mat("FrameWood", color=(0.55,0.36,0.18), metallic=0, roughness=0.6)
+frame_r = box(0.04,0.05,0.74) | move(0.46,0,0.35) | mat("FrameWood", color=(0.55,0.36,0.18), metallic=0, roughness=0.6)
+t1 = text3d("FRIES", height=0.10, depth=0.006) | rot(90,0,0) | align(x,center,0) | move(0,-0.018,0.54) | mat("ChalkWhite", color=(0.95,0.95,0.9), metallic=0, roughness=0.9)
+t2 = text3d("SHAKES", height=0.10, depth=0.006) | rot(90,0,0) | align(x,center,0) | move(0,-0.018,0.38) | mat("ChalkWhite", color=(0.95,0.95,0.9), metallic=0, roughness=0.9)
+t3 = text3d("SIUUU SHAKE 7", height=0.075, depth=0.006) | rot(90,0,0) | align(x,center,0) | move(0,-0.018,0.20) | mat("ChalkYellow", color=(1.0,0.85,0.25), metallic=0, roughness=0.9)

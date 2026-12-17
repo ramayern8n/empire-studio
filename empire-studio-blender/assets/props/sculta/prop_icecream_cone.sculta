@@ -1,0 +1,8 @@
+﻿# Vanilla soft-serve ice cream cone (Ice Cream Fix short). Z up, tip of cone at z=0, ~0.29 m tall
+waffle = cone(0.006, 0.040, 0.17, segs=24, at=(0,0,0.085)) | mat("Waffle", color=(0.86,0.58,0.22), metallic=0, roughness=0.7)
+rim = torus(0.039, 0.006, at=(0,0,0.17)) | mat("Waffle", color=(0.86,0.58,0.22), metallic=0, roughness=0.7)
+scoop = sphere(0.048) | scale(1,1,0.85) | move(0,0,0.20) | mat("Vanilla", color=(0.97,0.92,0.78), metallic=0, roughness=0.38)
+band = torus(0.043, 0.008, at=(0,0,0.178)) | mat("Vanilla", color=(0.97,0.92,0.78), metallic=0, roughness=0.38)
+swirl1 = torus(0.034, 0.016, at=(0,0,0.226)) | mat("Vanilla", color=(0.97,0.92,0.78), metallic=0, roughness=0.38)
+swirl2 = torus(0.022, 0.013, at=(0,0,0.246)) | mat("Vanilla", color=(0.97,0.92,0.78), metallic=0, roughness=0.38)
+tip = cone(0.012, 0.0015, 0.03, segs=16, at=(0,0,0.268)) | mat("Vanilla", color=(0.97,0.92,0.78), metallic=0, roughness=0.38)

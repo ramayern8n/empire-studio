@@ -398,33 +398,31 @@ def apply_frame(ctx, f: int):
         set_tree_visible(speed["world"], True)
         set_tree_visible(caseoh["world"], False)
 
-        # White door held open cleanly into left hallway (-74..-66 deg) so it NEVER clips Speed!
-        door_sw = -72.0 + 7.0 * math.sin(t * math.pi * 2.0)
+        # White door held open cleanly into left hallway (-82..-74 deg)
+        door_sw = -78.0 + 6.0 * math.sin(t * math.pi * 2.0)
         white_door.rotation_euler = Euler((0.0, 0.0, math.radians(door_sw)), "XYZ")
 
-        # Speed stands cleanly in left-foreground facing 3/4 toward camera & kitchen (ZERO edge crop!)
-        speed["world"].location = Vector((-0.44, -1.42, 0.0))
-        speed["world"].rotation_euler = Euler((0.0, 0.0, math.radians(42.0 - 10.0 * smoothstep(t))), "XYZ")
+        # Speed stands cleanly in left-third (100% inside frame, ZERO left-edge crop!)
+        speed["world"].location = Vector((-0.26, -1.26, 0.0))
+        speed["world"].rotation_euler = Euler((0.0, 0.0, math.radians(34.0 - 8.0 * smoothstep(t))), "XYZ")
         breath = math.sin(f * 0.22)
         cc.pose_joint(speed, "lean", (5.0 + 2.0 * breath, 0.0, -6.0))
         cc.pose_joint(speed, "head", (-3.0, 0.0, -24.0 + 5.0 * math.sin(t * math.pi)))
-        # Left arm reaches onto the open white door edge
         cc.pose_joint(speed, "shoulder_L", (-52.0, 0.0, 14.0))
         cc.pose_joint(speed, "fore_L", (-28.0, 0.0, 0.0))
-        # Right arm waves invitingly ("come on, run out here!")
         wave = math.sin(f * 0.45)
         cc.pose_joint(speed, "shoulder_R", (-68.0, 0.0, -22.0))
         cc.pose_joint(speed, "fore_R", (-64.0 + 22.0 * wave, 0.0, 10.0))
         cc.set_canonical_face(speed, "speedLaughHold" if f < 28 else "speedCrazyGrin")
 
-        face_key.location = Vector((0.35, -2.35, 1.55))
+        face_key.location = Vector((0.35, -2.05, 1.55))
         face_key.data.energy = 58.0
 
-        # Wide faithful hallway framing matching hook-3.mp4: FULL Speed on left + red-brick kitchen right!
+        # Camera sits cleanly at X=+0.42, Y=-2.46 aiming past the stair handrail with ZERO black bars in frame!
         hx = 0.012 * math.sin(f * 0.19)
         hz = 0.010 * math.cos(f * 0.23)
-        cam_loc = (lerp(0.24, 0.18, smoothstep(t)) + hx, lerp(-3.12, -2.92, smoothstep(t)), 1.24 + hz)
-        aim_camera(cam, cam_loc, (-0.12, 0.25, 1.15), lens=26.0, roll_deg=0.7 * math.sin(f * 0.15), fstop=3.5, focus_dist=1.85)
+        cam_loc = (lerp(0.42, 0.34, smoothstep(t)) + hx, lerp(-2.46, -2.30, smoothstep(t)), 1.24 + hz)
+        aim_camera(cam, cam_loc, (-0.12, 0.35, 1.15), lens=23.0, roll_deg=0.7 * math.sin(f * 0.15), fstop=3.5, focus_dist=1.65)
 
     # ==========================================================================
     # SHOT 2 (f 55..111): CASEOH EARTHQUAKE SPRINT IN BRICK KITCHEN!
@@ -626,25 +624,26 @@ def apply_frame(ctx, f: int):
             cam_loc = (-0.42 + sh * math.sin(f * 4.1), 0.32, 0.76 + sh * math.cos(f * 3.5))
             aim_camera(cam, cam_loc, (0.04, cy, 1.18), lens=26.0, roll_deg=-5.0 * t, fstop=2.8, focus_dist=(Vector((0.04, cy, 1.18)) - Vector(cam_loc)).length)
         else:
-            # S5B (f=233..240): 0.18 s DEAD SILENCE MACRO — CaseOh's deadpan face 6 cm from 10-TON STEEL!
+            # S5B (f=233..240): 0.18 s DEAD SILENCE MACRO — CaseOh's deadpan eyes inches from 10-TON STEEL!
             set_tree_visible(speed["world"], False)
             u_fr = (f - 233) / 7.0
-            cy = lerp(0.72, 0.56, u_fr)
-            caseoh["world"].location = Vector((0.08, cy, 0.02))
-            caseoh["world"].rotation_euler = Euler((0.0, 0.0, math.radians(-12.0)), "XYZ")
+            cy = lerp(1.02, 0.86, u_fr)
+            caseoh["world"].location = Vector((0.06, cy, 0.02))
+            # Positive rot_z (+22 deg) turns CaseOh's front face cleanly toward our right-front camera so his deadpan eyes pop!
+            caseoh["world"].rotation_euler = Euler((0.0, 0.0, math.radians(22.0)), "XYZ")
             cc.pose_joint(caseoh, "lean", (14.0, 0.0, 0.0))
-            cc.pose_joint(caseoh, "head", (-8.0, 0.0, 6.0))
+            cc.pose_joint(caseoh, "head", (-6.0, 0.0, 12.0))
             cc.pose_joint(caseoh, "shoulder_L", (30.0, 0.0, 14.0))
             cc.pose_joint(caseoh, "shoulder_R", (-34.0, 0.0, -14.0))
             cc.pose_joint(caseoh, "fore_L", (-58.0, 0.0, 0.0))
             cc.pose_joint(caseoh, "fore_R", (-58.0, 0.0, 0.0))
             cc.set_canonical_face(caseoh, "deadpanFlat")
-            face_key.location = Vector((1.15, 0.95, 1.72))
-            face_key.data.energy = 68.0
+            face_key.location = Vector((1.05, 0.30, 1.78))
+            face_key.data.energy = 78.0
 
-            # Clean side-3/4 profile framing BOTH CaseOh's unbothered face (right) AND the 10-ton titanium steel door (left)!
-            cam_loc = (1.28, 0.52, 1.54)
-            aim_camera(cam, cam_loc, (0.02, 0.24, 1.52), lens=38.0, roll_deg=-2.5, fstop=2.8, focus_dist=1.32)
+            # Camera positioned IN FRONT (Y=0.20, X=+0.95) framing CaseOh's deadpan eyes (right) + 10-TON steel edge (left)!
+            cam_loc = (0.98, 0.18, 1.54)
+            aim_camera(cam, cam_loc, (-0.12, 0.56, 1.54), lens=32.0, roll_deg=-2.0, fstop=2.8, focus_dist=1.16)
 
     # ==========================================================================
     # SHOT 6 (f 241..309): CLIMAX — INSTANT KARMA 10-TON VAULT DOOR LAUNCH!
@@ -688,42 +687,41 @@ def apply_frame(ctx, f: int):
                 ob.location = p
                 ob.rotation_euler = sp_d["dir"].to_track_quat("Y", "Z").to_euler()
 
-        # 10-TON VAULT DOOR rips off hinges & rockets backward onto the metal stairs!
-        # POSITIVE rot_x (+28 deg) leans its top BACKWARD onto the ascending stairs cleanly!
+        # 10-TON VAULT DOOR rips off hinges & rockets backward down the hallway!
         u_d = ease_out(t_fly)
-        vd_x = lerp(-0.55, -0.96, u_d)
-        vd_y = lerp(-0.06, -2.18, u_d)
-        vd_z = lerp(0.0, 0.28, u_d) + 0.22 * math.sin(u_d * math.pi)
-        vd_rx = lerp(0.0, 28.0, u_d)
-        vd_ry = lerp(0.0, 8.0, u_d)
-        vd_rz = lerp(0.0, 12.0, u_d)
+        vd_x = lerp(-0.55, -0.68, u_d)
+        vd_y = lerp(-0.06, -1.48, u_d)
+        vd_z = lerp(0.0, 0.12, u_d) + 0.18 * math.sin(u_d * math.pi)
+        vd_rx = lerp(0.0, -18.0, u_d)
+        vd_ry = lerp(0.0, 6.0, u_d)
+        vd_rz = lerp(0.0, -10.0, u_d)
         vault_door.location = Vector((vd_x, vd_y, vd_z))
         vault_door.rotation_euler = Euler((math.radians(vd_rx), math.radians(vd_ry), math.radians(vd_rz)), "XYZ")
         wheel_f.rotation_euler = Euler((0.0, math.radians(540.0 + 720.0 * u_d), 0.0), "XYZ")
 
-        # SPEED stays cleanly IN FRONT (-Y side by >= 0.62 m!) of the flying vault door so ZERO wheel clipping!
+        # SPEED rockets cleanly IN FRONT of the flying vault door and lands in full view on the hallway/lower stairs!
         if f <= 243:
-            speed["world"].location = Vector((0.08, -0.82, 0.0))
-            speed["world"].rotation_euler = Euler((0.0, 0.0, math.radians(10.0)), "XYZ")
+            speed["world"].location = Vector((0.12, -0.96, 0.04))
+            speed["world"].rotation_euler = Euler((math.radians(10.0), 0.0, math.radians(10.0)), "XYZ")
             cc.set_canonical_face(speed, "hollowShock")
-            cc.pose_joint(speed, "lean", (-18.0, 0.0, 0.0))
-            cc.pose_joint(speed, "shoulder_L", (-115.0, 0.0, 32.0))
-            cc.pose_joint(speed, "shoulder_R", (-115.0, 0.0, -32.0))
+            cc.pose_joint(speed, "lean", (-10.0, 0.0, 0.0))
+            cc.pose_joint(speed, "shoulder_L", (-115.0, 0.0, 36.0))
+            cc.pose_joint(speed, "shoulder_R", (-115.0, 0.0, -36.0))
         else:
-            sp_x = lerp(0.08, -0.34, u_d)
-            sp_y = vd_y - 0.62  # Strictly in front of the vault door slab & wheel at EVERY frame!
-            sp_z = lerp(0.08, 0.72, u_d) + 0.36 * math.sin(u_d * math.pi)
+            sp_x = lerp(0.14, 0.34, u_d)
+            sp_y = vd_y - 0.84
+            sp_z = lerp(0.12, 0.16, u_d) + 0.42 * math.sin(u_d * math.pi)
             speed["world"].location = Vector((sp_x, sp_y, sp_z))
-            speed["world"].rotation_euler = Euler((math.radians(lerp(-18.0, -28.0, u_d)), math.radians(lerp(0.0, 12.0, u_d)), math.radians(lerp(10.0, -14.0, u_d))), "XYZ")
-            cc.set_canonical_face(speed, "terror" if f < 280 else "hollowShock")
+            speed["world"].rotation_euler = Euler((math.radians(lerp(12.0, 22.0, u_d)), math.radians(lerp(0.0, -10.0, u_d)), math.radians(lerp(10.0, -14.0, u_d))), "XYZ")
+            cc.set_canonical_face(speed, "terror" if f < 282 else "hollowShock")
             flail = math.sin((f - 243) * 0.95) * (1.0 - 0.7 * u_d)
-            cc.pose_joint(speed, "lean", (-12.0, 0.0, 10.0 * flail))
-            cc.pose_joint(speed, "shoulder_L", (-112.0 + 26.0 * flail, 0.0, 52.0))
-            cc.pose_joint(speed, "shoulder_R", (-112.0 - 26.0 * flail, 0.0, -52.0))
-            cc.pose_joint(speed, "hip_L", (-46.0 + 20.0 * flail, 0.0, 18.0))
-            cc.pose_joint(speed, "hip_R", (-46.0 - 20.0 * flail, 0.0, -18.0))
-            cc.pose_joint(speed, "knee_L", (38.0, 0.0, 0.0))
-            cc.pose_joint(speed, "knee_R", (38.0, 0.0, 0.0))
+            cc.pose_joint(speed, "lean", (-8.0, 0.0, 10.0 * flail))
+            cc.pose_joint(speed, "shoulder_L", (-112.0 + 26.0 * flail, 0.0, 56.0))
+            cc.pose_joint(speed, "shoulder_R", (-112.0 - 26.0 * flail, 0.0, -56.0))
+            cc.pose_joint(speed, "hip_L", (-42.0 + 20.0 * flail, 0.0, 18.0))
+            cc.pose_joint(speed, "hip_R", (-42.0 - 20.0 * flail, 0.0, -18.0))
+            cc.pose_joint(speed, "knee_L", (34.0, 0.0, 0.0))
+            cc.pose_joint(speed, "knee_R", (34.0, 0.0, 0.0))
             set_hair_amp(ctx["speed_hair"], 0.095 if f < 280 else 0.050)
 
         # Cardboard boxes explode across the right hallway!
@@ -740,23 +738,23 @@ def apply_frame(ctx, f: int):
 
         # CASEOH casually walks straight through the obliterated doorway completely unbothered!
         t_c = clamp01((f - 243) / 65.0)
-        caseoh["world"].location = Vector((lerp(0.04, 0.36, smoothstep(t_c)), lerp(0.26, -1.08, t_c), 0.0))
+        caseoh["world"].location = Vector((lerp(0.04, 0.36, smoothstep(t_c)), lerp(0.28, -0.78, t_c), 0.0))
         caseoh["world"].rotation_euler = Euler((0.0, 0.0, math.radians(lerp(0.0, -18.0, smoothstep(t_c)))), "XYZ")
         pose_calm_walk(caseoh, (f - 243) * 0.24)
         cc.pose_joint(caseoh, "head", (0.0, 0.0, lerp(0.0, 26.0, smoothstep(t_c))))
         cc.set_canonical_face(caseoh, "deadpanFlat" if f < 268 else "calm")
 
-        # Camera stays cleanly on RIGHT side of hallway (X = +0.74..+0.88) so ZERO stair handrail bars cross the lens!
-        sh1 = 0.085 * math.exp(-(f - 241) / 7.0)
-        sh2 = 0.060 * math.exp(-(f - 277) / 6.0) if f >= 277 else 0.0
+        # Camera stays cleanly on RIGHT side of hallway keeping FULL Speed + flying vault door + CaseOh readable!
+        sh1 = 0.075 * math.exp(-(f - 241) / 7.0)
+        sh2 = 0.055 * math.exp(-(f - 277) / 6.0) if f >= 277 else 0.0
         sh = sh1 + sh2
         cam_loc = (
-            lerp(0.68, 0.86, smoothstep(t_c)) + sh * math.sin(f * 4.7),
-            lerp(-3.35, -3.95, smoothstep(t_c)),
-            lerp(1.02, 1.38, smoothstep(t_fly)) + sh * math.cos(f * 3.9),
+            lerp(0.76, 0.72, smoothstep(t_c)) + sh * math.sin(f * 4.7),
+            lerp(-3.45, -4.25, smoothstep(t_c)),
+            lerp(1.08, 1.24, smoothstep(t_fly)) + sh * math.cos(f * 3.9),
         )
-        cam_tgt = (lerp(0.0, -0.20, smoothstep(t_fly)), lerp(-0.62, -2.20, smoothstep(t_fly)), 1.15)
-        aim_camera(cam, cam_loc, cam_tgt, lens=24.0, roll_deg=lerp(-8.0, 5.0, smoothstep(t_fly)), fstop=3.5, focus_dist=2.45)
+        cam_tgt = (lerp(0.0, 0.04, smoothstep(t_fly)), lerp(-0.85, -2.05, smoothstep(t_fly)), 0.98)
+        aim_camera(cam, cam_loc, cam_tgt, lens=22.0, roll_deg=lerp(-7.0, 4.0, smoothstep(t_fly)), fstop=3.5, focus_dist=2.30)
 
     # ==========================================================================
     # SHOT 7 (f 310..378 — HELD 2.30 s FINAL REACTION CLOSE-UP!)
@@ -856,15 +854,21 @@ def main():
         FRAMES_DIR.mkdir(parents=True, exist_ok=True)
         scene.render.resolution_x = 1080
         scene.render.resolution_y = 1920
-        scene.cycles.samples = 28
-        scene.cycles.adaptive_threshold = 0.035
-        scene.render.use_motion_blur = True
+        scene.cycles.samples = 20
+        scene.cycles.adaptive_threshold = 0.048
+        scene.cycles.max_bounces = 6
+        scene.cycles.diffuse_bounces = 3
+        scene.cycles.glossy_bounces = 3
         scene.render.motion_blur_shutter = 0.45
         frames_list = [int(x.strip()) for x in args.frames.split(",") if x.strip()] if args.frames else list(range(args.start, args.end + 1))
-        print(f"[Render] Rendering {len(frames_list)} frames (1080x1920, 28 spp OPTIX, Motion Blur ON)...")
+        print(f"[Render] Rendering {len(frames_list)} frames (1080x1920, 20 spp OPTIX, selective Motion Blur)...")
         for f in frames_list:
-            apply_frame(ctx, f)
             out_p = FRAMES_DIR / f"f_{f:04d}.png"
+            if not args.frames and out_p.exists() and out_p.stat().st_size > 150_000:
+                continue
+            # Enable Motion Blur only on high-speed impact/launch shots (S4 drop, S5A charge, S6 blast) -> ~45% faster!
+            scene.render.use_motion_blur = (151 <= f <= 170) or (205 <= f <= 232) or (241 <= f <= 295)
+            apply_frame(ctx, f)
             scene.render.filepath = str(out_p)
             bpy.ops.render.render(write_still=True)
             if f % 15 == 0 or f == frames_list[-1]:

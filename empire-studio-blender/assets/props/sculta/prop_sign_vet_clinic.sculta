@@ -1,0 +1,7 @@
+# Shop sign "VET CLINIC" (Vet Escape). Z-up, meters, 1.8 x 0.55 m, faces -Y. Origin = bottom center.
+board = box(1.80, 0.10, 0.55) | bevel(all, 0.04, 2) | move(0, 0, 0.275) | mat("VetWhite", color=(0.96, 0.98, 0.97), roughness=0.4)
+band = box(1.68, 0.11, 0.43) | bevel(all, 0.03, 2) | move(0, 0, 0.275) | mat("VetGreen", color=(0.10, 0.62, 0.42), roughness=0.4)
+txt = text3d("VET", height=0.20, depth=0.03) | rot(90, 0, 0) | align(x, center, 0) | move(0.20, -0.075, 0.34) | mat("VetText", color=(1, 1, 1), roughness=0.3, emissive=(0.5, 0.5, 0.5))
+txt2 = text3d("CLINIC", height=0.12, depth=0.03) | rot(90, 0, 0) | align(x, center, 0) | move(0.20, -0.075, 0.14) | mat("VetText2", color=(0.85, 1.0, 0.9), roughness=0.3, emissive=(0.4, 0.5, 0.4))
+cross_v = box(0.10, 0.03, 0.30) | bevel(all, 0.01, 1) | move(-0.62, -0.07, 0.275) | mat("VetCross", color=(1, 1, 1), roughness=0.3, emissive=(0.5, 0.5, 0.5))
+cross_h = box(0.30, 0.03, 0.10) | bevel(all, 0.01, 1) | move(-0.62, -0.07, 0.275) | mat("VetCross", color=(1, 1, 1), roughness=0.3, emissive=(0.5, 0.5, 0.5))
