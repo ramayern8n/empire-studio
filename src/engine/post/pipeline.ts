@@ -6,6 +6,7 @@ import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
 import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 import { OutputPass } from "three/examples/jsm/postprocessing/OutputPass.js";
 import { ShaderPass } from "three/examples/jsm/postprocessing/ShaderPass.js";
+import { BokehPass } from "three/examples/jsm/postprocessing/BokehPass.js";
 import { GTAOPass } from "three/examples/jsm/postprocessing/GTAOPass.js";
 export interface PostParams {
   /** "none" | "aces" | "agx" | "neutral" | "reinhard" */
@@ -14,6 +15,10 @@ export interface PostParams {
   bloom: { strength: number; radius: number; threshold: number };
   /** ambient occlusion (contact darkening in creases and under feet). radius in studs; omit or intensity 0 = off */
   ao?: { radius: number; intensity: number };
+  /** film grain strength (0.02-0.05 is subtle) */
+  grain?: number;
+  /** depth of field: focus = world distance from the camera to the subject (studs), aperture ~0.0004-0.002, maxblur ~0.006-0.02 */
+  dof?: { focus: number; aperture: number; maxblur: number };
   /** Display-space grade applied after tone mapping + sRGB encoding (like a video grade). */
   grade: {
     saturation: number;
@@ -45,13 +50,15 @@ const GradeShader = {
     uGain: { value: new THREE.Vector3(1, 1, 1) },
     uGamma: { value: 1 },
     uVignette: { value: 0 },
+    uGrain: { value: 0 },
+    uSeed: { value: 0 },
   },
   vertexShader: /* glsl */ `
     varying vec2 vUv;
     void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
   fragmentShader: /* glsl */ `
     uniform sampler2D tDiffuse;
-    uniform float uSaturation, uContrast, uGamma, uVignette;
+    uniform float uSaturation, uContrast, uGamma, uVignette, uGrain, uSeed;
     uniform vec3 uLift, uGain;
     varying vec2 vUv;
     void main() {
@@ -63,6 +70,8 @@ const GradeShader = {
       c = mix(vec3(y), c, uSaturation);
       vec2 d = vUv - 0.5;
       c *= 1.0 - uVignette * dot(d, d) * 2.0;
+      float n = fract(sin(dot(vUv * vec2(1731.0, 1093.0) + uSeed, vec2(12.9898, 78.233))) * 43758.5453);
+      c += (n - 0.5) * uGrain * (1.0 - 0.6 * y);
       gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0);
     }`,
 };
@@ -126,6 +135,7 @@ export function makePipeline(
     ao.blendIntensity = post.ao.intensity;
     composer.addPass(ao);
   }
+  if (post.dof) composer.addPass(new BokehPass(scene, camera, { focus: post.dof.focus, aperture: post.dof.aperture, maxblur: post.dof.maxblur }));
   if (post.bloom.strength > 0) {
     composer.addPass(
       new UnrealBloomPass(new THREE.Vector2(width, height), post.bloom.strength, post.bloom.radius, post.bloom.threshold),
@@ -139,6 +149,8 @@ export function makePipeline(
   grade.uniforms.uGain.value.set(...post.grade.gain);
   grade.uniforms.uGamma.value = post.grade.gamma;
   grade.uniforms.uVignette.value = post.grade.vignette;
+  grade.uniforms.uGrain.value = post.grain ?? 0;
   composer.addPass(grade);
+  (composer as any).userData = { grade };
   return composer;
 }

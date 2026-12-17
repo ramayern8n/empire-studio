@@ -192,7 +192,7 @@ export const buildSparks = (p: Record<string, any>, seed: number): Vfx => {
   const rate = track(p.rateKeys ?? [{ f: 0, v: 1 }]), r = rng(seed), g = new THREE.Group();
   g.position.set(...((p.pos ?? [0, 0, 0]) as [number, number, number]));
   const mat = new THREE.MeshBasicMaterial({ color: new THREE.Color("#ffc040").multiplyScalar(1.7), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, fog: false });
-  const geo = new THREE.BoxGeometry(0.028, 0.6, 0.028);
+  const sz: number = p.size ?? 1, geo = new THREE.BoxGeometry(0.028 * sz, 0.6, 0.028 * sz);   // size: thickness multiplier (default 1 = old look)
   const bits = Array.from({ length: n }, () => {
     const v = dir.clone().add(new THREE.Vector3((r() - 0.5) * 1.3, r() * 0.9, (r() - 0.5) * 1.5)).normalize().multiplyScalar(speed * (0.4 + r()));
     const m = new THREE.Mesh(geo, mat); g.add(m);

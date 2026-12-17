@@ -28,6 +28,7 @@ export class Engine {
   /** `scale` = supersampling factor: the GL canvas is scale x the output size and the host downsamples it */
   constructor(canvas: HTMLCanvasElement, readonly width: number, readonly height: number, program: string, props: Record<string, unknown> = {}, readonly scale = 1) {
     this.renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true, powerPreference: "high-performance" });
+    this.renderer.localClippingEnabled = true;
     this.renderer.setPixelRatio(1);
     this.renderer.setSize(width * scale, height * scale, false);
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -75,6 +76,7 @@ export class Engine {
       let c = this.composers.get(s);
       if (!c) this.composers.set(s, (c = makePipeline(this.renderer, s.scene, s.camera, this.width * this.scale, this.height * this.scale, s.post)));
       applyToneMapping(this.renderer, s.post);
+      const gp = (c as any).userData?.grade; if (gp) gp.uniforms.uSeed.value = (frame * 0.173) % 97;
       c.render();
     } else {
       this.renderer.toneMapping = THREE.ACESFilmicToneMapping;

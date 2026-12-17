@@ -125,3 +125,22 @@ Reusable viral meme sounds & crisp foley (48 kHz mono WAV, normalized, clean tri
 | `gen_balloon_bounce` | 2.00 s | "giant inflated rubber balloon slamming and bouncing twice on outdoor soccer grass with big rubber boing and hollow thump" |
 | `gen_supersonic_kick_boom` | 1.00 s | "powerful soccer cleat kicking a giant pressurized rubber ball followed by a massive cinematic sonic boom explosion and high-speed jet whoosh upward" |
 | `gen_stadium_siuuu_roar` | 1.00 s | "massive roaring soccer stadium crowd cheering wildly with an echoing triumphant celebratory male athlete shout siuuu in the distance" |
+
+
+## speed-foam-cups (2026-12-17, NumPy 48 kHz synthesis, 0 credits)
+| `meme_vine_boom` | 1.15 s | Punchy viral Vine Boom (sharp low-mid knock + deep reverberant 88->33 Hz sub-bass drop) — deadpan side-eye snaps, awkward freezes, hard impact punches |
+
+## speed-door-slam (2026-12-17, NumPy synth, 0 credits)
+| `meme_vine_boom` | 1.45 s | Iconic punchy deep Vine Boom sub-bass drop + transient thump | Side-eye snaps, deadpan reveals, comedic punchlines |
+| `meme_metal_pipe` | 1.90 s | Iconic hollow steel Metal Pipe Falling clang + metallic clatter bounces | Heavy steel impacts, slapstick drops, vault doors |
+
+## vet-escape (2026-12-17, ElevenLabs, 30 credits total; CC0 from Openverse for the two ambiences)
+| Sound | Length | Prompt / source | Use |
+|---|---|---|---|
+| `voz/brian_vet_day` | 2.48 s (speech 2.15 s) | eleven_v4, Brian voice `cIfkIMSXHGM2ae7ndy9C`: "[cheerful] Buddy, today is vet day!" (18 cr) | Plano 1, Brian's line; the word "vet" should land on the cut to the dog's reaction |
+| `gen_vet_dog_whimper` | 1.48 s | "Small chihuahua dog whimpering nervously, short high-pitched cute whine with a tiny gulp, close and dry" (2 cr). Peak only -24 dB: give it +14 dB gain in the mix | Plano 3 |
+| `gen_vet_door_rip` | 2.00 s | "Heavy metal car door being violently ripped off its hinges: loud screeching metal tear, then a big clang as it hits asphalt, cartoon slapstick, close" (3 cr) | Plano 4 |
+| `gen_vet_scrape_loop` | 3.00 s loop | "Steady loop of a flat sheet of metal scraping and sliding on asphalt at speed, continuous grinding with crackling sparks, no impacts, no voice" (5 cr). Peak -15 dB, +6 dB gain | Planos 4 (tail), 6, 7 under the sparks |
+| `gen_vet_sparkle_ding` | 1.00 s | "Single bright cartoon sparkle ding, tiny glint chime for cool sunglasses appearing, clean and short" (2 cr). Peak -25 dB: +15 dB gain | Plano 7, sunglasses |
+| `vet_car_engine_idle` | 10.1 s loop | CC0 'car_idle_loop.wav' by AndrewAlexander (Openverse) | Planos 1–3 |
+| `vet_street_traffic` | 30 s loop | CC0 'Authentic Street Sound Cambodia' by FreeToUseSounds (Openverse) | Ambience, whole Roblox part, low |

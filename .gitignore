@@ -32,3 +32,6 @@ public/map/*.gltf
 public/map/*.glb
 public/map/world.json
 *.blend1
+# heavy media lives on the personal Drive (Empire Studio Assets), not in git
+public/hdri/*.exr
+sfx/_candidates/

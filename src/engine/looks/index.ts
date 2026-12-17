@@ -4,12 +4,15 @@ import { Registry } from "../core/registry";
 import type { PostParams } from "../post/pipeline";
 import { getEnvMap, type EnvPreset } from "./env";
 import { buildSky, type SkyParams } from "./sky";
+import { getHdri } from "./hdri";
 
 export type LookPreset = {
   sky: SkyParams;
   fog: { color: string; density: number };
   /** optional procedural HDRI environment map (PMREM) for real PBR reflections & wrap-around ambient bounce */
-  env?: { preset: EnvPreset; intensity: number };
+  env?: { preset: EnvPreset; intensity: number;
+    /** real Poly Haven .exr in public/hdri/ (overrides the procedural preset); background:true also draws it as the sky; rotY in degrees turns the sun */
+    hdri?: string; background?: boolean; rotY?: number; bgIntensity?: number; bgBlur?: number };
   /** when true, upgrades avatar cloth/denim/skin materials to physical sheen + PBR micro-detail */
   cinemaAvatar?: boolean;
   lights: {
@@ -87,11 +90,22 @@ export const applyLook = (
   shadowExtent = 14,
   renderer?: THREE.WebGLRenderer,
 ) => {
-  scene.add(buildSky(look.sky));
+  const hd = look.env?.hdri && renderer ? getHdri(renderer, look.env.hdri) : null;
+  if (!(hd && look.env?.background)) scene.add(buildSky(look.sky));
   scene.fog = new THREE.FogExp2(look.fog.color, look.fog.density);
   if (look.env && renderer) {
-    scene.environment = getEnvMap(renderer, look.env.preset);
+    scene.environment = hd ? hd.env : getEnvMap(renderer, look.env.preset);
     (scene as any).environmentIntensity = look.env.intensity;
+    if (hd) {
+      const rot = THREE.MathUtils.degToRad(look.env.rotY ?? 0);
+      (scene as any).environmentRotation = new THREE.Euler(0, rot, 0);
+      if (look.env.background) {
+        scene.background = hd.background;
+        (scene as any).backgroundRotation = new THREE.Euler(0, rot, 0);
+        (scene as any).backgroundIntensity = look.env.bgIntensity ?? 1;
+        (scene as any).backgroundBlurriness = look.env.bgBlur ?? 0;
+      }
+    }
   }
   const l = look.lights;
   scene.add(new THREE.HemisphereLight(l.hemi.sky, l.hemi.ground, l.hemi.intensity));
@@ -217,6 +231,33 @@ looks.add("CINEMA_DAY", {
     bloom: { strength: 0.06, radius: 0.4, threshold: 1.22 },
     ao: { radius: 0.7, intensity: 1.2 },
     grade: { saturation: 1.12, contrast: 1.08, lift: [-0.005, -0.005, -0.002], gain: [1.02, 1.0, 0.98], gamma: 0.99, vignette: 0.08 },
+  },
+});
+
+/** CINEMA_DAY_HDRI: CINEMA_DAY with a real Poly Haven sky (partly cloudy) as background + image-based light. Tested 2026-12-17 on funny-grandpa-ramp: real clouds, shadows kept at env 0.45. */
+looks.add("CINEMA_DAY_HDRI", {
+  ...looks.get("CINEMA_DAY"),
+  fog: { color: "#cfe3f4", density: 0.0008 },
+  env: { preset: "outdoorSun", intensity: 0.45, hdri: "kloofendal_48d_partly_cloudy_puresky_2k.exr", background: true, rotY: 0, bgIntensity: 1.25 },
+});
+
+/** CINEMA_GOLDEN: late-afternoon sun (low, warm, long hard shadows), warm haze, strong contrast, fine film grain. Add post.dof per shot for close-ups. */
+looks.add("CINEMA_GOLDEN", {
+  ...looks.get("CINEMA_DAY"),
+  sky: { top: "#3d66b4", horizon: "#ffc088", gradientHeight: 0.4, haze: "#ffd8a6", hazeHeight: 0.06, cloudLight: "#fff0da", cloudDark: "#cf8e7a", cloudCover: 0.3, cloudScale: 1.1, cloudSeed: 7 },
+  fog: { color: "#f2c796", density: 0.0016 },
+  env: { preset: "outdoorSun", intensity: 0.42 },
+  lights: {
+    hemi: { sky: "#ffd9b0", ground: "#5a4630", intensity: 0.3 },
+    key: { color: "#ffc27c", intensity: 3.7, from: [-0.62, 0.34, 0.7], shadow: true, radius: 2.0 },
+    rim: { color: "#a9c8ff", intensity: 0.5, from: [0.6, 0.4, -0.7] },
+  },
+  post: {
+    toneMapping: "agx", exposure: 0.98,
+    bloom: { strength: 0.1, radius: 0.5, threshold: 1.1 },
+    ao: { radius: 0.7, intensity: 1.2 },
+    grade: { saturation: 1.08, contrast: 1.12, lift: [-0.01, -0.012, 0.0], gain: [1.03, 1.0, 0.95], gamma: 0.98, vignette: 0.2 },
+    grain: 0.035,
   },
 });
 

@@ -201,6 +201,10 @@ sets.add("fjordRamp", (scene, p, seed) => {
 
 // funny-paint-hole: Empire Cinema sunlit London pedestrian promenade with 3D cracked stone staircase pit & red double-decker bus
 import { buildLondonStreet, LONDON_STREET_DEFAULTS, type LondonStreetParams } from "./londonStreet";
+import { buildBurgerStand } from "./burgerStand";
+import { buildVetStreet } from "./vetStreet";
+sets.add("burgerStand", (scene, p) => buildBurgerStand(scene, p));
+sets.add("vetStreet", (scene, p) => buildVetStreet(scene, p));
 sets.add("londonStreet", (scene, p) => buildLondonStreet(scene, { ...LONDON_STREET_DEFAULTS, ...(p as Partial<LondonStreetParams>) }));
 
 // funny-my-precious: Empire Cinema supermarket interior & sunny BIG DEAL MART storefront boulevard

@@ -369,5 +369,27 @@
   "kind": "oneshot",
   "seconds": 0.96,
   "check": "chosen by hand: wooden door creak"
+ },
+ "vet_car_engine_idle": {
+  "title": "car_idle_loop.wav",
+  "creator": "AndrewAlexander",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/AndrewAlexander/sounds/369053",
+  "source": "freesound",
+  "query": "car engine idle interior",
+  "kind": "loop",
+  "seconds": 10.09,
+  "check": "loudness spread 0.6 dB"
+ },
+ "vet_street_traffic": {
+  "title": "Authentic Street Sound Cambodia",
+  "creator": "FreeToUseSounds",
+  "licence": "CC0 1.0 (public domain)",
+  "page": "https://freesound.org/people/FreeToUseSounds/sounds/393484",
+  "source": "freesound",
+  "query": "city street traffic ambience",
+  "kind": "loop",
+  "seconds": 30.0,
+  "check": "loudness spread 2.2 dB"
  }
 }

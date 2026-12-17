@@ -1,5 +1,5 @@
 """Renders a long video in parts so that a shutdown only costs the part in progress. Run it again to carry on.
-usage (from the studio folder): .venv/Scripts/python scripts/render_parts.py projects/<name> out/<name>.mp4 [--size 500] [--concurrency 2]
+usage (from the studio folder): .venv/Scripts/python scripts/render_parts.py projects/<name> out/<name>.mp4 [--size 500] [--concurrency 2] [--scale 1.5]
 A props file may be given instead of the project folder (projects/<name>/short1.json) to render that one.
 
 Parts go to out/<name>_parts/ without sound; finished parts are skipped on the next run. When all are there they are
@@ -8,9 +8,10 @@ the script stops: delete the parts folder to render the new version."""
 import sys, os, json, glob, time, hashlib, shutil, subprocess
 import imageio_ffmpeg, cv2
 
-args = sys.argv[1:]; size = 500; conc = 2
+args = sys.argv[1:]; size = 500; conc = 2; scale = "1"
 if "--size" in args: i = args.index("--size"); size = int(args[i + 1]); del args[i:i + 2]
 if "--concurrency" in args: i = args.index("--concurrency"); conc = int(args[i + 1]); del args[i:i + 2]   # 1 when Chrome runs out of memory on heavy fire shots
+if "--scale" in args: i = args.index("--scale"); scale = args[i + 1]; del args[i:i + 2]   # 1.5 on a 720x1280 project gives 1080x1920
 if len(args) != 2: sys.exit(__doc__)
 proj, out = args
 final = (proj if proj.endswith(".json") else os.path.join(proj, "final.json")).replace("\\", "/")
@@ -20,7 +21,7 @@ audio = os.path.join("public", fin["audio"])
 if not os.path.exists(audio): sys.exit(f"mixed audio not found: {audio}")
 parts = os.path.splitext(out)[0] + "_parts"; os.makedirs(parts, exist_ok=True)
 
-digest = hashlib.sha1(open(final, "rb").read()).hexdigest() + f" size={size}"
+digest = hashlib.sha1(open(final, "rb").read()).hexdigest() + f" size={size} scale={scale}"
 mark = os.path.join(parts, "final.sha1")
 if os.path.exists(mark) and open(mark).read() != digest: sys.exit(f"final.json or --size changed since these parts were rendered. Delete {parts} and run again.")
 open(mark, "w").write(digest)
@@ -40,7 +41,7 @@ for k, (a, b) in enumerate(ranges):
         print(f"part {k + 1}/{len(ranges)} already done", flush=True); continue
     tmp = path[:-4] + ".tmp.mp4"; t0 = time.time()
     print(f"part {k + 1}/{len(ranges)}: frames {a}-{b} started {time.strftime('%H:%M')}", flush=True)
-    cmd = f'npx remotion render src/index.ts Final "{tmp}" --props={final} --gl=angle --crf=16 --concurrency={conc} --timeout=180000 --muted --frames={a}-{b}'
+    cmd = f'npx remotion render src/index.ts Final "{tmp}" --props={final} --gl=angle --crf=16 --concurrency={conc} --timeout=180000 --muted --scale={scale} --frames={a}-{b}'
     with open(f"{parts}/part_{k:02d}.log", "w", encoding="utf-8") as log:
         r = subprocess.run(cmd, shell=True, stdout=log, stderr=subprocess.STDOUT, env=env)
     if r.returncode: sys.exit(f"part {k + 1} failed; see {parts}/part_{k:02d}.log")

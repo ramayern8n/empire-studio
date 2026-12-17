@@ -206,6 +206,7 @@ export const buildPupDog = (p: Record<string, any>): Vfx => {
   const kind = (p.kind as string) ?? "corgi", B = BREEDS[kind];
   if (!B) throw new Error(`pupDog: unknown kind "${kind}". Known: ${Object.keys(BREEDS).join(", ")}`);
   const root = new THREE.Group(), body = new THREE.Group(), inner = new THREE.Group();
+  root.name = "Pup_Root"; body.name = "Pup_Body"; inner.name = "Pup_Inner";
   root.add(body); body.position.fromArray(B.pivot); body.add(inner); inner.position.fromArray(B.pivot).negate();
   const std = (color: string, rough = 0.62, glow = 0.07) => new THREE.MeshStandardMaterial({ color, roughness: rough, emissive: new THREE.Color(color), emissiveIntensity: glow });
   const skin = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.66, emissive: kind === "husky" ? "#10141c" : "#3a1c08", emissiveIntensity: kind === "husky" ? 0.08 : 0.16 });
@@ -218,7 +219,7 @@ export const buildPupDog = (p: Record<string, any>): Vfx => {
   add(inner, (GEO[kind + "B"] ??= meshSdf(B.body, B.bodyColor, B.bodyBox[0], B.bodyBox[1], 0.045)), skin);
 
   // ---------------- head
-  const head = new THREE.Group(); head.position.fromArray(B.headAt); head.rotation.order = "YXZ"; inner.add(head);
+  const head = new THREE.Group(); head.position.fromArray(B.headAt); head.rotation.order = "YXZ"; inner.add(head); head.name = "Pup_Head";
   add(head, (GEO[kind + "H"] ??= meshSdf(B.head, B.headColor, B.headBox[0], B.headBox[1], 0.03)), skin);
   const front = (x: number, y: number, out = 0) => onFront(B.head, x, y, out);
   // nose: a soft black button with two nostrils and a gleam
@@ -257,6 +258,20 @@ export const buildPupDog = (p: Record<string, any>): Vfx => {
     return { s, eyeball, hinge, brow, by };
   });
 
+  // sunglasses (param `shades`: frame from which they are on): dark lenses with a gold rim and a glint, bridge across the nose
+  const shadesG = new THREE.Group(); head.add(shadesG); shadesG.visible = false;
+  {
+    const lensMat = new THREE.MeshStandardMaterial({ color: "#0a0a0f", roughness: 0.12, metalness: 0.35 }), gold = std("#e2b93c", 0.35, 0.12);
+    const lensR = B.eye.r * 1.75, pts: THREE.Vector3[] = [];
+    for (const s of [-1, 1]) {
+      const at = front(s * B.eye.x, B.eye.y), z = at.z + B.eye.r * 0.62;
+      const lens = add(shadesG, ball(1), lensMat, at.x, at.y, z); lens.scale.set(lensR, lensR * 0.86, 0.06);
+      const rim = add(shadesG, new THREE.TorusGeometry(1, 0.075, 8, 32), gold, at.x, at.y, z + 0.03); rim.scale.set(lensR, lensR * 0.86, 1);
+      const glint = add(shadesG, new THREE.PlaneGeometry(0.05, lensR * 1.1), new THREE.MeshBasicMaterial({ color: "#ffffff", transparent: true, opacity: 0.55 }), at.x - s * lensR * 0.3, at.y + 0.02, z + 0.065); glint.rotation.z = -0.5 * s;
+      pts.push(new THREE.Vector3(at.x, at.y, z));
+    }
+    const bridge = add(shadesG, new THREE.CapsuleGeometry(0.03, Math.abs(pts[1].x - pts[0].x) - lensR * 1.6, 4, 8), gold, 0, pts[0].y + 0.03, pts[0].z + 0.02); bridge.rotation.z = Math.PI / 2;
+  }
   // ears: a soft leaf shape with a pink inside
   const leaf = (h: number, w: number) => new THREE.LatheGeometry(Array.from({ length: 18 }, (_, i) => {
     const t = i / 17;
@@ -280,7 +295,7 @@ export const buildPupDog = (p: Record<string, any>): Vfx => {
   });
 
   // tail
-  const tail = new THREE.Group(); inner.add(tail);
+  const tail = new THREE.Group(); inner.add(tail); tail.name = "Pup_Tail";
   if (B.tail === "nub") {
     tail.position.set(0, 2.24, -1.18);
     add(tail, ball(1), std(CORGI_ORANGE), 0, 0.05, -0.08).scale.set(0.2, 0.24, 0.24);
@@ -376,6 +391,7 @@ export const buildPupDog = (p: Record<string, any>): Vfx => {
     tongue.visible = !!now.tongue && open > 0.1;
     tongue.position.y = my - 0.01 - open * 0.14; tongue.scale.set(mw * 0.46, 0.03 + open * 0.015, 0.14);
     const back = m(before.ears, now.ears);
+    shadesG.visible = p.shades !== undefined && f >= (p.shades as number);
     for (const e of ears) {
       const twitch = (f + (e.s > 0 ? 11 : 40)) % 93 < 6 ? Math.sin((((f + (e.s > 0 ? 11 : 40)) % 93) / 6) * Math.PI) * 0.14 : 0;
       e.g.rotation.set(-back * 0.9 - twitch * 0.4, e.s * 0.22, -e.s * (B.ear.tilt + back * 0.55 + twitch));

@@ -20,6 +20,8 @@ import { buildBalanceBike, buildBeetle, buildBikeDust } from "./beetleBike";
 import { buildAlien, buildSoundRings, buildTractorBeam, buildUfo } from "./ufo";
 import { buildPupDog } from "./pupDogs";
 import { buildEarSteam, buildFishLine, buildKitten, buildSushi } from "./sushiCat";
+import { buildGlb } from "./glbProp";
+import { buildCrumbs } from "./crumbs";
 import { buildGasFlash, buildHouseBlast } from "./blast";
 import { buildBirthdayCake, buildFartPuff } from "./party";
 import { buildFish } from "./fish";
@@ -70,6 +72,9 @@ const additive = (map: THREE.Texture, color: THREE.Color) => new THREE.SpriteMat
 // ---------------------------------------------------------------- embers
 // Rising sparks in a box that wraps around its centre: an endless field with no state. On the reference they are
 // bright yellow teardrops, 4-14 px far away and soft ovals up to ~100 px close to the lens.
+vfx.add("glb", (p) => buildGlb(p));
+vfx.add("img", (p) => buildGlb(p));
+vfx.add("crumbs", (p, seed) => buildCrumbs(p, seed));
 vfx.add("embers", (p, seed) => {
   const n = p.count ?? 450, box: [number, number, number] = p.box ?? [60, 30, 60], centre: [number, number, number] = p.centre ?? [0, 12, 0];
   const r = rng(seed), base = new Float32Array(n * 3), rnd = new Float32Array(n * 4);

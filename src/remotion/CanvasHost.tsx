@@ -4,6 +4,8 @@
 // Motion blur: the engine is drawn at N sub-frame times and the 2D canvas keeps their running average, which gives
 // the stepped multi-sample smear measured on the reference. Supersampling: the 2D copy downsamples the GL canvas.
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { hdrisIn, preloadHdri } from "../engine/looks/hdri";
+import { glbsIn, imgsIn, preloadGlb, preloadImg } from "../engine/vfx/glbProp";
 import { AbsoluteFill, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Engine } from "../engine/Engine";
 import "../engine/programs";
@@ -35,8 +37,8 @@ export const CanvasHost: React.FC<{ program: string; props?: Record<string, unkn
     setInfo(s);
     };
     const maps = mapsIn(props);
-    if (maps.length) preloadMap(maps, staticFile).then(start).catch((err) => { console.error(err); throw err; });
-    else start();
+    const hdris = hdrisIn(props);
+    Promise.all([maps.length ? preloadMap(maps, staticFile) : null, hdris.length ? preloadHdri(hdris, staticFile) : null, glbsIn(props).length ? preloadGlb(glbsIn(props), staticFile) : null, imgsIn(props).length ? preloadImg(imgsIn(props), staticFile) : null]).then(start).catch((err) => { console.error(err); throw err; });
     return () => { dead = true; engine.current?.dispose(); engine.current = null; };
   }, [width, height, program, scale]);
 

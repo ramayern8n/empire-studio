@@ -146,6 +146,42 @@
       "voice_name": "Caliph - Upbeat Gamer",
       "approved": true,
       "direction": "IShowSpeed: streamer/gamer americano jovem, hiper energetico, explosivo, risada alta e gritos comicos (aprovada em 2026-12-17)"
+    },
+    "cristiano": {
+      "voice_id": "",
+      "voice_name": "",
+      "approved": false,
+      "direction": "Cristiano Ronaldo (cameo #7): adulto confiante e calmo, ingles com leve sotaque portugues; 2 falas no Ep.1 + SIIIUUU! (candidatas listadas 2026-12-17, aguardando escolha do dono)",
+      "candidates": [
+        {
+          "voice_id": "IFVzyL99EIKUYG49VeAd",
+          "name": "NPG - English with slight European Portuguese accent"
+        },
+        {
+          "voice_id": "BQphQtFJJQbNJ2aSC6QE",
+          "name": "Thalisson - warm, friendly Brazilian accent"
+        }
+      ]
+    },
+    "mrbeast": {
+      "voice_id": "",
+      "voice_name": "",
+      "approved": false,
+      "direction": "MrBeast (cameo): youtuber americano jovem, animado e direto; 1 fala no Ep.1 (candidatas listadas 2026-12-17, aguardando escolha do dono)",
+      "candidates": [
+        {
+          "voice_id": "ETweXjT8VLS7zRMHnM65",
+          "name": "Noah - Youtuber American male voice"
+        },
+        {
+          "voice_id": "6AeMEyThQGg0j3LDTqnQ",
+          "name": "Chase - Digital Content & Storytelling"
+        },
+        {
+          "voice_id": "NbwUXrHWHf4AU3TvmqfP",
+          "name": "Zeko - Cheerful & Friendly"
+        }
+      ]
     }
   }
 }

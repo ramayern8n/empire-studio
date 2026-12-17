@@ -1902,3 +1902,33 @@ clips.add("roofPetPrecious", {
     headRoll: [{ f: 0, v: -5 }, { f: 22, v: 5, ease: "sine" }, { f: 44, v: -5, ease: "sine" }],
   },
 });
+
+// ---- paper_burger (acting from the reference: two hands on the card, a real bite with the head, chewing, showing the card, pulling the poster burger)
+const CARD_CHEST = [62, -8, 30, 82], CARD_MOUTH = [94, -12, 40, 118], CARD_SHOW = [72, -10, 28, 66], REACH_UP = [100, -4, 8, 14], PULL_BACK = [64, -8, 18, 78];
+const sm = (a: [number, number][]) => a.map(([f, v]) => ({ f, v, ease: "smooth" as const }));
+clips.add("burgerBite", { tracks: { ...armPoses([[0, CARD_CHEST], [6, CARD_CHEST], [14, CARD_MOUTH], [19, CARD_MOUTH], [28, CARD_CHEST], [39, CARD_CHEST]]),
+  headPitch: sm([[0, 0], [8, -5], [14, 16], [18, 16], [23, -2], [32, 3], [39, 2]]), headRoll: sm([[0, 0], [11, -9], [18, -9], [26, 0]]), torsoPitch: sm([[0, 0], [12, 7], [18, 7], [26, 0]]) } });
+clips.add("burgerChew", { tracks: { ...armPoses([[0, CARD_CHEST]]),
+  headPitch: [{ f: 0, v: 4 }, { f: 3, v: 7, ease: "sine" }, { f: 6, v: 3, ease: "sine" }, { f: 9, v: 7, ease: "sine" }, { f: 12, v: 3, ease: "sine" }, { f: 15, v: 7, ease: "sine" }, { f: 18, v: 3, ease: "sine" }, { f: 23, v: 5, ease: "sine" }],
+  headRoll: [{ f: 0, v: -4 }, { f: 12, v: 4, ease: "sine" }, { f: 23, v: -3, ease: "sine" }] } });
+clips.add("burgerShow", { tracks: { ...armPoses([[0, CARD_SHOW], [10, CARD_SHOW], [18, CARD_SHOW]]), headPitch: sm([[0, 12], [18, 10]]), torsoPitch: sm([[0, 4], [18, 6]]) } });
+clips.add("burgerEyeSide", { tracks: { ...armPoses([[0, CARD_CHEST]]), headYaw: sm([[0, 0], [8, 0], [16, 34], [22, 34]]), headRoll: sm([[0, 0], [16, -4]]), headPitch: sm([[0, 2], [16, -1]]) } });
+clips.add("burgerPull", { tracks: { ...armPoses([[0, REACH_UP], [10, REACH_UP], [24, PULL_BACK], [27, PULL_BACK]]), torsoPitch: sm([[0, 6], [10, 8], [24, -8], [27, -6]]), headPitch: sm([[0, 0], [24, -6]]) } });
+clips.add("burgerPat", { tracks: { ...armPoses([[0, [30, -8, 20, 30]], [6, [64, -8, 20, 36]], [10, [78, -8, 20, 36]], [14, [64, -8, 20, 36]], [18, [78, -8, 20, 36]], [24, [40, -8, 20, 30]]], ["R"]),
+  "L.shoulderPitch": sm([[0, 0], [8, 22]]), "L.elbow": sm([[0, 10], [8, 70]]), headRoll: sm([[0, 0], [10, 5]]) } });
+
+// ---- paper_burger v4: ONE continuous acting take (frames count from the start of the first shot; later shots start the clip with a negative `at`)
+// the burger is held low with both hands, lifted to the mouth, bitten once at ~f25 (original audio crunch 4.3 s), lowered, chewed (loud chew f66-76), eyes slide to the poster ~f85-100
+const BH = [56, -10, 30, 84], BMOUTH = [98, -12, 40, 122], BLOW = [52, -10, 30, 78];
+clips.add("burgerSeq", { tracks: { ...armPoses([[0, BH], [9, BH], [21, BMOUTH], [27, BMOUTH], [38, BH], [100, BH], [112, BLOW]]),
+  headPitch: sm([[0, 14], [9, 12], [14, -6], [22, -6], [27, 15], [34, 4], [40, 6], [62, 5], [66, 9], [70, 4], [74, 9], [78, 5], [100, 4]]),
+  headRoll: sm([[0, 0], [10, 0], [18, -8], [27, -8], [36, 0], [66, 3], [72, -3], [78, 2], [90, 0], [100, -4]]),
+  headYaw: sm([[0, 0], [80, 0], [90, 30], [112, 30]]),
+  torsoPitch: sm([[0, 2], [12, -3], [24, 8], [34, 0], [100, 0]]) } });
+
+// paper_burger v4: S10, he turns to the giant burger next to him and bites it (original at ~12.4-12.6 s = local f43-50 of the last shot)
+clips.add("burgerGiantBite", { tracks: { ...armPoses([[0, [4, -6, 20, 14]]]),
+  headYaw: sm([[0, 0], [38, 0], [44, 12], [49, 12], [56, 0]]),
+  headPitch: sm([[0, 2], [38, 2], [44, 22], [48, 34], [51, 18], [55, 10], [58, 16], [61, 8], [64, 14], [68, 6], [76, 2]]),
+  headRoll: sm([[0, 0], [40, 0], [46, -2], [56, 0]]),
+  torsoPitch: sm([[0, 0], [38, 0], [46, 14], [49, 11], [53, 6], [60, 0]]) } });

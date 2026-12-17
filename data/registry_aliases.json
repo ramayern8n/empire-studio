@@ -362,5 +362,7 @@
       "brian",
       "sport"
     ]
-  }
+  },
+  "object:cardboard_01": {"aliases": ["carro amarelo", "fantasia de carro", "drift car", "cardboard car", "carrinho de papelão"], "tags": ["Sculta", "drift", "library/cardboard_01"]},
+  "object:drift_shades": {"aliases": ["óculos escuros", "oculos", "shades", "sunglasses", "Mini Brian drift"], "tags": ["Sculta", "drift", "library/drift_shades"]}
 }

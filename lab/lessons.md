@@ -7,6 +7,11 @@ Remove a lesson that turned out to be wrong, and say so in the report.
 
 ## Open
 
+From "Speed Turkish Tea Prank Remix (041)" (2026-12-17 — Blender 5.2 Cycles OptiX RTX 4060):
+- **Prevent RTX 4060 8 GB VRAM swap & Cycles OptiX shader re-sync during lip-sync renders:** calling `cc.set_canonical_face()` every frame re-links `ShaderNode` sockets and triggers OptiX re-sync (~2 min/frame when VRAM > 6 GB on heavy Poly Haven sets). Cache `_last_face_expr` and only swap `tex.image = img` when changed, plus enable `scene.render.use_simplify = True` + `scene.cycles.texture_limit_render = "1024"` and render 1080p in clean 140-frame chunks (`15–20 s/frame` steady, zero VRAM swap).
+- **Canonical character facing sign (`rot_z_deg`):** with `rot_z_deg = 0` facing camera (`-Y`), **negative `rot_z_deg`** turns character LEFT (`-X` on screen) and **positive `rot_z_deg`** turns RIGHT (`+X` on screen). Verify gaze/carry direction on the very first Look Board!
+- **Always force `-ar 48000` after `loudnorm` and concat with `filter_complex concat=n=2:v=1:a=1`:** FFmpeg `loudnorm` upsamples to 96 kHz internally and `-f concat -c copy` produces a non-monotonic DTS warning at the real-clip/3D seam.
+
 From "Empire Cinema 2.5 + Sculta Hybrid & BlackBunny Benchmark" (2026-12-16 — MANDATORY FOR GEMINI, CLAUDE & GPT):
 - **Read `docs/empire-cinema-master-playbook.md` first:** holds the full tool matrix (Sculta vs Blender vs Poly Haven), hair physics, Blender 5.2 compositor, camera/impact frames, cinema HUDs/title cards, RTX 4060 benchmarks, and 70–80% quota-saving rules.
 - **Sculta FIRST for props, machines, furniture, vehicles & bosses (`assets/props/sculta/*.{sculta,glb}`):** compiles watertight in ~200 ms with 5× fewer tokens than raw `bpy` mesh scripts; import in 1 line via `sculta_props.load_prop(...)` (never boost glTF `Emission Strength` unless `em_str > 0.05` or explicit emissive material name!).
@@ -257,3 +262,9 @@ Earlier:
 - **Semi-realistic water & wood beat flat Roblox shaders (`fjordWater`, `makeWetRampWoodPbr`, `cinemaSplash`):** replacing Voronoi cyan rings with an anisotropic horizontal-wave Schlick Fresnel shader (`fjordWater`) + continuous longitudinal weathered oak geometry (`clearcoat: 0.44`, bolt rows, wet streaks) + smooth-shaded moody spruce/granite mountains + multi-scale misty `cinemaSplash` jumped visual quality to Pixar/Blender level while rendering *faster* (1m54s for 528 frames!).
 - **Guard scaffolding cross-ties against curved surfaces:** only spawn horizontal cross-beams when `cy < topY - 1.35` so no truss bar ever pokes through the front of a curved ramp.
 - **Cartoon treadmill slip-in-place (`rampSlipInPlace`):** adding a 0.4–0.6 s frantic leg-spinning wobble on the grease right before wiping out elevates physical comedy massively.
+
+
+## Speed's Giant SIUUU Foam Cup (`speed_foam_cups`, 2026-12-17 — Empire Cinema 2.5 Blender 5.2 Cycles OptiX)
+- **Zero-clipping blocky hand grip on top-handle Sculta tools (`prop_leaf_blower`):** locking `cc.get_hand_world_pos(char, "L")` directly to the handle center (`Z=0.325`) causes Roblox's thick chunky hand block (`~0.16 m`) to clip through the handle into the tool body beneath. Offset the anchor by `+half_hand_thickness` along the handle normal (`local Z = 0.385` at `scale = 0.92`) and swing `shoulder_L` outward (`+34° Y`, `-132° X`) so the palm rests cleanly on top of the grip while keeping the face 100% unobstructed and the barrel clearly above the target.
+- **Parented child coordinates in Blender:** when parenting foam puffs to `foam_dome` (already at `Z = dome_z`), always place children in **local coordinates (`Z ≈ 0`)** — passing world `dome_z` doubles the Z offset and makes puffs float overhead!
+- **Bulletproof chunked Cycles OptiX rendering on shared RTX 4060:** skip existing valid PNGs (`> 50 KB`), enable `use_motion_blur = True` ONLY on high-speed action shots (`S6`), keep chunks to `~60–65` frames with 1–2 automatic retries (`Start-Sleep 8`) so VRAM flushes cleanly and renders survive sibling GPU load or server restarts with zero lost frames.
