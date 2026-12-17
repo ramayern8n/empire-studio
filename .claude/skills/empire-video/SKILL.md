@@ -10,7 +10,7 @@ Objetivo do canal: **qualidade que os outros canais de Roblox não têm** (hist�
 ```
 CAMADA 1  núcleo      empire-core            regras comuns (elenco, voz, som, gates, Drive)
 CAMADA 2  formato     empire-format-*        COMO contar (roteiro, ritmo, estrutura)
-CAMADA 3  rota        empire-route-*         COM O QUE renderizar (Código / Blender)
+CAMADA 3  rota        rota (Código / Blender) COM O QUE renderizar — ver tabela abaixo
 ```
 O formato produz **dados** (roteiro, `shots.json`, `words.json`, áudio). A rota só transforma dados em imagem. Assim o mesmo roteiro serve para qualquer rota e para o Mac.
 
@@ -34,7 +34,7 @@ O formato produz **dados** (roteiro, `shots.json`, `words.json`, áudio). A rota
 
 Regras de desempate: **Mac → Código** (Blender só para cenário e props). **GPU ocupada → Código.** **Dúvida → a mais rápida e peça look board.**
 
-> **Roblox Studio foi DESCARTADO pelo dono em 17/12/2026** (visual feio; o vídeo de referência não foi feito nele). Não use `empire-route-studio`. Rotas válidas: só Código e Blender.
+> **Roblox Studio foi DESCARTADO pelo dono em 17/12/2026** (visual feio; o vídeo de referência não foi feito nele). Rotas válidas: só Código e Blender.
 
 ## Pergunta 3 — diga ao dono em 1 frase
 Exemplo: "Isto é uma Historinha; vou renderizar pela rota Código (rápida, sai igual no Mac) e fazer o roteiro em 400 palavras com gancho e cliffhanger."

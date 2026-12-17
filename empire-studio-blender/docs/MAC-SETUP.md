@@ -48,7 +48,7 @@
 
 - **No Mac todo vídeo sai pela rota Código** (Remotion + Three.js, Chrome headless em Metal). Short 1080×1920 em ~2–3 min, mesmo elenco canônico do Blender (`empire-studio/data/cast.json` é a fonte). Guia de escolha e números medidos: `empire-studio/docs/escolher-rota-codigo-ou-blender.md`.
 - Blender no Mac só para **cenário e props** (Sculta/.blend) e look boards pequenos; render pesado de Blender fica no PC.
-- A rota "Roblox Studio em tempo real" foi **descartada** pelo dono em 17/12/2026: só existem Código e Blender. Ignore a skill `empire-route-studio`.
+- A rota "Roblox Studio em tempo real" foi **descartada** pelo dono em 17/12/2026: só existem Código e Blender.
 - As skills de roteamento (`empire-video`, `empire-core`, `empire-format-historinha`, `empire-format-episode`) vêm no clone `studio-root`, na pasta `.claude/skills/`; o Claude Code as carrega sozinho dentro de "Empire studio videos". Para qualquer vídeo, comece por `empire-video`.
 - Cada vez que for começar um vídeo: escolha a rota e diga ao dono em 1 frase (no Mac, a resposta é sempre Código).
 

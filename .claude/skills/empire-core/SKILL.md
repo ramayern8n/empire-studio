@@ -1,6 +1,6 @@
 ---
 name: empire-core
-description: Regras comuns a TODO vídeo da Empire Studios, independentes de formato e rota — identidade, elenco canônico (Brian), vozes e áudio, idioma, aprovações, cota de IA, entrega no Drive. Carregue junto com qualquer skill empire-format-* ou empire-route-*.
+description: Regras comuns a TODO vídeo da Empire Studios, independentes de formato e rota — identidade, elenco canônico (Brian), vozes e áudio, idioma, aprovações, cota de IA, entrega no Drive. Carregue junto com qualquer skill empire-format-*.
 ---
 
 # Empire Core — o que vale sempre (criado em 2026-12-17)

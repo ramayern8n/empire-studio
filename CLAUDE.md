@@ -45,7 +45,7 @@ Cada arquivo traz índice numerado, nome do arquivo, título, descrição/tags d
 
 # Roteamento de skills de vídeo
 
-- **Roteador (2026-12-17):** para QUALQUER vídeo, carregue primeiro a skill `empire-video` (em `.claude/skills/`): ela decide formato (`empire-format-historinha`, `empire-format-episode`, remix) e rota de render (`empire-route-studio` = Roblox Studio em tempo real, Código ou Blender) e usa `empire-core` para regras comuns. As skills `empire-studios-*` abaixo continuam valendo como detalhe de remix e de elenco.
+- **Roteador (2026-12-17):** para QUALQUER vídeo, carregue primeiro a skill `empire-video` (em `.claude/skills/`): ela decide formato (`empire-format-historinha`, `empire-format-episode`, remix) e rota de render (Código ou Blender; a rota Roblox Studio foi descartada) e usa `empire-core` para regras comuns. As skills `empire-studios-*` abaixo continuam valendo como detalhe de remix e de elenco.
 - **Padrão:** se o usuário mandar um clipe ou pedir um vídeo normal sem citar outro estilo, use `empire-studios-funny-remix` (clipe viral + versão Roblox) ou `empire-studios-story-video` (história narrada com o Brian).
 - **Apoio técnico:** `remotion-best-practices` e `motion-design` (timing/easing/Disney; ignorar Creator MCP) podem apoiar nos bastidores sem mudar a identidade da Empire Studios.
 - **`cinetic` (só sob demanda):** nunca ative por padrão nos Shorts Roblox e nunca imponha as regras editoriais do `cinetic` (sem shake/flash/ALL CAPS) sobre eles. Só use quando o usuário pedir explicitamente esse estilo (launch film, UI demo, tipografia cinética, vinheta/trailer editorial) ou aprovar uma sugestão sua.

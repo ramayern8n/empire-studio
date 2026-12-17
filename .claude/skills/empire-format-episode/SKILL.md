@@ -17,11 +17,11 @@ Ideia: o episódio longo é escrito já em **células de ~1 min**, cada uma com 
 1. Roteiro do episódio dividido em células → ✋ aprovação.
 2. Voz por célula (ElevenLabs, estimativa + "sim"; reaproveite faixas).
 3. `shots.json` por célula com **duas câmeras**: `cam16x9` e `cam9x16` (mesma ação, enquadramento diferente; no vertical os rostos sobem e os fundos ficam mais fechados).
-4. Render 16:9 do episódio → render 9:16 de cada célula pela mesma rota. Na rota Studio isso é só regravar a mesma cena com outro viewport/câmera (minutos). Em Blender seria caro; por isso a rota Studio ou Código é a padrão aqui.
+4. Render 16:9 do episódio → render 9:16 de cada célula pela mesma rota. Na rota Código isso é só renderizar a mesma cena com outra câmera (minutos). Em Blender seria caro; por isso a rota Código é a padrão aqui.
 5. Pós: legenda, SFX, música em cena-chave. Episódio vai para `Videos longos`; cada célula para `Shorts` ou `Historinhas` (≥ 60 s).
 6. Plano herói em Blender só se o dono pedir e a GPU estiver livre (corte híbrido a 30 fps).
 
 ## Regras
 - Mesmo elenco, mesmos sets e mesma luz no 16:9 e no 9:16: o corte entre os dois não pode mudar a cara do mundo.
 - Cada célula termina em cliffhanger de novela, nunca "no próximo Short".
-- Escrita e ritmo: `empire-format-historinha`. Render: `empire-route-studio`. Gates e economia: `empire-video`.
+- Escrita e ritmo: `empire-format-historinha`. Rota de render: `empire-video` (Código ou Blender). Gates e economia: `empire-video`.
