@@ -51,3 +51,30 @@ export const buildBib = (color: string) => {
   mesh(grp, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(strap.map((p) => new THREE.Vector3(...p))), 30, 0.05, 6), trim);
   return grp;
 };
+
+/** a police cap: a flared saucer crown on a band, a black peak, a gold badge. Sits on the head (origin at the chin, +z = the face) */
+export const buildPoliceCap = (color: string) => {
+  const grp = new THREE.Group(), cloth = matte({ color, roughness: 0.85 }), dark = matte({ color: "#15161c", roughness: 0.45, metalness: 0.15 }), gold = matte({ color: "#e8b02c", roughness: 0.35, metalness: 0.55 });
+  const band = new THREE.Mesh(new THREE.CylinderGeometry(0.74, 0.76, 0.34, 32), dark); band.position.set(0, 1.12, -0.02); band.scale.z = 0.93; band.castShadow = true; grp.add(band);
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 0.74, 0.3, 32), cloth); body.position.set(0, 1.4, -0.02); body.scale.z = 0.95; body.castShadow = true; grp.add(body);
+  const top = new THREE.Mesh(new THREE.CylinderGeometry(0.88, 0.8, 0.12, 32), cloth); top.position.set(0, 1.6, -0.02); top.scale.z = 0.98; top.castShadow = true; grp.add(top);
+  mesh(grp, rblock(0.92, 0.05, 0.5, 0.02), dark, [0, 1.0, 0.8], [0.18, 0, 0]);          // the peak
+  mesh(grp, new THREE.CylinderGeometry(0.16, 0.16, 0.05, 6), gold, [0, 1.4, 0.77], [Math.PI / 2, 0, 0]);  // the badge
+  mesh(grp, rblock(0.08, 0.08, 0.04, 0.01), gold, [0.3, 1.12, 0.71]);                    // chin-strap button
+  return grp;
+};
+
+/** a police badge: a gold shield with a darker inner shield and a star, pinned on the wearer's right of the chest (screen left) */
+export const buildPoliceBadge = (color: string) => {
+  const grp = new THREE.Group(), gold = matte({ color, roughness: 0.28, metalness: 0.7 }), inner = matte({ color: shade(color, -0.3), roughness: 0.4, metalness: 0.5 });
+  const shield = (w: number, h: number, depth: number) => {
+    const sh = new THREE.Shape(); sh.moveTo(-w / 2, h / 2); sh.lineTo(w / 2, h / 2); sh.lineTo(w / 2, -h * 0.1); sh.quadraticCurveTo(w / 2, -h / 2, 0, -h / 2); sh.quadraticCurveTo(-w / 2, -h / 2, -w / 2, -h * 0.1); sh.closePath();
+    const g = new THREE.ExtrudeGeometry(sh, { depth, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.02, bevelSegments: 2 }); return g;
+  };
+  const x = -0.55, y = 3.0, z = 0.6;
+  mesh(grp, shield(0.5, 0.6, 0.03), gold, [x, y, z]);
+  mesh(grp, shield(0.38, 0.47, 0.03), inner, [x, y - 0.01, z + 0.04]);
+  const star = new THREE.Shape(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 0.07 : 0.17, a = Math.PI / 2 + (i * Math.PI) / 5; const px = Math.cos(a) * r, py = Math.sin(a) * r; if (i) star.lineTo(px, py); else star.moveTo(px, py); } star.closePath();
+  mesh(grp, new THREE.ExtrudeGeometry(star, { depth: 0.02, bevelEnabled: false }), gold, [x, y + 0.02, z + 0.08]);
+  return grp;
+};

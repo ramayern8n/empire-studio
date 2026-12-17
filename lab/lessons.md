@@ -106,3 +106,14 @@ Earlier:
 - **Refine in rounds, with a sheet, before the render** (funny-remix pilot, 2026-12-08). A set built in one pass was "muito pobre"; two review-sheet rounds (8 views, ask "good or refine?") made the video "MUITO melhor". Applies to every new or changed character, set, object and effect: `references/refinement-loop.md` in both skills. Never mark an item done yourself.
 - **Fire is the weak effect** (`flame` too thin, `fireColumn` reads as a glow): build real flames and show an effect sheet before a key shot depends on it.
 - **Render fire shots with `--concurrency 1`** on the 1 GB card.
+
+## Dog-police remix (2026-12-10): what the second pilot taught
+- **Approved by the user after 3 review rounds + 2 video versions.** Output `out/funny-dog-police.mp4`; project in `projects/funny-dog-police/` (`make_final.py` with global chase functions sampled per shot, `mix_audio.py` with numpy-synthesised sounds).
+- **The main character must be recognisable, not just present.** Round 1 put Josh/Brian-lookalikes in generic uniforms and the user rejected it. What worked: Brian keeps his own cap (backwards, ES logo), hair and varsity jacket, plus ONE role detail (`policeBadge`). Other cast members keep a role uniform.
+- **Cartoon animal checklist** (dog v2): tapered limbs with round joint spheres (open cylinder ends look torn), floppy ears, collar, expressive brows with an asymmetric raised brow, eyelids as hemispheres, eyes not too big, a named face list (serious, smirk, cheeky, wow, scared, silly) and a pupil glance toward the other character.
+- **Hands must grip**: put the grip target on the handlebar axis and scale the fist around it; elbows out.
+- **Props must not hide the face**: a megaphone held at arm's length toward a front camera covers the face; hold it low and to the side.
+- **Reaction ending**: keep the shock to the last frame (`surprised`, eyes up). `amazed` reads as a smile; a laugh made the user say it was less funny. Hands-to-cheeks hides the face from a front camera, so do not use `sitCheek` for close-ups.
+- **Camera limits on `cityAvenue`**: buildings start at |z| = 19, so keep cameras at |z| <= 17.5; lamp poles stand every 38 studs at z = +-14.2 and ruin low cameras (shift the camera x past them or put it on the far side).
+- **Pipeline slips**: face lists in a shot are SHOT-LOCAL frames, global frames are only for the motion functions; an effect that runs past its last key extrapolates (the bird grew huge): add a holding key; no scipy in the studio venv (use numpy FFT masks for filters).
+- **Speed**: the Roblox part rendered in about 1.5 min with `--concurrency 1`; boards in about 70 s.

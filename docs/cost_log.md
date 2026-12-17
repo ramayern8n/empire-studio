@@ -26,3 +26,10 @@ number of rounds. The point is to learn what creating one item really costs befo
 - Wall time: note the clock at the start and end of the step.
 - Rounds: how many render-and-look cycles the step needed.
 - Renders: GPU is a 1 GB card; note blank frames and retries (see the memory note on blank renders).
+
+## funny-dog-police (funny remix, 2026-12-10)
+- Clip: dog on a bicycle beside a police car (4.0-8.0 s used) + 12.5 s Roblox part, 7 shots, 16.5 s total. Output: out/funny-dog-police.mp4.
+- New engine items: set cityAvenue, effects dogCyclist/policeCar/bird/speedLines/smokeTrail (vehicles.ts), accessories policeBadge/policeCap, prop megaphone, seated clips (sitRest/sitDrive/sitShout/sitLookUp/sitReact/sitCheek).
+- Review rounds: 3 (Round 1 rejected: cops were not Brian, car ugly, dog teddy-like; Round 2: sedan + dog v2; Round 3: Brian with his own cap/hair/ES jacket + badge, megaphone moved off his face). Board: 3 passes. Render: 2 full renders (about 1.5 min each).
+- Lessons: wide shots must keep the camera at |z| <= 17.5 (buildings start at 19); lamp poles every 38 studs block low cameras; shot-local face lists vs global frames; no scipy in the venv (FFT filters for synthesis).
+- 5-hour / weekly percent not read this session.

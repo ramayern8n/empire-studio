@@ -6,6 +6,7 @@ import * as THREE from "three";
 import { Registry } from "../core/registry";
 import { hash01, rng } from "../core/rng";
 import { noiseCanvas, softDiscTexture } from "../tex/textures";
+import { registerVehicles } from "./vehicles";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 
 export type Vfx = { object: THREE.Object3D; update: (f: number, camera: THREE.PerspectiveCamera) => void };
@@ -688,3 +689,6 @@ vfx.add("fireColumn", (p, seed) => {
     },
   };
 });
+
+// dog, bicycle, police car, bird, speed lines and smoke trail (the dog-and-police funny remix)
+registerVehicles(vfx);

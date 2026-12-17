@@ -30,7 +30,7 @@ export const characterDef = z.object({
     legs: z.object({ color: hex, length: z.number().min(0).max(1).optional(), shoes: hex.optional(), shoeStripes: z.array(hex).max(3).optional(), sole: hex.optional(), cargo: z.boolean().optional() }).strict(),
   }).strict(),
   /** things worn on top of the clothes (detailed model only) */
-  accessories: z.object({ headphones: hex.optional(), pendant: hex.optional(), /** a baby bib over the chest: its colour */ bib: hex.optional() }).strict().optional(),
+  accessories: z.object({ headphones: hex.optional(), pendant: hex.optional(), /** a baby bib over the chest: its colour */ bib: hex.optional(), /** a police cap on the head: its colour */ policeCap: hex.optional(), /** a police badge on the chest: its colour */ policeBadge: hex.optional() }).strict().optional(),
 }).strict();
 
 export const castFile = z.record(z.string().regex(/^[a-z][a-zA-Z0-9_]*$/), characterDef);

@@ -70,6 +70,19 @@ const buildShot = (e: Engine, spec: ShotSpec, start: number, index: number, CAST
       g.traverse((o) => { o.castShadow = true; });
       hand.add(g);
     }
+    if (a.prop === "megaphone") {
+      // a red-and-white cone megaphone held in the right hand, mouth forward (the arm is raised by a clip)
+      const hand = av.handAnchor("R"), g = new THREE.Group();
+      const red = new THREE.MeshStandardMaterial({ color: a.propColor ?? "#d8312a", roughness: 0.45 }), white = new THREE.MeshStandardMaterial({ color: "#f4f1e8", roughness: 0.45 }), dark = new THREE.MeshStandardMaterial({ color: "#1c1c20", roughness: 0.5 });
+      const cone = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.22, 1.2, 20, 1, true), red); cone.material.side = THREE.DoubleSide; cone.position.y = 0.6;
+      const stripe = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.4, 0.22, 20, 1, true), white); stripe.material.side = THREE.DoubleSide; stripe.position.y = 0.5;
+      const back = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.26, 0.5, 14), dark); back.position.y = -0.2;
+      const grip = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.5, 0.2), dark); grip.position.set(0, -0.15, -0.3);
+      g.add(cone, stripe, back, grip);
+      g.position.set(0, -0.4, 0.5); g.rotation.x = Math.PI / 2;   // mouth forward
+      g.traverse((o) => { o.castShadow = true; });
+      hand.add(g);
+    }
     const blob = contactShadow(3.4 * size, a.contactShadow ?? 0.7);
     blob.position.set(a.pos[0], lift + 0.02, a.pos[1]);
     scene.add(blob);

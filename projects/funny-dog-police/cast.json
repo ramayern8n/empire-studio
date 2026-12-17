@@ -1,0 +1,125 @@
+{
+ "brianCop": {
+  "skin": "#ffa966",
+  "hair": {
+   "style": "backwardsCap",
+   "color": "#85482a",
+   "hat": "#521179",
+   "logo": {
+    "text": "ES",
+    "color": "#fcaa00",
+    "outline": "#764803"
+   }
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#521179",
+    "strip": "#fff7ec",
+    "trim": "#fdf4e8",
+    "buttons": "#fcaa00",
+    "ribbing": true,
+    "letters": {
+     "text": "ES",
+     "color": "#fcaa00",
+     "outline": "#764803"
+    },
+    "backLetters": {
+     "text": "ES",
+     "color": "#fcaa00",
+     "outline": "#764803"
+    }
+   },
+   "sleeves": {
+    "color": "#521179",
+    "length": 0.8,
+    "cuff": "#fdf4e8"
+   },
+   "legs": {
+    "color": "#343337",
+    "shoes": "#fbf3e6",
+    "shoeStripes": [
+     "#521179",
+     "#fcaa00"
+    ]
+   }
+  },
+  "model": "detailed",
+  "accessories": {
+   "policeBadge": "#f2c230"
+  }
+ },
+ "kyleCop": {
+  "model": "detailed",
+  "skin": "#f2c9a5",
+  "hair": {
+   "style": "sidePart",
+   "color": "#17171b"
+  },
+  "outfit": {
+   "torso": {
+    "kind": "plain",
+    "color": "#27418f"
+   },
+   "sleeves": {
+    "color": "#27418f",
+    "length": 1.0,
+    "cuff": "#1b2f6a"
+   },
+   "legs": {
+    "color": "#1c2238",
+    "shoes": "#0e0e12"
+   }
+  },
+  "accessories": {
+   "policeCap": "#1d3680"
+  }
+ },
+ "brian": {
+  "skin": "#ffa966",
+  "hair": {
+   "style": "backwardsCap",
+   "color": "#85482a",
+   "hat": "#521179",
+   "logo": {
+    "text": "ES",
+    "color": "#fcaa00",
+    "outline": "#764803"
+   }
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#521179",
+    "strip": "#fff7ec",
+    "trim": "#fdf4e8",
+    "buttons": "#fcaa00",
+    "ribbing": true,
+    "letters": {
+     "text": "ES",
+     "color": "#fcaa00",
+     "outline": "#764803"
+    },
+    "backLetters": {
+     "text": "ES",
+     "color": "#fcaa00",
+     "outline": "#764803"
+    }
+   },
+   "sleeves": {
+    "color": "#521179",
+    "length": 0.8,
+    "cuff": "#fdf4e8"
+   },
+   "legs": {
+    "color": "#343337",
+    "shoes": "#fbf3e6",
+    "shoeStripes": [
+     "#521179",
+     "#fcaa00"
+    ]
+   }
+  },
+  "model": "detailed"
+ }
+}

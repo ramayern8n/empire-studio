@@ -6,7 +6,7 @@ import * as THREE from "three";
 import type { CharacterDef } from "../../schema/cast";
 import type { Pose } from "../anim/clips";
 import { buildDetailedArm, buildDetailedLeg, buildDetailedShoe, buildDetailedTorso, ELBOW, RIG, type ArmParts } from "./detailed/body";
-import { buildBib, buildHeadphones, buildPendant } from "./detailed/accessories";
+import { buildBib, buildHeadphones, buildPendant, buildPoliceCap, buildPoliceBadge } from "./detailed/accessories";
 import { buildDetailedCapHair } from "./detailed/cap";
 import { buildDetailedHair } from "./detailed/hair";
 import { detailedFaceTexture, faceShell, HEAD as BLOCK } from "./detailed/face";
@@ -97,6 +97,7 @@ export class Avatar {
     if (def.accessories?.headphones) chest.add(buildHeadphones(def.accessories.headphones));
     if (def.accessories?.pendant) chest.add(buildPendant(def.accessories.pendant));
     if (def.accessories?.bib) chest.add(buildBib(def.accessories.bib));
+    if (def.accessories?.policeBadge) chest.add(buildPoliceBadge(def.accessories.policeBadge));
     this.arm = {} as Record<"L" | "R", ArmParts>;
     const bridge = new THREE.Mesh(rblock(1.5, 0.2, 0.74, 0.06), matte({ color: def.outfit.legs.color, roughness: 0.9 }));
     bridge.position.y = RIG.hip.y - 0.02;
@@ -131,6 +132,7 @@ export class Avatar {
       ? buildDetailedCapHair(def.hair.color, { hat: def.hair.hat, logo: def.hair.logo })
       : buildDetailedHair(def.hair.style, def.hair.color, { hat: def.hair.hat, logo: def.hair.logo });
     this.head.add(block, face, hair);
+    if (def.accessories?.policeCap) this.head.add(buildPoliceCap(def.accessories.policeCap));
     chest.add(this.head);
     return skin;
   }

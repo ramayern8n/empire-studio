@@ -14,6 +14,15 @@ export const clips = new Registry<Clip>("clip");
 const both = (name: string, keys: Key[]) => ({ ["L." + name]: keys, ["R." + name]: keys });
 
 clips.add("rest", { tracks: {} });
+// seated in a car: legs straight forward, then what the hands do (hipPitch + = leg forward)
+const sit = { "L.hipPitch": [{ f: 0, v: 88 }], "R.hipPitch": [{ f: 0, v: 88 }] };
+clips.add("sitRest", { tracks: { ...sit, ...both("shoulderPitch", [{ f: 0, v: 20 }]), ...both("elbow", [{ f: 0, v: 55 }]) } });
+clips.add("sitDrive", { tracks: { ...sit, ...both("shoulderPitch", [{ f: 0, v: 64 }]), ...both("elbow", [{ f: 0, v: 28 }]) } });
+clips.add("sitShout", { tracks: { ...sit, chestYaw: [{ f: 0, v: 0 }, { f: 6, v: -42, ease: "backOut" }], headYaw: [{ f: 0, v: 0 }, { f: 6, v: -16, ease: "backOut" }], "L.shoulderPitch": [{ f: 0, v: 20 }], "L.elbow": [{ f: 0, v: 55 }], "R.shoulderPitch": [{ f: 0, v: 0 }, { f: 5, v: 52, ease: "snap" }], "R.elbow": [{ f: 0, v: 0 }, { f: 5, v: 14, ease: "snap" }] } });
+clips.add("sitReact", { tracks: { ...sit, chestYaw: [{ f: 0, v: -40 }, { f: 8, v: -64, ease: "backOut" }], headYaw: [{ f: 0, v: 0 }, { f: 8, v: -10, ease: "backOut" }], headPitch: [{ f: 0, v: -10 }, { f: 10, v: -22, ease: "backOut" }, { f: 60, v: -8, ease: "settle" }], ...both("shoulderPitch", [{ f: 0, v: 20 }]), ...both("elbow", [{ f: 0, v: 55 }]) } });
+clips.add("sitLookUp", { tracks: { ...sit, ...both("shoulderPitch", [{ f: 0, v: 20 }]), ...both("elbow", [{ f: 0, v: 55 }]), headPitch: [{ f: 0, v: 0 }, { f: 6, v: -26, ease: "backOut" }] } });
+clips.add("sitCheek", { tracks: { ...sit, ...both("shoulderPitch", [{ f: 0, v: 0 }, { f: 5, v: 150, ease: "backOut" }]), ...both("elbow", [{ f: 0, v: 0 }, { f: 5, v: 120, ease: "backOut" }]), ...both("shoulderRoll", [{ f: 0, v: 0 }, { f: 5, v: 25, ease: "backOut" }]) } });
+
 clips.add("shrugOut", { tracks: { ...both("shoulderRoll", [{ f: 0, v: 0 }, { f: 2, v: 40, ease: "backOut" }, { f: 3, v: 42 }, { f: 15, v: 35, ease: "settle" }]), ...both("elbow", [{ f: 0, v: 0 }, { f: 4, v: 45, ease: "backOut" }]), ...both("armTwist", [{ f: 0, v: 0 }, { f: 4, v: -30, ease: "snap" }]) } });
 clips.add("wave", {
   tracks: {
