@@ -1,0 +1,58 @@
+{
+  "fps": 30,
+  "shots": {
+    "s1_mouse_arrives": {
+      "start": 0,
+      "frames": 63,
+      "start_s": 0.0
+    },
+    "s2_maya_scream": {
+      "start": 63,
+      "frames": 15,
+      "start_s": 2.1
+    },
+    "s3_brian_scream": {
+      "start": 78,
+      "frames": 15,
+      "start_s": 2.6
+    },
+    "s4_giant_leap": {
+      "start": 93,
+      "frames": 28,
+      "start_s": 3.1
+    },
+    "s5_fan_orbit_nana": {
+      "start": 121,
+      "frames": 78,
+      "start_s": 4.0333
+    },
+    "s6_mouse_cheese_nana": {
+      "start": 199,
+      "frames": 42,
+      "start_s": 6.6333
+    },
+    "s7_fan_spin_cu": {
+      "start": 241,
+      "frames": 101,
+      "start_s": 8.0333
+    }
+  },
+  "total_frames": 342,
+  "total_s": 11.4,
+  "marks": {
+    "mouse_run_start": 2,
+    "mouse_squeak": 34,
+    "maya_scream": 63,
+    "brian_scream": 78,
+    "silence_start": 93,
+    "boing_jump": 100,
+    "fan_grab_oiia": 121,
+    "nana_steps_start": 125,
+    "cheese_pop": 145,
+    "nana_mop_thud": 157,
+    "cheese_crunch_1": 205,
+    "cheese_crunch_2": 223,
+    "fan_cu_cut": 241,
+    "fan_turbo_ramp": 291
+  }
+}

@@ -98,8 +98,11 @@ export const buildDetailedArm = (def: CharacterDef, sx: 1 | -1): ArmParts => {
   const fancy = def.outfit.torso.kind !== "varsity"; // the varsity jacket keeps its own plain sleeves
   const tH = TOP - RIG.hip.y, foreTo = long ? sleeveTo + 0.2 : 2.35;
   const upFab = fancy ? sleeveCloth(def, 0.82, TOP - upTo, TOP, TOP, tH, long ? "bottom" : "none", sx) : fabric;
+  const soccerSleeve = def.outfit.torso.kind === "soccer"
+    ? new THREE.MeshPhysicalMaterial({ color: s.color, roughness: 0.56, metalness: 0.02, sheen: 0.16, sheenRoughness: 0.65, sheenColor: new THREE.Color(s.color).offsetHSL(0, 0.05, 0.18) })
+    : undefined;
   const foreFab = long ? (fancy ? sleeveCloth(def, 0.8, ELBOW + 0.06 - foreTo, ELBOW + 0.06, TOP, tH, "top", sx) : fabric) : skin;
-  mesh(upper, rblock(0.81, TOP - upTo, 0.84, 0.085), upFab, [0, y((TOP + upTo) / 2), 0]);
+  mesh(upper, rblock(0.81, TOP - upTo, 0.84, 0.085), soccerSleeve ?? upFab, [0, y((TOP + upTo) / 2), 0]);
   mesh(fore, new THREE.CylinderGeometry(0.384, 0.384, 0.77, 24), long ? (fancy ? sleeveCloth(def, 0.8, 0.77, ELBOW + 0.385, TOP, tH, "none", sx) : fabric) : skin, [0, 0, 0], [0, 0, Math.PI / 2]);
   mesh(fore, rblock(0.795, ELBOW + 0.06 - foreTo, 0.825, 0.08), foreFab, [0, f((ELBOW + 0.06 + foreTo) / 2), 0]);
   if (fancy) {
@@ -118,12 +121,27 @@ export const buildDetailedArm = (def: CharacterDef, sx: 1 | -1): ArmParts => {
     }
     if (!s.cuff) { // hem: a ribbed band at the end of the sleeve
       if (long) mesh(fore, rblock(0.835, 0.14, 0.865, 0.045), ribMat(shade(s.color, -0.03), "sl"), [0, f(foreTo + 0.065), 0]);
-      else mesh(upper, rblock(0.835, 0.1, 0.865, 0.04), ribMat(shade(s.color, -0.03), "ss"), [0, y(upTo + 0.045), 0]);
+      else if (tp.kind === "soccer") {
+        const cuffM = new THREE.MeshPhysicalMaterial({ color: tp.trim, roughness: 0.54 });
+        mesh(upper, rblock(0.845, 0.11, 0.875, 0.04), cuffM, [0, y(upTo + 0.05), 0]);
+      } else mesh(upper, rblock(0.835, 0.1, 0.865, 0.04), ribMat(shade(s.color, -0.03), "ss"), [0, y(upTo + 0.045), 0]);
     }
   }
   if (s.cuff && long) {
-    const side = ribbed(s.cuff, s.color, "cuff"), cap = matte({ color: s.cuff });
-    mesh(fore, rblock(0.86, 0.33, 0.89, 0.07), [side, side, cap, cap, side, side], [0, f(sleeveTo + 0.14), 0]);
+    if (def.outfit.torso.kind === "kimono") {
+      // Wide traditional flared martial-arts kimono sleeve cuff with crisp ivory-white & gold master trim!
+      const trimHex = def.outfit.torso.trim ?? "#f5f1e6";
+      const accHex = def.outfit.torso.accent ?? "#f2ba2c";
+      const flareMat = new THREE.MeshPhysicalMaterial({ color: shade(s.color, 0.05), roughness: 0.58, metalness: 0.02 });
+      const whiteTrim = new THREE.MeshPhysicalMaterial({ color: trimHex, roughness: 0.54, metalness: 0.02 });
+      const goldTrim = new THREE.MeshPhysicalMaterial({ color: accHex, roughness: 0.25, metalness: 0.80 });
+      mesh(fore, rblock(0.95, 0.36, 0.98, 0.075), flareMat, [0, f(sleeveTo + 0.18), 0]);
+      mesh(fore, rblock(0.97, 0.085, 1.00, 0.025), whiteTrim, [0, f(sleeveTo + 0.02), 0]);
+      mesh(fore, rblock(0.975, 0.036, 1.005, 0.012), goldTrim, [0, f(sleeveTo + 0.095), 0]);
+    } else {
+      const side = ribbed(s.cuff, s.color, "cuff"), cap = matte({ color: s.cuff });
+      mesh(fore, rblock(0.86, 0.33, 0.89, 0.07), [side, side, cap, cap, side, side], [0, f(sleeveTo + 0.14), 0]);
+    }
   }
   mesh(fore, rblock(0.74, 0.55, 0.76, 0.13), skin, [0, f(2.24), 0]);
   const thumb = mesh(fore, rblock(0.28, 0.29, 0.54, 0.12), skin, [-sx * 0.1, f(2.22), 0.52]);
@@ -132,6 +150,17 @@ export const buildDetailedArm = (def: CharacterDef, sx: 1 | -1): ArmParts => {
   fore.position.y = y(ELBOW);
   upper.add(fore);
   return { upper, fore, thumb, finger };
+};
+
+/** heights of the knee and ankle joints with the leg straight (world units, feet on the ground) */
+export const KNEE = 1.5, ANKLE = 0.5;
+/** move everything below the knee into a child group "shin" that pivots there (unchanged while the knee is straight) */
+const jointKnee = (grp: THREE.Group) => {
+  const shin = new THREE.Group(), at = KNEE - RIG.hip.y;
+  shin.name = "shin"; shin.position.y = at;
+  for (const c of [...grp.children]) if (c.position.y < at) { c.position.y -= at; shin.add(c); }
+  grp.add(shin);
+  return grp;
 };
 
 /** the upper and lower leg, hanging from the hip joint */
@@ -147,12 +176,31 @@ export const buildDetailedLeg = (def: CharacterDef, sx: 1 | -1) => {
     return [side, side, front, front, front, front];
   };
   const pants = def.outfit.torso.kind === "varsity" ? cloth(l.color, "pants", 256, 256) : undefined;
-  mesh(grp, rblock(0.76, 0.9, 0.78, 0.085), pants ?? piece("up", 0.9, [0.9, 0.85, 0.8]), [x, y(1.935), 0]);
-  mesh(grp, rblock(0.775, 0.94, 0.8, 0.085), bare ? skin : pants ?? piece("lo", 0.94, [0.06, 0.11, 0.9, 0.95]), [x, y(1.02), 0]);
+  const soccerShorts = (def.outfit.torso.kind === "soccer" || def.outfit.torso.kind === "kimono")
+    ? new THREE.MeshPhysicalMaterial({ color: l.color, roughness: 0.60, metalness: 0.02, sheen: 0.14, sheenRoughness: 0.68, sheenColor: new THREE.Color(l.color).offsetHSL(0, 0.02, 0.12) })
+    : undefined;
+  mesh(grp, rblock(0.76, 0.9, 0.78, 0.085), soccerShorts ?? pants ?? piece("up", 0.9, [0.9, 0.85, 0.8]), [x, y(1.935), 0]);
+  if (bare && l.socks) {
+    // Athletic football shorts + exposed knees + tall soccer socks with crisp turnover stripes!
+    mesh(grp, rblock(0.765, 0.34, 0.785, 0.075), skin, [x, y(1.33), 0]);
+    const sockMat = new THREE.MeshPhysicalMaterial({ color: l.socks, roughness: 0.60, metalness: 0.01 });
+    mesh(grp, rblock(0.785, 0.68, 0.805, 0.08), sockMat, [x, y(0.88), 0]);
+    const stripeMat = new THREE.MeshPhysicalMaterial({ color: l.sockStripe ?? "#ffffff", roughness: 0.55 });
+    mesh(grp, rblock(0.805, 0.075, 0.825, 0.025), stripeMat, [x, y(1.16), 0]);
+    mesh(grp, rblock(0.805, 0.055, 0.825, 0.02), stripeMat, [x, y(1.06), 0]);
+  } else {
+    mesh(grp, rblock(0.775, 0.94, 0.8, 0.085), bare ? skin : pants ?? piece("lo", 0.94, [0.06, 0.11, 0.9, 0.95]), [x, y(1.02), 0]);
+  }
   if (!pants) { // Brian's trousers stay plain; everyone else gets hems
-    const hemMat = ribMat(shade(l.color, 0.03), "leg");
+    const hemMat = soccerShorts ?? ribMat(shade(l.color, 0.03), "leg");
     if (bare) mesh(grp, rblock(0.79, 0.11, 0.81, 0.04), hemMat, [x, y(1.53), 0]);
     else mesh(grp, rblock(0.815, 0.15, 0.84, 0.05), hemMat, [x, y(0.8), 0]);
+  }
+  if (l.stripe) {
+    const stripeMat = def.outfit.torso.kind === "soccer"
+      ? new THREE.MeshPhysicalMaterial({ color: l.stripe, roughness: 0.54 })
+      : matte({ color: l.stripe, roughness: 0.8 });
+    for (const [dz, w] of [[0.13, 0.11], [-0.09, 0.11]] as const) mesh(grp, rblock(0.03, 0.9, w, 0.01), stripeMat, [x + sx * 0.385, y(1.935), dz]);
   }
   if (l.cargo) { // cargo trousers: a bellowed pocket with a flap on the outer thigh and a flapped pocket on the back
     const pk = twillCloth(shade(l.color, -0.02), "cargo", 128, 128, (g, w, hh) => { g.strokeStyle = "rgba(0,0,0,0.2)"; g.lineWidth = 2; g.strokeRect(3, 3, w - 6, hh - 6); });
@@ -163,12 +211,46 @@ export const buildDetailedLeg = (def: CharacterDef, sx: 1 | -1) => {
     mesh(grp, rblock(0.36, 0.3, 0.04, 0.015), pk, [x, y(2.2), -0.4]);
     mesh(grp, rblock(0.38, 0.1, 0.05, 0.015), flap, [x, y(2.32), -0.405]);
   }
-  return grp;
+  if (l.ragged) { // trousers worn down like a bald tyre: torn strips below the knee and black scorch marks
+    const cl = matte({ color: l.color, roughness: 0.95 }), soot = matte({ color: "#3a302a", roughness: 1 });
+    const len = [0.42, 0.14, 0.3, 0.09, 0.36, 0.18];
+    for (let i = 0; i < 4; i++) for (const s of [-1, 1]) {
+      const h = len[(i + (s > 0 ? 3 : 0) + (sx > 0 ? 1 : 0)) % 6], u = -0.29 + i * 0.193;
+      mesh(grp, rblock(0.19, h, 0.06, 0.02), cl, [x + u, y(1.52 - h / 2), s * 0.4], [0, 0, (i - 1.5) * 0.12]);
+      mesh(grp, rblock(0.06, h * 0.8, 0.19, 0.02), cl, [x + s * 0.39, y(1.52 - h * 0.4), u], [(i - 1.5) * 0.12, 0, 0]);
+    }
+    for (const [dx, dy, dz, w, hh] of [[0.1, 1.72, 0.41, 0.34, 0.2], [-0.18, 2.12, 0.41, 0.2, 0.16], [0.05, 1.62, -0.41, 0.4, 0.14], [0.16, 2.25, 0.41, 0.14, 0.12]] as const)
+      mesh(grp, new THREE.SphereGeometry(0.5, 12, 10), soot, [x + dx * sx, y(dy), dz], [0, 0, dx * 3], [w, hh * 1.3, 0.05]);
+    for (const [dy, w, hh, dz] of [[1.95, 0.46, 0.34, 0.12], [2.3, 0.26, 0.3, -0.1], [1.66, 0.3, 0.2, -0.2]] as const)
+      mesh(grp, new THREE.SphereGeometry(0.5, 12, 10), soot, [x + sx * 0.39, y(dy), dz], [0, 0, 0], [0.05, hh, w]);
+  }
+  return jointKnee(grp);
 };
 
 /** a chunky sneaker; ground at y = 0 of the returned group */
 export const buildDetailedShoe = (def: CharacterDef, sx: 1 | -1) => {
   const grp = new THREE.Group(), l = def.outfit.legs, color = l.shoes ?? "#2a2630";
+  if (sx === 1 ? l.sockL : l.sockR) { // a lost sneaker: a white sock with a red toe stripe
+    const knit = matte({ color: "#f1f0ea", roughness: 0.95 }), band = matte({ color: "#d8473c", roughness: 0.9 });
+    mesh(grp, rblock(0.72, 0.3, 1.0, 0.14), knit, [0, 0.16, 0.1]);
+    mesh(grp, rblock(0.74, 0.5, 0.74, 0.14), knit, [0, 0.46, -0.04]);
+    mesh(grp, rblock(0.75, 0.07, 0.75, 0.02), band, [0, 0.62, -0.04]);
+    mesh(grp, rblock(0.73, 0.31, 0.1, 0.04), band, [0, 0.16, 0.48]);
+    return grp;
+  }
+  if (l.boots) { // work boots: lug sole, padded dark collar, laces
+    const leather = matte({ color, roughness: 0.75 }), rubber = matte({ color: l.sole ?? "#4a3020", roughness: 0.8 }), dark = matte({ color: shade(color, -0.2), roughness: 0.8 });
+    mesh(grp, rblock(0.93, 0.2, 1.18, 0.045), rubber, [0, 0.1, 0.12]);
+    for (const z of [-0.3, -0.05, 0.2, 0.45, 0.65]) mesh(grp, rblock(0.95, 0.07, 0.11, 0.015), dark, [0, 0.05, z]);
+    mesh(grp, rblock(0.915, 0.03, 1.17, 0.008), matte({ color: "#e0b45a", roughness: 0.7 }), [0, 0.21, 0.12]);
+    mesh(grp, rblock(0.89, 0.4, 1.12, 0.13), leather, [0, 0.4, 0.12]);
+    mesh(grp, rblock(0.85, 0.5, 0.84, 0.11), leather, [0, 0.68, -0.015]);
+    mesh(grp, rblock(0.89, 0.15, 0.88, 0.07), dark, [0, 0.93, -0.015]);
+    mesh(grp, rblock(0.56, 0.3, 0.3, 0.07), leather, [0, 0.66, 0.34], [0.35, 0, 0]);
+    const lace = matte({ color: "#f0d089", roughness: 0.7 });
+    for (const [y, z] of [[0.62, 0.55], [0.72, 0.5], [0.82, 0.44]] as const) mesh(grp, rblock(0.46, 0.035, 0.035, 0.012), lace, [0, y, z], [0.3, 0, 0]);
+    return grp;
+  }
   const stripes = l.shoeStripes ?? [];
   const upper = matte({ color, roughness: 0.55 }), sole = matte({ color: l.sole ?? shade(color, -0.035), roughness: 0.65 }), inner = matte({ color: shade(color, -0.025), roughness: 0.6 });
   mesh(grp, rblock(0.905, 0.21, 1.16, 0.055), sole, [0, 0.105, 0.12]);

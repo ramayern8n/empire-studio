@@ -1,0 +1,41 @@
+{
+  "media": [
+    {
+      "voice": {"voice_id": "5u41aNhyCU6hXOcjPPv0"},
+      "url": "https://elevenlabsusercontent.com/database/workspace/119897a5a32e42ed915f1983d7dc1c1f/content_generation/Z5V0kFht7YPU6s5hwh1K/mPzE3hKQNyuthN2Ccmvw/content.mp3?Expires=1797296400&KeyName=assets-cdn-key-1&Signature=BXXW-3X1tWkoRUFa0_DIgU6KyMY=",
+      "words": [
+        {"text": "[chuckling]", "type": "word", "start": 0.0, "end": 0.38},
+        {"text": "Aww,", "type": "word", "start": 0.48, "end": 1.04},
+        {"text": "how", "type": "word", "start": 1.12, "end": 1.36},
+        {"text": "cute!", "type": "word", "start": 1.52, "end": 2.4},
+        {"text": "Just", "type": "word", "start": 2.64, "end": 2.8},
+        {"text": "like", "type": "word", "start": 2.88, "end": 3.04},
+        {"text": "my", "type": "word", "start": 3.12, "end": 3.28},
+        {"text": "little", "type": "word", "start": 3.36, "end": 3.52},
+        {"text": "closet.", "type": "word", "start": 3.68, "end": 4.44},
+        {"text": "Oh,", "type": "word", "start": 4.64, "end": 5.04},
+        {"text": "sweetie.", "type": "word", "start": 5.12, "end": 6.08},
+        {"text": "I", "type": "word", "start": 6.4, "end": 6.56},
+        {"text": "drove", "type": "word", "start": 6.64, "end": 6.8},
+        {"text": "a", "type": "word", "start": 6.88, "end": 6.96},
+        {"text": "school", "type": "word", "start": 7.12, "end": 7.28},
+        {"text": "bus", "type": "word", "start": 7.36, "end": 7.6},
+        {"text": "for", "type": "word", "start": 7.72, "end": 7.84},
+        {"text": "forty", "type": "word", "start": 7.92, "end": 8.24},
+        {"text": "years.", "type": "word", "start": 8.4, "end": 9.08},
+        {"text": "You", "type": "word", "start": 9.28, "end": 9.36},
+        {"text": "were", "type": "word", "start": 9.44, "end": 9.52},
+        {"text": "on", "type": "word", "start": 9.6, "end": 9.68},
+        {"text": "my", "type": "word", "start": 9.76, "end": 9.84},
+        {"text": "bus", "type": "word", "start": 9.96, "end": 10.08},
+        {"text": "in", "type": "word", "start": 10.16, "end": 10.24},
+        {"text": "third", "type": "word", "start": 10.36, "end": 10.48},
+        {"text": "grade,", "type": "word", "start": 10.56, "end": 10.88},
+        {"text": "Kyle.", "type": "word", "start": 11.08, "end": 11.52},
+        {"text": "Grab", "type": "word", "start": 11.76, "end": 11.92},
+        {"text": "a", "type": "word", "start": 12.0, "end": 12.04},
+        {"text": "broom.", "type": "word", "start": 12.08, "end": 12.72}
+      ]
+    }
+  ]
+}

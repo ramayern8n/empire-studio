@@ -1,22 +1,38 @@
 // Flat hand-drawn face decals. Coordinates are (u, v) in the head's front bounding square (0..1, origin top-left),
 // measured on the reference: eye centres (0.33, 0.44) / (0.67, 0.44), eye radius 0.115, mouth centre (0.5, 0.85),
 // line width 0.022. A face is a combination of eyes + brows + mouth; expressions are named combinations.
-export type Eyes = "open" | "closedWavy" | "arcs" | "hollow" | "halfLid" | "chevron" | "dots" | "lines" | "wide" | "wink" | "sparkle" | "sad" | "closedSad" | "narrow";
-export type Brows = "none" | "angry" | "worried" | "oneArch" | "raised" | "flat";
-export type Mouth = "smallD" | "bigD" | "frown" | "dash" | "smirk" | "grit" | "teethGrid" | "zigzag" | "smileU" | "wideU" | "o" | "scream" | "wavy" | "bigO" | "side" | "tongue" | "talkA" | "talkE" | "talkM";
+export type Eyes = "open" | "closedWavy" | "arcs" | "hollow" | "halfLid" | "chevron" | "dots" | "lines" | "wide" | "wink" | "sparkle" | "sad" | "closedSad" | "narrow" | "whiteLines" | "cross" | "stars" | "hearts" | "dollars" | "creepyVoid" | "goofyWide" | "xEyes" | "sharpGlare" | "speedWild" | "speedSly" | "tightSquint" | "sideEye" | "crazyAsym";
+export type Brows = "none" | "angry" | "worried" | "oneArch" | "raised" | "flat" | "cockyBaller";
+export type Mouth = "smallD" | "bigD" | "frown" | "dash" | "smirk" | "grit" | "teethGrid" | "zigzag" | "smileU" | "wideU" | "o" | "scream" | "wavy" | "bigO" | "side" | "tongue" | "talkA" | "talkE" | "talkO" | "talkShout" | "talkM" | "pout" | "burn" | "wailOpen" | "gulp" | "creepySmile" | "beastSmile" | "evilFang" | "catSmile" | "shockSquiggle" | "speedRoar" | "speedTeethGrin" | "speedHypeOpen" | "holdLaugh" | "crazyTongue";
 export type FaceSpec = { eyes: Eyes; brows?: Brows; mouth: Mouth; look?: [number, number]; cheeks?: boolean; tears?: boolean; sweat?: boolean; blush?: boolean };
 // the classic drawing has no version of the newer parts: it shows the nearest older one
-const CLASSIC_EYES: Partial<Record<Eyes, Eyes>> = { wide: "open", wink: "arcs", sparkle: "open", sad: "open", closedSad: "lines", narrow: "halfLid" };
-const CLASSIC_MOUTH: Partial<Record<Mouth, Mouth>> = { bigO: "o", side: "dash", tongue: "bigD", talkA: "smallD", talkE: "smallD", talkM: "dash" };
+const CLASSIC_EYES: Partial<Record<Eyes, Eyes>> = { wide: "open", whiteLines: "lines", cross: "hollow", wink: "arcs", sparkle: "open", sad: "open", closedSad: "lines", narrow: "halfLid", stars: "open", hearts: "open", dollars: "open", creepyVoid: "hollow", goofyWide: "open", xEyes: "chevron", sharpGlare: "halfLid", speedWild: "open", speedSly: "halfLid", tightSquint: "chevron", sideEye: "halfLid", crazyAsym: "open" };
+const CLASSIC_MOUTH: Partial<Record<Mouth, Mouth>> = { pout: "frown", wailOpen: "scream", gulp: "o", bigO: "o", side: "dash", tongue: "bigD", talkA: "smallD", talkE: "smallD", talkO: "o", talkShout: "bigD", talkM: "dash", creepySmile: "wideU", beastSmile: "wideU", evilFang: "bigD", catSmile: "smileU", shockSquiggle: "zigzag", speedRoar: "scream", speedTeethGrin: "wideU", speedHypeOpen: "bigD", holdLaugh: "wavy", crazyTongue: "bigD" };
 /** per-frame changes laid over an expression: a talking mouth, a blink, where the eyes look */
 export type FaceOpts = { mouth?: Mouth; blink?: boolean; look?: [number, number] };
-const LOCKED_MOUTHS: Mouth[] = ["scream", "grit", "teethGrid", "zigzag"]; // too specific to be replaced by a talking mouth
-export const BLINKABLE: Eyes[] = ["open", "halfLid", "hollow", "dots", "wide", "sparkle", "sad", "narrow"];
+const LOCKED_MOUTHS: Mouth[] = ["scream", "grit", "teethGrid", "zigzag", "wailOpen", "gulp", "creepySmile", "speedRoar", "holdLaugh", "crazyTongue"]; // too specific to be replaced by a talking mouth
+export const BLINKABLE: Eyes[] = ["open", "halfLid", "hollow", "dots", "wide", "sparkle", "sad", "narrow", "goofyWide", "sharpGlare", "speedWild", "speedSly", "sideEye"];
 export const faceKey = (name: string, o?: FaceOpts) => name + (o?.mouth ?? "") + (o?.blink ? "b" : "") + (o?.look ? o.look.join(",") : "");
 
 export const EXPRESSIONS: Record<string, FaceSpec> = {
   neutralTalk: { eyes: "open", mouth: "smallD" }, // E01
+  // listening: the mouth stays shut, so only the speaker seems to talk
+  calm: { eyes: "open", mouth: "smileU" },
+  // the fish face (funny-remix baby and fish): a big downturned pout
+  pout: { eyes: "open", mouth: "pout" },
+  // funny-remix sushi cat: happy chewing, the moment the wasabi arrives, and the burn
+  yum: { eyes: "arcs", mouth: "smileU" },
+  yumChew: { eyes: "arcs", mouth: "wavy" },
+  uhOh: { eyes: "wide", brows: "flat", mouth: "wavy" },
+  burning: { eyes: "chevron", brows: "worried", mouth: "burn", tears: true },
+  pouting: { eyes: "open", brows: "flat", mouth: "pout" },
+  strain: { eyes: "wide", brows: "angry", mouth: "pout" },
+  shut: { eyes: "lines", mouth: "pout" },
+  poutShock: { eyes: "wide", brows: "raised", mouth: "pout" },
   laugh: { eyes: "closedWavy", mouth: "bigD" }, // E02
+  // covered in soot: no eyebrows left; whites show on the black face, blinks are drawn white
+  sootStare: { eyes: "hollow", brows: "none", mouth: "grit" },
+  sootBlink: { eyes: "whiteLines", brows: "none", mouth: "grit" },
   bigHappy: { eyes: "open", mouth: "bigD" }, // E03
   angryTalk: { eyes: "open", brows: "angry", mouth: "smallD" }, // E04
   angryFrown: { eyes: "open", brows: "angry", mouth: "frown" }, // E05
@@ -27,6 +43,9 @@ export const EXPRESSIONS: Record<string, FaceSpec> = {
   worried: { eyes: "open", brows: "worried", mouth: "frown", look: [0.03, 0] }, // E10
   disgust: { eyes: "chevron", mouth: "o", cheeks: true }, // E11
   scream: { eyes: "open", mouth: "scream" }, // E12
+  // real fear, for screams that must not read as a grin (funny-remix butterfly girl)
+  terror: { eyes: "wide", brows: "worried", mouth: "wailOpen", sweat: true },
+  fright: { eyes: "wide", brows: "worried", mouth: "bigO", sweat: true },
   nervous: { eyes: "open", brows: "worried", mouth: "zigzag" }, // E13
   grittedAngry: { eyes: "open", brows: "angry", mouth: "teethGrid" }, // E14
   happyArcs: { eyes: "arcs", mouth: "smileU" }, // E15
@@ -37,15 +56,69 @@ export const EXPRESSIONS: Record<string, FaceSpec> = {
   // added for storytelling (drawn in full on the detailed model)
   surprised: { eyes: "wide", brows: "raised", mouth: "bigO" },
   amazed: { eyes: "sparkle", brows: "raised", mouth: "bigD" },
+  // singing "ooooo" with the eyes lifted to the sky (funny-ooo-abduction)
+  ooo: { eyes: "open", brows: "raised", mouth: "bigO", look: [0, -0.045] },
   wink: { eyes: "wink", brows: "oneArch", mouth: "wideU" },
   playful: { eyes: "wink", mouth: "tongue" },
+  // licking, eyes shut with pleasure (funny-remix ice cream)
+  lick: { eyes: "arcs", mouth: "tongue" },
   thinking: { eyes: "open", brows: "oneArch", mouth: "side", look: [0.035, -0.035] },
   suspicious: { eyes: "narrow", brows: "flat", mouth: "side", look: [0.035, 0] },
   determined: { eyes: "open", brows: "angry", mouth: "smirk" },
   cocky: { eyes: "halfLid", brows: "angry", mouth: "smirk" }, // Kyle's look: heavy lids, slanted brows, one-sided smirk
   sad: { eyes: "sad", brows: "worried", mouth: "frown", look: [0, 0.02] },
+  // funny-remix ice cream: the crying builds up in steps
+  trembling: { eyes: "sad", brows: "worried", mouth: "wavy", look: [0, 0.02] },
+  welling: { eyes: "sad", brows: "worried", mouth: "wavy", look: [0, 0.02], tears: true },
+  wail: { eyes: "closedSad", brows: "worried", mouth: "bigO", tears: true },
+  noScream: { eyes: "closedSad", brows: "worried", mouth: "bigO", tears: true },
   crying: { eyes: "closedSad", brows: "worried", mouth: "talkA", tears: true },
+  // funny-grasshopper: the cry with no sound, the wail, the huge breath and the insect on the nose
+  silentCry: { eyes: "chevron", brows: "worried", mouth: "wailOpen", tears: true, blush: true },
+  cryOpen: { eyes: "closedSad", brows: "worried", mouth: "wailOpen", tears: true },
+  gulp: { eyes: "wide", brows: "raised", mouth: "gulp" },
+  crossEyed: { eyes: "cross", brows: "raised", mouth: "wavy", sweat: true },
+  crossGulp: { eyes: "cross", brows: "worried", mouth: "gulp", sweat: true },
   embarrassed: { eyes: "open", brows: "worried", mouth: "wavy", look: [-0.035, 0.02], blush: true, sweat: true },
+  // dog-overtook-car: slow-blink deadpan defeat at the driver's window
+  doneStare: { eyes: "halfLid", brows: "flat", mouth: "dash" },
+  doneBlink: { eyes: "lines", brows: "flat", mouth: "dash" },
+  // Empire Cinema 2.0 viral comedy expressions (canonical Brian face art style)
+  laughChevron: { eyes: "chevron", brows: "raised", mouth: "bigD" },
+  smugTongue: { eyes: "halfLid", brows: "oneArch", mouth: "tongue", look: [-0.03, 0.012] },
+  smugSweat: { eyes: "halfLid", brows: "oneArch", mouth: "smirk", sweat: true },
+  // Martial arts master cool stare & legendary wink (Grandpa)
+  masterCool: { eyes: "halfLid", brows: "flat", mouth: "smirk" },
+  masterWink: { eyes: "wink", brows: "flat", mouth: "smirk" },
+  // funny-my-precious: disgusted "Ewww!" scrunched tongue-out & obsessive half-lidded "My precious..." smirk
+  ewDisgust: { eyes: "chevron", brows: "worried", mouth: "tongue", cheeks: true },
+  preciousSmug: { eyes: "halfLid", brows: "flat", mouth: "smirk" },
+  // Empire Cinema 2.5 Expanded Expression Pack (18 brand-new expressive faces for series & viral cast!)
+  creepyGrin: { eyes: "creepyVoid", brows: "none", mouth: "creepySmile" },
+  manicGlitch: { eyes: "sharpGlare", brows: "angry", mouth: "teethGrid" },
+  beastGrin: { eyes: "open", brows: "raised", mouth: "beastSmile" },
+  sigmaSmirk: { eyes: "sharpGlare", brows: "oneArch", mouth: "smirk" },
+  stoicFocus: { eyes: "sharpGlare", brows: "flat", mouth: "smileU" },
+  ballerCocky: { eyes: "dots", brows: "cockyBaller", mouth: "smirk" },
+  goofyCleetus: { eyes: "goofyWide", brows: "raised", mouth: "bigD" },
+  starryEyed: { eyes: "stars", brows: "raised", mouth: "bigD", blush: true },
+  heartEyes: { eyes: "hearts", brows: "raised", mouth: "wideU", blush: true },
+  moneyEyes: { eyes: "dollars", brows: "oneArch", mouth: "beastSmile" },
+  evilLaugh: { eyes: "sharpGlare", brows: "angry", mouth: "evilFang" },
+  catSmug: { eyes: "sparkle", brows: "raised", mouth: "catSmile", blush: true },
+  skeptical: { eyes: "narrow", brows: "oneArch", mouth: "side", look: [0.04, 0] },
+  deadpanFlat: { eyes: "halfLid", brows: "flat", mouth: "dash" },
+  sweatPanic: { eyes: "wide", brows: "worried", mouth: "shockSquiggle", sweat: true },
+  knockedOut: { eyes: "xEyes", brows: "worried", mouth: "wavy" },
+  hypedPog: { eyes: "sparkle", brows: "raised", mouth: "bigO" },
+  blushShy: { eyes: "sparkle", brows: "worried", mouth: "smileU", blush: true },
+  // Iconic IShowSpeed Unhinged Caretas Pack (+6 legendary meme expressions -> 50 total!)
+  speedBark: { eyes: "speedWild", brows: "angry", mouth: "speedRoar" },
+  speedCrazyGrin: { eyes: "speedSly", brows: "raised", mouth: "speedTeethGrin" },
+  speedSiuuu: { eyes: "speedWild", brows: "raised", mouth: "speedHypeOpen" },
+  speedLaughHold: { eyes: "tightSquint", brows: "worried", mouth: "holdLaugh", cheeks: true },
+  speedSideEye: { eyes: "sideEye", brows: "cockyBaller", mouth: "side" },
+  speedDerpCrazy: { eyes: "crazyAsym", brows: "cockyBaller", mouth: "crazyTongue" },
 };
 
 const INK = "#0b0b0b";
@@ -129,6 +202,12 @@ export const drawFace = (g: CanvasRenderingContext2D, S: number, base: FaceSpec,
   switch (spec.mouth) {
     case "smallD": openD(0.24, 0.14); break;
     case "bigD": openD(0.38, 0.22); break;
+    case "pout": { // thick lips turned down hard, a short lower lip under them
+      const w = g.lineWidth; g.lineWidth = w * 1.7;
+      g.beginPath(); g.moveTo(P(mx - 0.13), P(my + 0.055)); g.bezierCurveTo(P(mx - 0.08), P(my - 0.05), P(mx + 0.08), P(my - 0.05), P(mx + 0.13), P(my + 0.055)); g.stroke();
+      g.lineWidth = w * 1.1; g.beginPath(); g.moveTo(P(mx - 0.06), P(my + 0.055)); g.quadraticCurveTo(P(mx), P(my + 0.015), P(mx + 0.06), P(my + 0.055)); g.stroke();
+      g.lineWidth = w; break;
+    }
     case "frown": g.beginPath(); g.moveTo(P(mx - 0.08), P(my + 0.03)); g.quadraticCurveTo(P(mx), P(my - 0.05), P(mx + 0.08), P(my + 0.03)); g.stroke(); break;
     case "dash": line([[mx - 0.05, my], [mx + 0.05, my]]); break;
     case "wavy": g.beginPath(); g.moveTo(P(mx), P(my)); g.quadraticCurveTo(P(mx + 0.03), P(my - 0.02), P(mx + 0.05), P(my)); g.quadraticCurveTo(P(mx + 0.08), P(my + 0.02), P(mx + 0.1), P(my)); g.stroke(); break;

@@ -1,0 +1,937 @@
+{
+ "1": {
+  "who": "kyle",
+  "text": "BRIAN! LET ME IN!",
+  "dur": 1.84,
+  "file": "01_kyle.wav",
+  "words": [
+   [
+    "BRIAN!",
+    0,
+    0.68
+   ],
+   [
+    "LET",
+    0.88,
+    1.04
+   ],
+   [
+    "ME",
+    1.12,
+    1.28
+   ],
+   [
+    "IN!",
+    1.44,
+    1.84
+   ]
+  ]
+ },
+ "2": {
+  "who": "brian",
+  "text": "Yesterday I had one cookie.",
+  "dur": 1.83,
+  "file": "02_brian.wav",
+  "words": [
+   [
+    "Yesterday",
+    0,
+    0.54
+   ],
+   [
+    "I",
+    0.7,
+    0.78
+   ],
+   [
+    "had",
+    0.86,
+    1.02
+   ],
+   [
+    "one",
+    1.18,
+    1.34
+   ],
+   [
+    "cookie.",
+    1.42,
+    1.82
+   ]
+  ]
+ },
+ "3": {
+  "who": "brian",
+  "text": "Today I had a mansion. For six minutes.",
+  "dur": 3.27,
+  "file": "03_brian.wav",
+  "words": [
+   [
+    "Today",
+    0.02,
+    0.5
+   ],
+   [
+    "I",
+    0.66,
+    0.7
+   ],
+   [
+    "had",
+    0.74,
+    0.82
+   ],
+   [
+    "a",
+    0.9,
+    0.98
+   ],
+   [
+    "mansion.",
+    1.06,
+    1.62
+   ],
+   [
+    "For",
+    1.94,
+    2.1
+   ],
+   [
+    "six",
+    2.26,
+    2.5
+   ],
+   [
+    "minutes.",
+    2.66,
+    3.27
+   ]
+  ]
+ },
+ "4": {
+  "who": "josh",
+  "text": "I'll give you my shoe for that.",
+  "dur": 1.69,
+  "file": "04_josh.wav",
+  "words": [
+   [
+    "I'll",
+    0.01,
+    0.17
+   ],
+   [
+    "give",
+    0.25,
+    0.41
+   ],
+   [
+    "you",
+    0.45,
+    0.49
+   ],
+   [
+    "my",
+    0.61,
+    0.73
+   ],
+   [
+    "shoe",
+    0.81,
+    1.05
+   ],
+   [
+    "for",
+    1.13,
+    1.21
+   ],
+   [
+    "that.",
+    1.37,
+    1.69
+   ]
+  ]
+ },
+ "5": {
+  "who": "brian",
+  "text": "One shoe?",
+  "dur": 0.87,
+  "file": "05_brian.wav",
+  "words": [
+   [
+    "One",
+    0.12,
+    0.28
+   ],
+   [
+    "shoe?",
+    0.44,
+    0.87
+   ]
+  ]
+ },
+ "6": {
+  "who": "josh",
+  "text": "It's the good one.",
+  "dur": 1.07,
+  "file": "06_josh.wav",
+  "words": [
+   [
+    "It's",
+    0.13,
+    0.24
+   ],
+   [
+    "the",
+    0.32,
+    0.4
+   ],
+   [
+    "good",
+    0.48,
+    0.64
+   ],
+   [
+    "one.",
+    0.8,
+    1.07
+   ]
+  ]
+ },
+ "7": {
+  "who": "kyle",
+  "text": "You traded food for half of shoes?!",
+  "dur": 2.48,
+  "file": "07_kyle.wav",
+  "words": [
+   [
+    "You",
+    0.04,
+    0.2
+   ],
+   [
+    "traded",
+    0.28,
+    0.68
+   ],
+   [
+    "food",
+    0.76,
+    1.0
+   ],
+   [
+    "for",
+    1.08,
+    1.24
+   ],
+   [
+    "half",
+    1.36,
+    1.48
+   ],
+   [
+    "of",
+    1.56,
+    1.8
+   ],
+   [
+    "shoes?!",
+    1.88,
+    2.48
+   ]
+  ]
+ },
+ "8": {
+  "who": "josh",
+  "text": "I'm saving it for later.",
+  "dur": 1.29,
+  "file": "08_josh.wav",
+  "words": [
+   [
+    "I'm",
+    0.05,
+    0.29
+   ],
+   [
+    "saving",
+    0.45,
+    0.61
+   ],
+   [
+    "it",
+    0.65,
+    0.69
+   ],
+   [
+    "for",
+    0.77,
+    0.85
+   ],
+   [
+    "later.",
+    0.93,
+    1.29
+   ]
+  ]
+ },
+ "9": {
+  "who": "man",
+  "text": "My left shoe! A fish took it!",
+  "dur": 2.13,
+  "file": "09_man.wav",
+  "words": [
+   [
+    "My",
+    0.05,
+    0.21
+   ],
+   [
+    "left",
+    0.33,
+    0.45
+   ],
+   [
+    "shoe!",
+    0.53,
+    1.01
+   ],
+   [
+    "A",
+    1.17,
+    1.25
+   ],
+   [
+    "fish",
+    1.33,
+    1.57
+   ],
+   [
+    "took",
+    1.65,
+    1.81
+   ],
+   [
+    "it!",
+    1.89,
+    2.13
+   ]
+  ]
+ },
+ "10": {
+  "who": "brian",
+  "text": "Trade you.",
+  "dur": 0.56,
+  "file": "10_brian.wav",
+  "words": [
+   [
+    "Trade",
+    0.25,
+    0.3
+   ],
+   [
+    "you.",
+    0.38,
+    0.56
+   ]
+  ]
+ },
+ "11": {
+  "who": "man",
+  "text": "Take the rod. I'm done with fish.",
+  "dur": 2.39,
+  "file": "11_man.wav",
+  "words": [
+   [
+    "Take",
+    0.26,
+    0.29
+   ],
+   [
+    "the",
+    0.33,
+    0.37
+   ],
+   [
+    "rod.",
+    0.53,
+    1.09
+   ],
+   [
+    "I'm",
+    1.25,
+    1.49
+   ],
+   [
+    "done",
+    1.57,
+    1.65
+   ],
+   [
+    "with",
+    1.73,
+    1.89
+   ],
+   [
+    "fish.",
+    1.97,
+    2.39
+   ]
+  ]
+ },
+ "12": {
+  "who": "baker",
+  "text": "My hat! I can't bake without my hat!",
+  "dur": 2.53,
+  "file": "12_baker.wav",
+  "words": [
+   [
+    "My",
+    0.09,
+    0.25
+   ],
+   [
+    "hat!",
+    0.33,
+    0.77
+   ],
+   [
+    "I",
+    0.97,
+    1.01
+   ],
+   [
+    "can't",
+    1.05,
+    1.37
+   ],
+   [
+    "bake",
+    1.45,
+    1.61
+   ],
+   [
+    "without",
+    1.73,
+    1.85
+   ],
+   [
+    "my",
+    1.93,
+    2.01
+   ],
+   [
+    "hat!",
+    2.09,
+    2.53
+   ]
+  ]
+ },
+ "13": {
+  "who": "baker",
+  "text": "Take the cake. Take ANY cake.",
+  "dur": 2.07,
+  "file": "13_baker.wav",
+  "words": [
+   [
+    "Take",
+    0.17,
+    0.2
+   ],
+   [
+    "the",
+    0.28,
+    0.36
+   ],
+   [
+    "cake.",
+    0.52,
+    0.8
+   ],
+   [
+    "Take",
+    0.92,
+    1.08
+   ],
+   [
+    "ANY",
+    1.32,
+    1.56
+   ],
+   [
+    "cake.",
+    1.64,
+    2.07
+   ]
+  ]
+ },
+ "14": {
+  "who": "nana",
+  "text": "Is that cake for me?",
+  "dur": 1.65,
+  "file": "14_nana.wav",
+  "words": [
+   [
+    "Is",
+    0,
+    0.15
+   ],
+   [
+    "that",
+    0.24,
+    0.48
+   ],
+   [
+    "cake",
+    0.64,
+    0.8
+   ],
+   [
+    "for",
+    0.88,
+    1.12
+   ],
+   [
+    "me?",
+    1.28,
+    1.65
+   ]
+  ]
+ },
+ "15": {
+  "who": "brian",
+  "text": "For your scooter.",
+  "dur": 0.81,
+  "file": "15_brian.wav",
+  "words": [
+   [
+    "For",
+    0.08,
+    0.09
+   ],
+   [
+    "your",
+    0.17,
+    0.25
+   ],
+   [
+    "scooter.",
+    0.33,
+    0.81
+   ]
+  ]
+ },
+ "16": {
+  "who": "nana",
+  "text": "Deal. I never needed the brakes anyway.",
+  "dur": 2.7,
+  "file": "16_nana.wav",
+  "words": [
+   [
+    "Deal.",
+    0.54,
+    0.92
+   ],
+   [
+    "I",
+    1.0,
+    1.16
+   ],
+   [
+    "never",
+    1.28,
+    1.4
+   ],
+   [
+    "needed",
+    1.52,
+    1.64
+   ],
+   [
+    "the",
+    1.68,
+    1.72
+   ],
+   [
+    "brakes",
+    1.8,
+    2.04
+   ],
+   [
+    "anyway.",
+    2.12,
+    2.7
+   ]
+  ]
+ },
+ "17": {
+  "who": "man",
+  "text": "I need that scooter. NOW.",
+  "dur": 1.61,
+  "file": "17_man.wav",
+  "words": [
+   [
+    "I",
+    0.12,
+    0.14
+   ],
+   [
+    "need",
+    0.22,
+    0.3
+   ],
+   [
+    "that",
+    0.38,
+    0.46
+   ],
+   [
+    "scooter.",
+    0.54,
+    1.02
+   ],
+   [
+    "NOW.",
+    1.18,
+    1.61
+   ]
+  ]
+ },
+ "18": {
+  "who": "brian",
+  "text": "What do you have?",
+  "dur": 0.72,
+  "file": "18_brian.wav",
+  "words": [
+   [
+    "What",
+    0.06,
+    0.1
+   ],
+   [
+    "do",
+    0.14,
+    0.22
+   ],
+   [
+    "you",
+    0.26,
+    0.3
+   ],
+   [
+    "have?",
+    0.38,
+    0.72
+   ]
+  ]
+ },
+ "19": {
+  "who": "man",
+  "text": "...Barbara.",
+  "dur": 0.81,
+  "file": "19_man.wav",
+  "words": [
+   [
+    "...Barbara.",
+    0.16,
+    0.81
+   ]
+  ]
+ },
+ "20": {
+  "who": "kyle",
+  "text": "If Brian can do it, I can do it in ONE trade.",
+  "dur": 2.96,
+  "file": "20_kyle.wav",
+  "words": [
+   [
+    "If",
+    0.06,
+    0.22
+   ],
+   [
+    "Brian",
+    0.38,
+    0.54
+   ],
+   [
+    "can",
+    0.62,
+    0.7
+   ],
+   [
+    "do",
+    0.78,
+    0.86
+   ],
+   [
+    "it,",
+    0.94,
+    1.34
+   ],
+   [
+    "I",
+    1.42,
+    1.46
+   ],
+   [
+    "can",
+    1.5,
+    1.66
+   ],
+   [
+    "do",
+    1.7,
+    1.74
+   ],
+   [
+    "it",
+    1.82,
+    1.9
+   ],
+   [
+    "in",
+    2.02,
+    2.14
+   ],
+   [
+    "ONE",
+    2.22,
+    2.46
+   ],
+   [
+    "trade.",
+    2.66,
+    2.96
+   ]
+  ]
+ },
+ "21": {
+  "who": "baker",
+  "text": "I have been looking for Barbara's egg for ten years.",
+  "dur": 2.8,
+  "file": "21_baker.wav",
+  "words": [
+   [
+    "I",
+    0.13,
+    0.17
+   ],
+   [
+    "have",
+    0.21,
+    0.29
+   ],
+   [
+    "been",
+    0.37,
+    0.45
+   ],
+   [
+    "looking",
+    0.61,
+    0.77
+   ],
+   [
+    "for",
+    0.85,
+    0.93
+   ],
+   [
+    "Barbara's",
+    1.01,
+    1.41
+   ],
+   [
+    "egg",
+    1.49,
+    1.65
+   ],
+   [
+    "for",
+    1.77,
+    1.89
+   ],
+   [
+    "ten",
+    1.97,
+    2.21
+   ],
+   [
+    "years.",
+    2.29,
+    2.8
+   ]
+  ]
+ },
+ "22": {
+  "who": "baker",
+  "text": "The house is yours.",
+  "dur": 1.06,
+  "file": "22_baker.wav",
+  "words": [
+   [
+    "The",
+    0.05,
+    0.13
+   ],
+   [
+    "house",
+    0.25,
+    0.37
+   ],
+   [
+    "is",
+    0.45,
+    0.53
+   ],
+   [
+    "yours.",
+    0.61,
+    1.06
+   ]
+  ]
+ },
+ "23": {
+  "who": "brian",
+  "text": "Is that...",
+  "dur": 0.74,
+  "file": "23_brian.wav",
+  "words": [
+   [
+    "Is",
+    0.22,
+    0.26
+   ],
+   [
+    "that...",
+    0.34,
+    0.74
+   ]
+  ]
+ },
+ "24": {
+  "who": "josh",
+  "text": "Saved it.",
+  "dur": 0.72,
+  "file": "24_josh.wav",
+  "words": [
+   [
+    "Saved",
+    0.39,
+    0.45
+   ],
+   [
+    "it.",
+    0.53,
+    0.72
+   ]
+  ]
+ },
+ "25": {
+  "who": "josh",
+  "text": "Wanna trade?",
+  "dur": 0.66,
+  "file": "25_josh.wav",
+  "words": [
+   [
+    "Wanna",
+    0.04,
+    0.2
+   ],
+   [
+    "trade?",
+    0.28,
+    0.66
+   ]
+  ]
+ },
+ "26": {
+  "who": "brian",
+  "text": "Wait.",
+  "dur": 0.51,
+  "file": "26_brian.wav",
+  "words": [
+   [
+    "Wait.",
+    0.39,
+    0.51
+   ]
+  ]
+ },
+ "27": {
+  "who": "kyle",
+  "text": "BRIAN! I HAVE A SHOE!",
+  "dur": 1.69,
+  "file": "27_kyle.wav",
+  "words": [
+   [
+    "BRIAN!",
+    0.07,
+    0.76
+   ],
+   [
+    "I",
+    0.8,
+    0.84
+   ],
+   [
+    "HAVE",
+    0.88,
+    0.96
+   ],
+   [
+    "A",
+    1.12,
+    1.16
+   ],
+   [
+    "SHOE!",
+    1.2,
+    1.69
+   ]
+  ]
+ },
+ "28": {
+  "who": "brian",
+  "text": "Aaaaaaaah!",
+  "dur": 1.59,
+  "file": "28_brian.wav",
+  "words": [
+   [
+    "Aaaaaaaah!",
+    0.11,
+    1.59
+   ]
+  ]
+ },
+ "29": {
+  "who": "brian",
+  "text": "Mmmmm!",
+  "dur": 0.97,
+  "file": "29_brian.wav",
+  "words": [
+   [
+    "Mmmmm!",
+    0.14,
+    0.97
+   ]
+  ]
+ },
+ "30": {
+  "who": "kyle",
+  "text": "Hahaha! Hahahaha!",
+  "dur": 3.44,
+  "file": "30_kyle.wav",
+  "words": [
+   [
+    "Hahaha!",
+    1.02,
+    2.02
+   ],
+   [
+    "Hahahaha!",
+    2.22,
+    3.44
+   ]
+  ]
+ }
+}

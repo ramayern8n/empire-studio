@@ -1,0 +1,170 @@
+{
+  "shots": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "shots": [
+      {
+        "id": "cinema_living_hero",
+        "frames": 1,
+        "startAt": 24,
+        "set": "chocoLivingCinema",
+        "setParams": {},
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -0.6,
+            2.6,
+            -1.0
+          ],
+          "extent": 11
+        },
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -2.05,
+                4.15,
+                8.85
+              ],
+              "target": [
+                -0.55,
+                2.75,
+                -1.0
+              ]
+            }
+          ]
+        },
+        "actors": [
+          {
+            "character": "brian",
+            "pos": [
+              0.0,
+              -0.85
+            ],
+            "y": 0.95,
+            "yaw": -12,
+            "contactShadow": 0,
+            "clips": [
+              {
+                "clip": "couchPour",
+                "at": -10
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "confident"
+              }
+            ],
+            "look": [
+              -0.08,
+              -0.04
+            ]
+          }
+        ],
+        "vfx": [
+          {
+            "type": "chocoBag",
+            "scale": 0.62,
+            "open": true,
+            "handOf": 0,
+            "hands": "L",
+            "offset": [
+              -0.66,
+              -1.06,
+              0.36
+            ],
+            "rot": [
+              6,
+              -16,
+              -4
+            ],
+            "milkLevel": 0.72
+          },
+          {
+            "type": "milkPitcher",
+            "scale": 0.5,
+            "handOf": 0,
+            "hands": "R",
+            "offset": [
+              0.22,
+              0.22,
+              0.36
+            ],
+            "rotKeys": [
+              {
+                "f": 0,
+                "rot": [
+                  0,
+                  180,
+                  56
+                ]
+              }
+            ],
+            "pourKeys": [
+              {
+                "f": 0,
+                "v": 1.0
+              }
+            ],
+            "pourLen": 0.72,
+            "pourRadius": 0.85
+          }
+        ]
+      }
+    ],
+    "cast": {
+      "brian": {
+        "skin": "#ffa966",
+        "hair": {
+          "style": "backwardsCap",
+          "color": "#85482a",
+          "hat": "#521179",
+          "logo": {
+            "text": "ES",
+            "color": "#fcaa00",
+            "outline": "#764803"
+          }
+        },
+        "outfit": {
+          "torso": {
+            "kind": "varsity",
+            "color": "#521179",
+            "strip": "#fff7ec",
+            "trim": "#fdf4e8",
+            "buttons": "#fcaa00",
+            "ribbing": true,
+            "letters": {
+              "text": "ES",
+              "color": "#fcaa00",
+              "outline": "#764803"
+            },
+            "backLetters": {
+              "text": "ES",
+              "color": "#fcaa00",
+              "outline": "#764803"
+            }
+          },
+          "sleeves": {
+            "color": "#521179",
+            "length": 0.8,
+            "cuff": "#fdf4e8"
+          },
+          "legs": {
+            "color": "#343337",
+            "shoes": "#fbf3e6",
+            "shoeStripes": [
+              "#521179",
+              "#fcaa00"
+            ]
+          }
+        },
+        "model": "detailed"
+      }
+    }
+  },
+  "captions": []
+}

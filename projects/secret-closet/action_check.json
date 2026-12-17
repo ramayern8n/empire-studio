@@ -1,0 +1,8876 @@
+{
+ "shots": {
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "cast": {
+   "brian": {
+    "skin": "#ffa966",
+    "hair": {
+     "style": "backwardsCap",
+     "color": "#85482a",
+     "hat": "#521179",
+     "logo": {
+      "text": "ES",
+      "color": "#fcaa00",
+      "outline": "#764803"
+     }
+    },
+    "outfit": {
+     "torso": {
+      "kind": "varsity",
+      "color": "#521179",
+      "strip": "#fff7ec",
+      "trim": "#fdf4e8",
+      "buttons": "#fcaa00",
+      "ribbing": true,
+      "letters": {
+       "text": "ES",
+       "color": "#fcaa00",
+       "outline": "#764803"
+      },
+      "backLetters": {
+       "text": "ES",
+       "color": "#fcaa00",
+       "outline": "#764803"
+      }
+     },
+     "sleeves": {
+      "color": "#521179",
+      "length": 0.8,
+      "cuff": "#fdf4e8"
+     },
+     "legs": {
+      "color": "#343337",
+      "shoes": "#fbf3e6",
+      "shoeStripes": [
+       "#521179",
+       "#fcaa00"
+      ]
+     }
+    },
+    "model": "detailed"
+   },
+   "kyle": {
+    "model": "detailed",
+    "skin": "#f2c9a5",
+    "hair": {
+     "style": "backwardsCap",
+     "color": "#17171b",
+     "hat": "#141416"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "bomber",
+      "color": "#c4232b",
+      "color2": "#151517",
+      "strip": "#f6f6f4",
+      "trim": "#c9ced6"
+     },
+     "sleeves": {
+      "color": "#c4232b",
+      "lower": "#151517",
+      "cuff": "#151517"
+     },
+     "legs": {
+      "color": "#3a4054",
+      "shoes": "#121214"
+     }
+    },
+    "accessories": {
+     "headphones": "#171719"
+    },
+    "face": {
+     "mean": true,
+     "brow": "#0e0b0b",
+     "browWeight": 1.3
+    }
+   },
+   "kyleFriendly": {
+    "model": "detailed",
+    "skin": "#f2c9a5",
+    "hair": {
+     "style": "backwardsCap",
+     "color": "#17171b",
+     "hat": "#141416"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "bomber",
+      "color": "#c4232b",
+      "color2": "#151517",
+      "strip": "#f6f6f4",
+      "trim": "#c9ced6"
+     },
+     "sleeves": {
+      "color": "#c4232b",
+      "lower": "#151517",
+      "cuff": "#151517"
+     },
+     "legs": {
+      "color": "#3a4054",
+      "shoes": "#121214"
+     }
+    },
+    "accessories": {
+     "headphones": "#171719"
+    },
+    "face": {
+     "friendly": true,
+     "brow": "#0e0b0b"
+    }
+   },
+   "josh": {
+    "model": "detailed",
+    "skin": "#f1c8a0",
+    "hair": {
+     "style": "short",
+     "color": "#5c3017"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "overshirt",
+      "color": "#1d6e8c",
+      "strip": "#f3f3f1",
+      "trim": "#cfd6da"
+     },
+     "sleeves": {
+      "color": "#1d6e8c",
+      "length": 0.4
+     },
+     "legs": {
+      "color": "#a98d68",
+      "shoes": "#1b1b1e",
+      "sole": "#8b8e94",
+      "cargo": true
+     }
+    },
+    "accessories": {
+     "pendant": "#3fb2ff"
+    },
+    "face": {
+     "friendly": true,
+     "iris": "#5b3a1e"
+    }
+   },
+   "nana": {
+    "model": "detailed",
+    "skin": "#b98562",
+    "hair": {
+     "style": "bun",
+     "color": "#e9e6e1",
+     "hat": "#b9b4ad"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "stripes",
+      "color": "#b8506a",
+      "color2": "#f4dce4",
+      "bands": 6
+     },
+     "sleeves": {
+      "color": "#b8506a"
+     },
+     "legs": {
+      "color": "#4a3a40",
+      "shoes": "#f2f0ee"
+     }
+    },
+    "face": {
+     "brow": "#b9b4ad",
+     "browWeight": 0.75,
+     "lashes": true,
+     "wrinkles": true,
+     "iris": "#8a5a32"
+    }
+   }
+  },
+  "shots": [
+   {
+    "id": "s00",
+    "frames": 24,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       0.3,
+       3.3
+      ],
+      "yaw": 174,
+      "faces": [
+       {
+        "f": 0,
+        "v": "grittedAngry"
+       },
+       {
+        "f": 10,
+        "v": "surprised"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "bigKick",
+        "at": -4
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.982,
+        6.464,
+        14.085
+       ],
+       "target": [
+        0,
+        5.2,
+        0.2
+       ]
+      },
+      {
+       "f": 24,
+       "pos": [
+        1.581,
+        6.094,
+        10.746
+       ],
+       "target": [
+        0,
+        5.1,
+        -0.5
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 10,
+       "f1": 20,
+       "ampDeg": [
+        1.2,
+        1.0
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "openAt": 10,
+      "openDur": 9,
+      "kick": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "portalFlash",
+      "pos": [
+       0,
+       4.4,
+       0.3
+      ],
+      "at": 10,
+      "dur": 16,
+      "size": 7.5,
+      "intensity": 0.36
+     },
+     {
+      "type": "floatChair",
+      "pos": [
+       0,
+       0.55,
+       -16.2
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "s01",
+    "frames": 91,
+    "set": "closetHallway",
+    "look": "PENTHOUSE_GOLD",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -2.5,
+       3.9
+      ],
+      "yaw": 152,
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       },
+       {
+        "f": 26,
+        "v": "scream"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "windLean",
+        "at": -10
+       },
+       {
+        "clip": "armsUp",
+        "at": 8
+       }
+      ],
+      "talk": [
+       [
+        4,
+        29
+       ],
+       [
+        33,
+        91
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       0.0,
+       -16.0
+      ],
+      "yaw": 0,
+      "y": 1.0,
+      "faces": [
+       {
+        "f": 0,
+        "v": "confident"
+       },
+       {
+        "f": 33,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "chairSip",
+        "at": -10
+       },
+       {
+        "clip": "wave",
+        "at": 33
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.054,
+        6.889,
+        12.58
+       ],
+       "target": [
+        0,
+        5.3,
+        -2.5
+       ]
+      },
+      {
+       "f": 91,
+       "pos": [
+        -0.613,
+        6.438,
+        6.196
+       ],
+       "target": [
+        0,
+        5.0,
+        -5.5
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 26,
+       "f1": 50,
+       "ampDeg": [
+        0.55,
+        0.45
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "portalFlash",
+      "pos": [
+       0,
+       4.4,
+       0.3
+      ],
+      "at": 0,
+      "dur": 18,
+      "size": 7.2,
+      "intensity": 0.3
+     },
+     {
+      "type": "floatChair",
+      "pos": [
+       0,
+       0.55,
+       -16.2
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s02",
+    "frames": 46,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       0.0,
+       5.0
+      ],
+      "yaw": 180,
+      "faces": [
+       {
+        "f": 0,
+        "v": "grittedAngry"
+       },
+       {
+        "f": 16,
+        "v": "hollowShock"
+       },
+       {
+        "f": 28,
+        "v": "crossEyed"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "runLeaning",
+        "at": -6
+       },
+       {
+        "clip": "startle",
+        "at": 16
+       },
+       {
+        "clip": "slipFall",
+        "at": 22
+       },
+       {
+        "clip": "sitFloor",
+        "at": 32
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0.0,
+         5.0
+        ]
+       },
+       {
+        "f": 16,
+        "pos": [
+         0.0,
+         1.05
+        ]
+       },
+       {
+        "f": 26,
+        "pos": [
+         0.0,
+         2.3
+        ]
+       }
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       0.0,
+       -15.8
+      ],
+      "yaw": 0,
+      "y": 1.0,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "wave",
+        "at": -10
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        4.621,
+        5.808,
+        10.875
+       ],
+       "target": [
+        0,
+        4.7,
+        1.4
+       ]
+      },
+      {
+       "f": 16,
+       "pos": [
+        3.721,
+        5.562,
+        8.859
+       ],
+       "target": [
+        0,
+        4.6,
+        0.5
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 46,
+       "pos": [
+        3.615,
+        4.902,
+        10.948
+       ],
+       "target": [
+        0,
+        3.2,
+        2.0
+       ],
+       "ease": "easeInOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 16,
+       "f1": 28,
+       "ampDeg": [
+        1.5,
+        1.2
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple",
+      "hitAt": 16,
+      "hitUV": [
+       0.5,
+       0.54
+      ]
+     },
+     {
+      "type": "popText",
+      "at": 16,
+      "pos": [
+       0,
+       6.2,
+       1.0
+      ],
+      "text": "BONK!",
+      "color": "#ffd23c",
+      "stroke": "#240840",
+      "size": 1.6,
+      "dur": 22
+     },
+     {
+      "type": "floatChair",
+      "pos": [
+       0,
+       0.55,
+       -16.2
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "s03",
+    "frames": 91,
+    "set": "closetHallway",
+    "look": "PENTHOUSE_GOLD",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": false
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.0,
+       -16.0
+      ],
+      "yaw": 6,
+      "y": 1.0,
+      "faces": [
+       {
+        "f": 0,
+        "v": "confident"
+       },
+       {
+        "f": 59,
+        "v": "wink"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "chairSip",
+        "at": -10
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -2.182,
+        6.675,
+        -5.733
+       ],
+       "target": [
+        0.0,
+        5.2,
+        -16.0
+       ]
+      },
+      {
+       "f": 91,
+       "pos": [
+        -1.877,
+        6.469,
+        -7.17
+       ],
+       "target": [
+        0.0,
+        5.2,
+        -16.0
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "floatChair",
+      "pos": [
+       0,
+       0.55,
+       -16.2
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s04",
+    "frames": 145,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       0.0,
+       2.4
+      ],
+      "yaw": 18,
+      "faces": [
+       {
+        "f": 0,
+        "v": "crossEyed"
+       },
+       {
+        "f": 76,
+        "v": "angryFrown"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "sitFloor",
+        "at": -10
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2.668,
+        5.945,
+        12.502
+       ],
+       "target": [
+        0,
+        4.0,
+        1.8
+       ]
+      },
+      {
+       "f": 145,
+       "pos": [
+        1.272,
+        7.651,
+        12.904
+       ],
+       "target": [
+        0,
+        6.8,
+        0.8
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple"
+     },
+     {
+      "type": "floatChair",
+      "pos": [
+       0,
+       0.55,
+       -16.2
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s05",
+    "frames": 28,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "broom",
+     "hallway": true,
+     "bulbOn": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       -2.2,
+       5.4
+      ],
+      "yaw": 18,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.0,
+        5.445,
+        16.399
+       ],
+       "target": [
+        0,
+        3.8,
+        3.0
+       ]
+      },
+      {
+       "f": 28,
+       "pos": [
+        0.0,
+        5.248,
+        14.791
+       ],
+       "target": [
+        0,
+        3.8,
+        3.0
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 0",
+      "sub": "BROOM CLOSET",
+      "theme": "rusty"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s06",
+    "frames": 36,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "broom",
+     "hallway": true,
+     "bulbOn": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.0,
+       2.2
+      ],
+      "yaw": 180,
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "startle",
+        "at": 0
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0.0,
+         2.2
+        ]
+       },
+       {
+        "f": 14,
+        "pos": [
+         0.0,
+         -2.5
+        ]
+       }
+      ]
+     },
+     {
+      "character": "kyle",
+      "pos": [
+       -1.4,
+       3.6
+      ],
+      "yaw": 145,
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 20,
+        "v": "laugh"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "castForward",
+        "at": 2
+       },
+       {
+        "clip": "armsUp",
+        "at": 24
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -1.4,
+         3.6
+        ]
+       },
+       {
+        "f": 16,
+        "pos": [
+         -1.2,
+         2.6
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.688,
+        5.854,
+        12.85
+       ],
+       "target": [
+        0,
+        4.6,
+        1.5
+       ]
+      },
+      {
+       "f": 36,
+       "pos": [
+        3.091,
+        5.443,
+        10.532
+       ],
+       "target": [
+        0.3,
+        4.2,
+        0.8
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 22,
+       "f1": 28,
+       "ampDeg": [
+        0.8,
+        0.7
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true,
+      "closeAt": 16,
+      "closeDur": 8
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 0",
+      "sub": "BROOM CLOSET",
+      "theme": "rusty"
+     },
+     {
+      "type": "schoolChair",
+      "pos": [
+       1.35,
+       0,
+       1.35
+      ],
+      "jammed": true,
+      "rotY": 3.1416,
+      "at": 24
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s07",
+    "frames": 81,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "broom",
+     "hallway": true,
+     "bulbOn": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -1.8,
+       3.1
+      ],
+      "yaw": 22,
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       },
+       {
+        "f": 52,
+        "v": "smug"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 4
+       }
+      ],
+      "talk": [
+       [
+        34,
+        77
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.488,
+        5.337,
+        11.354
+       ],
+       "target": [
+        -0.5,
+        4.5,
+        2.0
+       ]
+      },
+      {
+       "f": 81,
+       "pos": [
+        1.29,
+        5.253,
+        10.419
+       ],
+       "target": [
+        -0.5,
+        4.5,
+        2.0
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 0",
+      "sub": "BROOM CLOSET",
+      "theme": "rusty"
+     },
+     {
+      "type": "schoolChair",
+      "pos": [
+       1.35,
+       0,
+       1.35
+      ],
+      "jammed": true,
+      "rotY": 3.1416
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s08",
+    "frames": 126,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "broom",
+     "hallway": false,
+     "bulbOn": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.1,
+       -3.5
+      ],
+      "yaw": 14,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       },
+       {
+        "f": 74,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "holdSmall",
+        "at": -10
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.613,
+        4.715,
+        3.988
+       ],
+       "target": [
+        0.0,
+        3.9,
+        -3.6
+       ]
+      },
+      {
+       "f": 126,
+       "pos": [
+        -1.387,
+        4.601,
+        2.925
+       ],
+       "target": [
+        0.0,
+        3.9,
+        -3.6
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "crookedFrame",
+      "pos": [
+       0.2,
+       5.4,
+       -5.85
+      ],
+      "tilt": 0.36
+     },
+     {
+      "type": "mopProp",
+      "handOf": 0,
+      "hands": "R",
+      "sweep": true
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s09",
+    "frames": 96,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "broom",
+     "hallway": false,
+     "bulbOn": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.1,
+       -3.7
+      ],
+      "yaw": 10,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 51,
+        "v": "happyArcs"
+       },
+       {
+        "f": 74,
+        "v": "confident"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "holdSmall",
+        "at": -10
+       },
+       {
+        "clip": "reachForward",
+        "at": 74
+       }
+      ],
+      "talk": [
+       [
+        2,
+        72
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.346,
+        5.028,
+        3.064
+       ],
+       "target": [
+        0.1,
+        4.4,
+        -4.0
+       ]
+      },
+      {
+       "f": 96,
+       "pos": [
+        1.246,
+        4.977,
+        2.499
+       ],
+       "target": [
+        0.1,
+        4.4,
+        -4.0
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "crookedFrame",
+      "pos": [
+       0.2,
+       5.4,
+       -5.85
+      ],
+      "tilt": 0.36,
+      "straightAt": 74
+     },
+     {
+      "type": "mopProp",
+      "handOf": 0,
+      "hands": "R",
+      "sweep": false,
+      "hideAt": 74
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s10",
+    "frames": 44,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "cozy",
+     "hallway": true
+    },
+    "actors": [],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.762,
+        6.106,
+        14.883
+       ],
+       "target": [
+        0.4,
+        4.4,
+        1.4
+       ]
+      },
+      {
+       "f": 44,
+       "pos": [
+        0.82,
+        6.428,
+        12.226
+       ],
+       "target": [
+        0.0,
+        5.4,
+        0.5
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 6,
+       "f1": 16,
+       "ampDeg": [
+        1.1,
+        0.9
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 0",
+      "sub": "BROOM CLOSET",
+      "theme": "rusty",
+      "states": [
+       [
+        0,
+        "LEVEL 0",
+        "BROOM CLOSET",
+        "rusty"
+       ],
+       [
+        6,
+        "CALM +1",
+        "LEVEL UP!",
+        "purpleGold"
+       ],
+       [
+        20,
+        "LEVEL 1",
+        "COZY ROOM",
+        "purpleGold"
+       ]
+      ]
+     },
+     {
+      "type": "schoolChair",
+      "pos": [
+       1.35,
+       0,
+       1.35
+      ],
+      "jammed": true,
+      "rotY": 3.1416,
+      "blastAt": 6,
+      "blastDur": 28,
+      "blastX": 2.4,
+      "blastZ": 5.0
+     },
+     {
+      "type": "levelExpand",
+      "pos": [
+       0,
+       4.5,
+       0.4
+      ],
+      "at": 6,
+      "dur": 28,
+      "radius": 8.0
+     },
+     {
+      "type": "portalFlash",
+      "pos": [
+       0,
+       4.4,
+       0.3
+      ],
+      "at": 6,
+      "dur": 16,
+      "size": 7.0,
+      "intensity": 0.38
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s11",
+    "frames": 146,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "cozy",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "josh",
+      "pos": [
+       3.4,
+       3.2
+      ],
+      "yaw": -42,
+      "faces": [
+       {
+        "f": 0,
+        "v": "thinking"
+       },
+       {
+        "f": 20,
+        "v": "surprised"
+       },
+       {
+        "f": 92,
+        "v": "amazed"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -4
+       },
+       {
+        "clip": "reachForward",
+        "at": 10
+       },
+       {
+        "clip": "armsUp",
+        "at": 38
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         3.4,
+         3.2
+        ]
+       },
+       {
+        "f": 14,
+        "pos": [
+         1.5,
+         2.2
+        ]
+       }
+      ],
+      "talk": [
+       [
+        32,
+        50
+       ],
+       [
+        54,
+        88
+       ],
+       [
+        92,
+        141
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       -1.2,
+       -5.8
+      ],
+      "yaw": 18,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "wave",
+        "at": 18
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.652,
+        5.802,
+        12.194
+       ],
+       "target": [
+        0.5,
+        4.6,
+        1.2
+       ]
+      },
+      {
+       "f": 146,
+       "pos": [
+        1.65,
+        5.78,
+        8.52
+       ],
+       "target": [
+        0.2,
+        4.5,
+        -1.8
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "openAt": 14,
+      "openDur": 14
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 1",
+      "sub": "COZY ROOM",
+      "theme": "purpleGold"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s12",
+    "frames": 108,
+    "set": "closetHallway",
+    "look": "PENTHOUSE_GOLD",
+    "setParams": {
+     "inside": "cozy",
+     "hallway": false
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       -1.3,
+       -7.2
+      ],
+      "yaw": 20,
+      "faces": [
+       {
+        "f": 0,
+        "v": "thinking"
+       },
+       {
+        "f": 57,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 6
+       }
+      ],
+      "talk": [
+       [
+        2,
+        7
+       ],
+       [
+        12,
+        67
+       ],
+       [
+        72,
+        79
+       ],
+       [
+        86,
+        106
+       ]
+      ]
+     },
+     {
+      "character": "josh",
+      "pos": [
+       1.9,
+       -6.2
+      ],
+      "yaw": -30,
+      "look": [
+       -0.04,
+       0.0
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "amazed"
+       },
+       {
+        "f": 86,
+        "v": "happyArcs"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.589,
+        5.601,
+        2.803
+       ],
+       "target": [
+        0.0,
+        4.2,
+        -8.5
+       ]
+      },
+      {
+       "f": 108,
+       "pos": [
+        -1.366,
+        5.405,
+        1.221
+       ],
+       "target": [
+        0.0,
+        4.2,
+        -8.5
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s13",
+    "frames": 71,
+    "set": "closetHallway",
+    "look": "PENTHOUSE_GOLD",
+    "setParams": {
+     "inside": "cozy",
+     "hallway": false
+    },
+    "actors": [
+     {
+      "character": "josh",
+      "pos": [
+       1.2,
+       -6.4
+      ],
+      "yaw": -10,
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       },
+       {
+        "f": 23,
+        "v": "happyArcs"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 23
+       },
+       {
+        "clip": "cheerLoop",
+        "at": 49
+       }
+      ],
+      "talk": [
+       [
+        10,
+        13
+       ],
+       [
+        23,
+        44
+       ],
+       [
+        49,
+        56
+       ],
+       [
+        61,
+        68
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       -2.2,
+       -7.2
+      ],
+      "yaw": 35,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.386,
+        5.158,
+        1.459
+       ],
+       "target": [
+        1.0,
+        4.6,
+        -6.4
+       ]
+      },
+      {
+       "f": 71,
+       "pos": [
+        -0.289,
+        5.119,
+        0.909
+       ],
+       "target": [
+        1.0,
+        4.6,
+        -6.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s14",
+    "frames": 106,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "cozy",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -3.4,
+       7.0
+      ],
+      "yaw": 76,
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 28,
+        "v": "cocky"
+       },
+       {
+        "f": 84,
+        "v": "laugh"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -4
+       },
+       {
+        "clip": "handRight",
+        "at": 6
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -3.4,
+         7.0
+        ]
+       },
+       {
+        "f": 10,
+        "pos": [
+         -1.2,
+         6.4
+        ]
+       }
+      ],
+      "talk": [
+       [
+        34,
+        103
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       1.1,
+       6.4
+      ],
+      "yaw": -70,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       },
+       {
+        "f": 14,
+        "v": "surprised"
+       },
+       {
+        "f": 38,
+        "v": "calm"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "startle",
+        "at": 14
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.732,
+        5.075,
+        16.871
+       ],
+       "target": [
+        0.0,
+        3.6,
+        6.4
+       ]
+      },
+      {
+       "f": 106,
+       "pos": [
+        0.63,
+        4.869,
+        15.405
+       ],
+       "target": [
+        0.0,
+        3.6,
+        6.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 1",
+      "sub": "COZY ROOM",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "sodaSpill",
+      "handOf": 0,
+      "hands": "R",
+      "spillAt": 10,
+      "target": [
+       1.0,
+       0.1,
+       6.4
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 5,
+      "area": [
+       -8.8,
+       -6.8,
+       10.5,
+       22.0
+      ],
+      "facing": 75,
+      "mood": "laugh",
+      "cheer": 0.0,
+      "walk": 0.25,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 31
+     },
+     {
+      "palette": "fire",
+      "count": 5,
+      "area": [
+       6.8,
+       8.8,
+       10.5,
+       22.0
+      ],
+      "facing": -75,
+      "mood": "laugh",
+      "cheer": 0.0,
+      "walk": 0.25,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 38
+     }
+    ]
+   },
+   {
+    "id": "s15",
+    "frames": 90,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "cozy",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       1.1,
+       6.4
+      ],
+      "yaw": -68,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 31,
+        "v": "happyArcs"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "handRight",
+        "at": 8
+       }
+      ],
+      "talk": [
+       [
+        2,
+        22
+       ],
+       [
+        31,
+        90
+       ]
+      ]
+     },
+     {
+      "character": "kyle",
+      "pos": [
+       -1.2,
+       6.4
+      ],
+      "yaw": 68,
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 50,
+        "v": "surprised"
+       },
+       {
+        "f": 65,
+        "v": "suspicious"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.921,
+        5.067,
+        14.906
+       ],
+       "target": [
+        0.2,
+        4.3,
+        6.4
+       ]
+      },
+      {
+       "f": 90,
+       "pos": [
+        -1.751,
+        5.006,
+        14.226
+       ],
+       "target": [
+        0.2,
+        4.3,
+        6.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 1",
+      "sub": "COZY ROOM",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "napkinProp",
+      "handOf": 0,
+      "hands": "R"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 5,
+      "area": [
+       -8.8,
+       -6.8,
+       10.5,
+       22.0
+      ],
+      "facing": 75,
+      "mood": "neutralTalk",
+      "cheer": 0.0,
+      "walk": 0.15,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 32
+     },
+     {
+      "palette": "fire",
+      "count": 5,
+      "area": [
+       6.8,
+       8.8,
+       10.5,
+       22.0
+      ],
+      "facing": -75,
+      "mood": "neutralTalk",
+      "cheer": 0.0,
+      "walk": 0.15,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 39
+     }
+    ]
+   },
+   {
+    "id": "s16",
+    "frames": 38,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       2.2,
+       7.6
+      ],
+      "yaw": -150,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     },
+     {
+      "character": "kyle",
+      "pos": [
+       -2.4,
+       7.6
+      ],
+      "yaw": 150,
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.0,
+        7.438,
+        14.646
+       ],
+       "target": [
+        0,
+        6.2,
+        0.5
+       ]
+      },
+      {
+       "f": 38,
+       "pos": [
+        0.0,
+        8.939,
+        10.774
+       ],
+       "target": [
+        0,
+        8.2,
+        0.2
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 8,
+       "f1": 16,
+       "ampDeg": [
+        0.9,
+        0.8
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 1",
+      "sub": "COZY ROOM",
+      "theme": "purpleGold",
+      "states": [
+       [
+        0,
+        "LEVEL 1",
+        "COZY ROOM",
+        "purpleGold"
+       ],
+       [
+        8,
+        "LEVEL 10",
+        "ARCADE",
+        "purpleGold"
+       ]
+      ]
+     },
+     {
+      "type": "levelExpand",
+      "pos": [
+       0,
+       5.6,
+       0.4
+      ],
+      "at": 8,
+      "dur": 26,
+      "radius": 8.5
+     },
+     {
+      "type": "portalFlash",
+      "pos": [
+       0,
+       5.0,
+       0.3
+      ],
+      "at": 8,
+      "dur": 16,
+      "size": 7.5,
+      "intensity": 0.36
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s17",
+    "frames": 78,
+    "set": "closetHallway",
+    "look": "ARCADE_NEON",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": false
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       -1.6,
+       -10.4
+      ],
+      "yaw": 16,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 24,
+        "v": "laugh"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "holdSmall",
+        "at": -10
+       },
+       {
+        "clip": "cheerLoop",
+        "at": 28
+       }
+      ]
+     },
+     {
+      "character": "josh",
+      "pos": [
+       1.7,
+       -10.6
+      ],
+      "yaw": -16,
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       },
+       {
+        "f": 20,
+        "v": "laugh"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "cheerLoop",
+        "at": -10
+       },
+       {
+        "clip": "holdSmall",
+        "at": 34
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 50,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -2.83,
+        7.181,
+        3.049
+       ],
+       "target": [
+        0,
+        4.6,
+        -13.0
+       ]
+      },
+      {
+       "f": 78,
+       "pos": [
+        1.796,
+        5.984,
+        0.778
+       ],
+       "target": [
+        0,
+        4.4,
+        -12.0
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "milkshakeCup",
+      "handOf": 0,
+      "hands": "R",
+      "color": "#b868ff",
+      "offset": [
+       0,
+       0.32,
+       0.4
+      ]
+     },
+     {
+      "type": "milkshakeCup",
+      "handOf": 1,
+      "hands": "L",
+      "color": "#ff78b4",
+      "offset": [
+       0,
+       0.32,
+       0.4
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s18",
+    "frames": 79,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       -0.8,
+       0.5
+      ],
+      "yaw": 12,
+      "faces": [
+       {
+        "f": 0,
+        "v": "confident"
+       },
+       {
+        "f": 26,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -4
+       },
+       {
+        "clip": "holdSmall",
+        "at": 32
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -0.8,
+         0.5
+        ]
+       },
+       {
+        "f": 36,
+        "pos": [
+         -1.2,
+         4.2
+        ]
+       }
+      ]
+     },
+     {
+      "character": "josh",
+      "pos": [
+       0.9,
+       -0.5
+      ],
+      "yaw": -10,
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       },
+       {
+        "f": 36,
+        "v": "happyArcs"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -4
+       },
+       {
+        "clip": "holdSmall",
+        "at": 32
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0.9,
+         -0.5
+        ]
+       },
+       {
+        "f": 38,
+        "pos": [
+         1.3,
+         4.2
+        ]
+       }
+      ],
+      "talk": [
+       [
+        26,
+        55
+       ],
+       [
+        60,
+        74
+       ]
+      ]
+     },
+     {
+      "character": "kyle",
+      "pos": [
+       -3.2,
+       6.2
+      ],
+      "yaw": 125,
+      "look": [
+       0.04,
+       0.0
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.798,
+        5.602,
+        13.609
+       ],
+       "target": [
+        0,
+        4.4,
+        2.2
+       ]
+      },
+      {
+       "f": 79,
+       "pos": [
+        0.0,
+        5.119,
+        13.364
+       ],
+       "target": [
+        0,
+        4.3,
+        4.0
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true,
+      "closeAt": 16,
+      "closeDur": 10
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 10",
+      "sub": "ARCADE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "milkshakeCup",
+      "handOf": 0,
+      "hands": "L",
+      "color": "#b868ff",
+      "offset": [
+       -0.1,
+       0.35,
+       0.38
+      ]
+     },
+     {
+      "type": "milkshakeCup",
+      "handOf": 1,
+      "hands": "R",
+      "color": "#ff78b4",
+      "offset": [
+       0.1,
+       0.35,
+       0.38
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s19",
+    "frames": 75,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -1.5,
+       5.2
+      ],
+      "yaw": 22,
+      "faces": [
+       {
+        "f": 0,
+        "v": "suspicious"
+       },
+       {
+        "f": 43,
+        "v": "angryTalk"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 43
+       }
+      ],
+      "talk": [
+       [
+        2,
+        14
+       ],
+       [
+        20,
+        72
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.479,
+        5.172,
+        13.137
+       ],
+       "target": [
+        -1.5,
+        4.6,
+        5.2
+       ]
+      },
+      {
+       "f": 75,
+       "pos": [
+        0.321,
+        5.126,
+        12.502
+       ],
+       "target": [
+        -1.5,
+        4.6,
+        5.2
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 10",
+      "sub": "ARCADE",
+      "theme": "purpleGold"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s20",
+    "frames": 57,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.5,
+       4.6
+      ],
+      "yaw": -12,
+      "faces": [
+       {
+        "f": 0,
+        "v": "confident"
+       },
+       {
+        "f": 34,
+        "v": "wink"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "holdSmall",
+        "at": -10
+       }
+      ],
+      "talk": [
+       [
+        2,
+        28
+       ],
+       [
+        34,
+        51
+       ]
+      ]
+     },
+     {
+      "character": "josh",
+      "pos": [
+       2.6,
+       4.8
+      ],
+      "yaw": -26,
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.855,
+        5.186,
+        12.852
+       ],
+       "target": [
+        0.6,
+        4.6,
+        4.6
+       ]
+      },
+      {
+       "f": 57,
+       "pos": [
+        -0.753,
+        5.145,
+        12.275
+       ],
+       "target": [
+        0.6,
+        4.6,
+        4.6
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 10",
+      "sub": "ARCADE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "milkshakeCup",
+      "handOf": 0,
+      "hands": "R",
+      "color": "#b868ff",
+      "offset": [
+       0.05,
+       0.34,
+       0.42
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s21",
+    "frames": 78,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -0.4,
+       4.2
+      ],
+      "yaw": 8,
+      "look": [
+       0.0,
+       -0.04
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "suspicious"
+       },
+       {
+        "f": 44,
+        "v": "determined"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "fists",
+        "at": 35
+       }
+      ],
+      "talk": [
+       [
+        2,
+        31
+       ],
+       [
+        35,
+        38
+       ],
+       [
+        44,
+        73
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.656,
+        4.998,
+        11.716
+       ],
+       "target": [
+        -0.4,
+        4.6,
+        4.2
+       ]
+      },
+      {
+       "f": 78,
+       "pos": [
+        0.572,
+        4.966,
+        11.114
+       ],
+       "target": [
+        -0.4,
+        4.6,
+        4.2
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 10",
+      "sub": "ARCADE",
+      "theme": "purpleGold"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s22",
+    "frames": 74,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -3.0,
+       9.5
+      ],
+      "yaw": 172,
+      "faces": [
+       {
+        "f": 0,
+        "v": "determined"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -4
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -3.0,
+         9.5
+        ]
+       },
+       {
+        "f": 72,
+        "pos": [
+         -1.4,
+         6.2
+        ]
+       }
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       1.2,
+       5.8
+      ],
+      "yaw": -35,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "holdSmall",
+        "at": -10
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2.544,
+        5.775,
+        18.663
+       ],
+       "target": [
+        -0.8,
+        4.5,
+        7.0
+       ]
+      },
+      {
+       "f": 74,
+       "pos": [
+        2.009,
+        5.571,
+        16.797
+       ],
+       "target": [
+        -0.8,
+        4.5,
+        7.0
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 10",
+      "sub": "ARCADE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "schoolBooks",
+      "handOf": 1,
+      "hands": "both"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 5,
+      "area": [
+       -8.8,
+       -6.8,
+       10.5,
+       22.0
+      ],
+      "facing": 75,
+      "mood": "surprised",
+      "cheer": 0.0,
+      "walk": 0.3,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 41
+     },
+     {
+      "palette": "fire",
+      "count": 5,
+      "area": [
+       6.8,
+       8.8,
+       10.5,
+       22.0
+      ],
+      "facing": -75,
+      "mood": "surprised",
+      "cheer": 0.0,
+      "walk": 0.3,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 48
+     }
+    ]
+   },
+   {
+    "id": "s23",
+    "frames": 97,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -1.4,
+       6.0
+      ],
+      "yaw": 64,
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryTalk"
+       },
+       {
+        "f": 56,
+        "v": "grittedAngry"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "fists",
+        "at": -10
+       },
+       {
+        "clip": "castForward",
+        "at": 53
+       }
+      ],
+      "talk": [
+       [
+        4,
+        95
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       1.2,
+       6.0
+      ],
+      "yaw": -64,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       },
+       {
+        "f": 64,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "holdSmall",
+        "at": -10
+       },
+       {
+        "clip": "shrugOut",
+        "at": 64
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.791,
+        5.492,
+        16.81
+       ],
+       "target": [
+        0.0,
+        4.3,
+        5.5
+       ]
+      },
+      {
+       "f": 97,
+       "pos": [
+        0.68,
+        5.325,
+        15.227
+       ],
+       "target": [
+        0.0,
+        4.3,
+        5.5
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 56,
+       "f1": 64,
+       "ampDeg": [
+        0.7,
+        0.6
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 10",
+      "sub": "ARCADE",
+      "theme": "purpleGold",
+      "states": [
+       [
+        0,
+        "LEVEL 10",
+        "ARCADE",
+        "purpleGold"
+       ],
+       [
+        66,
+        "LEVEL 25",
+        "UPGRADED!",
+        "purpleGold"
+       ]
+      ]
+     },
+     {
+      "type": "schoolBooks",
+      "pos": [
+       0.9,
+       2.8,
+       6.0
+      ],
+      "dropAt": 56
+     },
+     {
+      "type": "levelExpand",
+      "pos": [
+       0,
+       5.5,
+       0.4
+      ],
+      "at": 66,
+      "dur": 22,
+      "radius": 6.5
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 5,
+      "area": [
+       -8.8,
+       -6.8,
+       10.5,
+       22.0
+      ],
+      "facing": 75,
+      "mood": "surprised",
+      "cheer": 0.0,
+      "walk": 0.2,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 42
+     },
+     {
+      "palette": "fire",
+      "count": 5,
+      "area": [
+       6.8,
+       8.8,
+       10.5,
+       22.0
+      ],
+      "facing": -75,
+      "mood": "surprised",
+      "cheer": 0.0,
+      "walk": 0.2,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 49
+     }
+    ]
+   },
+   {
+    "id": "s24",
+    "frames": 44,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -1.8,
+       5.8
+      ],
+      "yaw": 58,
+      "faces": [
+       {
+        "f": 0,
+        "v": "grittedAngry"
+       },
+       {
+        "f": 30,
+        "v": "surprised"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "throwTray",
+        "at": 2
+       }
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       1.8,
+       5.8
+      ],
+      "yaw": -58,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 30,
+        "v": "happyArcs"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 26
+       },
+       {
+        "clip": "cheerLoop",
+        "at": 34
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.0,
+        6.559,
+        18.129
+       ],
+       "target": [
+        0,
+        5.2,
+        5.2
+       ]
+      },
+      {
+       "f": 18,
+       "pos": [
+        0.0,
+        6.84,
+        17.792
+       ],
+       "target": [
+        0,
+        6.4,
+        5.2
+       ],
+       "ease": "easeOutSine"
+      },
+      {
+       "f": 44,
+       "pos": [
+        -0.664,
+        5.971,
+        15.678
+       ],
+       "target": [
+        0.5,
+        4.8,
+        4.6
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 25",
+      "sub": "UPGRADED!",
+      "theme": "purpleGold",
+      "states": [
+       [
+        0,
+        "LEVEL 25",
+        "UPGRADED!",
+        "purpleGold"
+       ],
+       [
+        34,
+        "LEVEL 100",
+        "SUPER ROOM!",
+        "purpleGold"
+       ]
+      ]
+     },
+     {
+      "type": "schoolBooks",
+      "mode": "toss",
+      "tossAt": 6,
+      "tossDur": 24,
+      "from": [
+       -1.4,
+       3.2,
+       5.8
+      ],
+      "to": [
+       1.6,
+       3.6,
+       5.8
+      ],
+      "arc": 4.8
+     },
+     {
+      "type": "levelExpand",
+      "pos": [
+       0,
+       5.5,
+       0.4
+      ],
+      "at": 34,
+      "dur": 22,
+      "radius": 7.5
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "crowds": [
+     {
+      "palette": "water",
+      "count": 5,
+      "area": [
+       -8.8,
+       -6.8,
+       10.5,
+       22.0
+      ],
+      "facing": 75,
+      "mood": "happyArcs",
+      "cheer": 0.5,
+      "walk": 0.1,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 43
+     },
+     {
+      "palette": "fire",
+      "count": 5,
+      "area": [
+       6.8,
+       8.8,
+       10.5,
+       22.0
+      ],
+      "facing": -75,
+      "mood": "happyArcs",
+      "cheer": 0.5,
+      "walk": 0.1,
+      "walkDir": 0,
+      "bothWays": false,
+      "speed": 1.6,
+      "seed": 50
+     }
+    ],
+    "motionBlur": "off"
+   },
+   {
+    "id": "s25",
+    "frames": 41,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       1.4,
+       5.6
+      ],
+      "yaw": -14,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 18,
+        "v": "wink"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "wave",
+        "at": 2
+       }
+      ],
+      "talk": [
+       [
+        2,
+        14
+       ],
+       [
+        18,
+        26
+       ],
+       [
+        31,
+        38
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.049,
+        5.144,
+        13.263
+       ],
+       "target": [
+        1.4,
+        4.6,
+        5.6
+       ]
+      },
+      {
+       "f": 41,
+       "pos": [
+        0.143,
+        5.106,
+        12.726
+       ],
+       "target": [
+        1.4,
+        4.6,
+        5.6
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 100",
+      "sub": "SUPER ROOM!",
+      "theme": "purpleGold"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s26",
+    "frames": 51,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -1.4,
+       5.6
+      ],
+      "yaw": 18,
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       },
+       {
+        "f": 23,
+        "v": "grittedAngry"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "fists",
+        "at": -10
+       },
+       {
+        "clip": "armsUp",
+        "at": 12
+       }
+      ],
+      "talk": [
+       [
+        3,
+        27
+       ],
+       [
+        34,
+        51
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.218,
+        5.144,
+        13.211
+       ],
+       "target": [
+        -1.4,
+        4.6,
+        5.6
+       ]
+      },
+      {
+       "f": 51,
+       "pos": [
+        0.088,
+        5.101,
+        12.602
+       ],
+       "target": [
+        -1.4,
+        4.6,
+        5.6
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 2,
+       "f1": 23,
+       "ampDeg": [
+        0.6,
+        0.5
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 100",
+      "sub": "SUPER ROOM!",
+      "theme": "purpleGold"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s27",
+    "frames": 35,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       -1.6,
+       5.6
+      ],
+      "yaw": -120,
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryFrown"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -4
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         -1.6,
+         5.6
+        ]
+       },
+       {
+        "f": 34,
+        "pos": [
+         -3.4,
+         4.6
+        ]
+       }
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       1.4,
+       5.8
+      ],
+      "yaw": -50,
+      "look": [
+       -0.04,
+       0.04
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       },
+       {
+        "f": 12,
+        "v": "surprised"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": 10
+       },
+       {
+        "clip": "reachForward",
+        "at": 22
+       }
+      ],
+      "path": [
+       {
+        "f": 10,
+        "pos": [
+         1.4,
+         5.8
+        ]
+       },
+       {
+        "f": 34,
+        "pos": [
+         -0.2,
+         5.6
+        ]
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.771,
+        4.819,
+        14.443
+       ],
+       "target": [
+        -0.5,
+        2.2,
+        5.4
+       ]
+      },
+      {
+       "f": 35,
+       "pos": [
+        0.155,
+        4.584,
+        13.537
+       ],
+       "target": [
+        -0.4,
+        2.6,
+        5.6
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 100",
+      "sub": "SUPER ROOM!",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "goldKeychain",
+      "dropAt": 4,
+      "from": [
+       -1.8,
+       2.3,
+       5.6
+      ],
+      "to": [
+       -0.8,
+       0.24,
+       5.6
+      ],
+      "scale": 1.6
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s28",
+    "frames": 120,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "arcade",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.8,
+       5.4
+      ],
+      "yaw": -65,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 58,
+        "v": "confident"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "handRight",
+        "at": 4
+       }
+      ],
+      "talk": [
+       [
+        2,
+        30
+       ],
+       [
+        34,
+        52
+       ]
+      ]
+     },
+     {
+      "character": "kyle",
+      "pos": [
+       -1.4,
+       5.4
+      ],
+      "yaw": 68,
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryFrown"
+       },
+       {
+        "f": 28,
+        "v": "surprised"
+       },
+       {
+        "f": 58,
+        "v": "amazed"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.096,
+        4.95,
+        13.92
+       ],
+       "target": [
+        -0.2,
+        4.2,
+        5.4
+       ]
+      },
+      {
+       "f": 120,
+       "pos": [
+        -1.015,
+        4.882,
+        13.154
+       ],
+       "target": [
+        -0.2,
+        4.2,
+        5.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 100",
+      "sub": "SUPER ROOM!",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "goldKeychain",
+      "handOf": 0,
+      "hands": "R",
+      "scale": 1.6
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s29",
+    "frames": 56,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       2.6,
+       6.8
+      ],
+      "yaw": -150,
+      "faces": [
+       {
+        "f": 0,
+        "v": "amazed"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "cheerLoop",
+        "at": 16
+       }
+      ]
+     },
+     {
+      "character": "kyle",
+      "pos": [
+       -2.6,
+       6.8
+      ],
+      "yaw": 150,
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       },
+       {
+        "f": 28,
+        "v": "determined"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 12
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.0,
+        7.69,
+        15.244
+       ],
+       "target": [
+        0,
+        6.4,
+        0.5
+       ]
+      },
+      {
+       "f": 56,
+       "pos": [
+        0.0,
+        9.155,
+        10.785
+       ],
+       "target": [
+        0,
+        8.6,
+        0.2
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 12,
+       "f1": 46,
+       "ampDeg": [
+        1.0,
+        0.9
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": false
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 100",
+      "sub": "SUPER ROOM!",
+      "theme": "purpleGold",
+      "subBarText": "PURE KINDNESS BONUS!",
+      "kindnessAt": 4,
+      "subBarHideAt": 46,
+      "states": [
+       [
+        0,
+        "LEVEL 100",
+        "SUPER ROOM!",
+        "purpleGold"
+       ],
+       [
+        12,
+        "LEVEL 500",
+        "MEGA UPGRADE!",
+        "purpleGold"
+       ],
+       [
+        28,
+        "LEVEL 999",
+        "PENTHOUSE",
+        "purpleGold"
+       ]
+      ]
+     },
+     {
+      "type": "levelExpand",
+      "pos": [
+       0,
+       5.6,
+       0.4
+      ],
+      "at": 12,
+      "dur": 26,
+      "radius": 10.0
+     },
+     {
+      "type": "levelExpand",
+      "pos": [
+       0,
+       5.6,
+       0.4
+      ],
+      "at": 28,
+      "dur": 28,
+      "radius": 12.0,
+      "theme": "gold"
+     },
+     {
+      "type": "portalFlash",
+      "pos": [
+       0,
+       5.2,
+       0.4
+      ],
+      "at": 28,
+      "dur": 22,
+      "size": 9.0,
+      "intensity": 0.42
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s30",
+    "frames": 53,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       0.0,
+       4.4
+      ],
+      "yaw": 180,
+      "faces": [
+       {
+        "f": 0,
+        "v": "grittedAngry"
+       },
+       {
+        "f": 30,
+        "v": "hollowShock"
+       },
+       {
+        "f": 40,
+        "v": "angryFrown"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "bigKick",
+        "at": -2
+       },
+       {
+        "clip": "runLeaning",
+        "at": 12
+       },
+       {
+        "clip": "startle",
+        "at": 30
+       },
+       {
+        "clip": "slipFall",
+        "at": 36
+       },
+       {
+        "clip": "sitFloor",
+        "at": 46
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0.0,
+         4.4
+        ]
+       },
+       {
+        "f": 12,
+        "pos": [
+         0.0,
+         3.6
+        ]
+       },
+       {
+        "f": 30,
+        "pos": [
+         0.0,
+         1.05
+        ]
+       },
+       {
+        "f": 42,
+        "pos": [
+         0.0,
+         2.4
+        ]
+       }
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       -3.4,
+       4.6
+      ],
+      "yaw": 135,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        4.545,
+        6.275,
+        12.05
+       ],
+       "target": [
+        0,
+        5.0,
+        0.8
+       ]
+      },
+      {
+       "f": 53,
+       "pos": [
+        3.251,
+        5.536,
+        10.733
+       ],
+       "target": [
+        0,
+        4.2,
+        1.8
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 8,
+       "f1": 15,
+       "ampDeg": [
+        0.9,
+        0.8
+       ],
+       "mode": "random",
+       "decay": 0.12
+      },
+      {
+       "f0": 30,
+       "f1": 40,
+       "ampDeg": [
+        1.4,
+        1.1
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "openAt": 8,
+      "openDur": 8,
+      "kick": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple",
+      "hitAt": 30,
+      "hitUV": [
+       0.5,
+       0.54
+      ]
+     },
+     {
+      "type": "portalFlash",
+      "pos": [
+       0,
+       4.4,
+       0.3
+      ],
+      "at": 8,
+      "dur": 14,
+      "size": 7.0,
+      "intensity": 0.32
+     },
+     {
+      "type": "floatChair",
+      "pos": [
+       0,
+       0.55,
+       -16.2
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "s31",
+    "frames": 130,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       0.0,
+       2.4
+      ],
+      "yaw": 12,
+      "faces": [
+       {
+        "f": 0,
+        "v": "scream"
+       },
+       {
+        "f": 58,
+        "v": "grittedAngry"
+       },
+       {
+        "f": 96,
+        "v": "angryTalk"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "sitFloor",
+        "at": -10
+       }
+      ],
+      "talk": [
+       [
+        9,
+        108
+       ],
+       [
+        115,
+        126
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.954,
+        4.724,
+        10.236
+       ],
+       "target": [
+        0.0,
+        3.3,
+        2.4
+       ]
+      },
+      {
+       "f": 130,
+       "pos": [
+        1.797,
+        4.61,
+        9.609
+       ],
+       "target": [
+        0.0,
+        3.3,
+        2.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 2,
+       "f1": 58,
+       "ampDeg": [
+        0.55,
+        0.45
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold"
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s32",
+    "frames": 46,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.0,
+       -2.2
+      ],
+      "yaw": 0,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       },
+       {
+        "f": 15,
+        "v": "confident"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "pointUp",
+        "at": 10
+       }
+      ],
+      "talk": [
+       [
+        3,
+        27
+       ],
+       [
+        33,
+        41
+       ]
+      ]
+     },
+     {
+      "character": "kyle",
+      "pos": [
+       -1.4,
+       3.2
+      ],
+      "yaw": 150,
+      "faces": [
+       {
+        "f": 0,
+        "v": "angryFrown"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2.357,
+        6.392,
+        11.09
+       ],
+       "target": [
+        0,
+        5.2,
+        0.0
+       ]
+      },
+      {
+       "f": 46,
+       "pos": [
+        1.064,
+        8.312,
+        10.319
+       ],
+       "target": [
+        0,
+        7.6,
+        0.2
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold",
+      "kindnessAt": 6
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s33",
+    "frames": 153,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyle",
+      "pos": [
+       0.1,
+       2.3
+      ],
+      "yaw": 34,
+      "yawKeys": [
+       {
+        "f": 0,
+        "v": 32
+       },
+       {
+        "f": 122,
+        "v": 34
+       },
+       {
+        "f": 130,
+        "v": 158,
+        "ease": "easeInOutSine"
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "nervous"
+       },
+       {
+        "f": 56,
+        "v": "bigHappy"
+       },
+       {
+        "f": 132,
+        "v": "hollowShock"
+       },
+       {
+        "f": 142,
+        "v": "embarrassed"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 50
+       },
+       {
+        "clip": "reachForward",
+        "at": 126
+       },
+       {
+        "clip": "startle",
+        "at": 132
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0.1,
+         2.3
+        ]
+       },
+       {
+        "f": 124,
+        "pos": [
+         0.1,
+         2.3
+        ]
+       },
+       {
+        "f": 132,
+        "pos": [
+         0.0,
+         1.15
+        ]
+       },
+       {
+        "f": 144,
+        "pos": [
+         0.2,
+         2.6
+        ]
+       }
+      ],
+      "talk": [
+       [
+        8,
+        46
+       ],
+       [
+        50,
+        109
+       ],
+       [
+        115,
+        124
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       -1.1,
+       -2.4
+      ],
+      "yaw": 14,
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.203,
+        5.419,
+        10.199
+       ],
+       "target": [
+        0.0,
+        4.6,
+        1.4
+       ]
+      },
+      {
+       "f": 153,
+       "pos": [
+        2.947,
+        5.354,
+        9.496
+       ],
+       "target": [
+        0.0,
+        4.6,
+        1.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 132,
+       "f1": 140,
+       "ampDeg": [
+        0.85,
+        0.7
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold",
+      "kindnessAt": 0
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple",
+      "hitAt": 132,
+      "hitUV": [
+       0.52,
+       0.45
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s34",
+    "frames": 63,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "josh",
+      "pos": [
+       2.1,
+       -2.4
+      ],
+      "yaw": -16,
+      "faces": [
+       {
+        "f": 0,
+        "v": "deadpan"
+       },
+       {
+        "f": 43,
+        "v": "smug"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 6
+       }
+      ],
+      "talk": [
+       [
+        4,
+        58
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       -0.6,
+       -2.5
+      ],
+      "yaw": 10,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.521,
+        5.367,
+        6.106
+       ],
+       "target": [
+        1.6,
+        4.6,
+        -2.4
+       ]
+      },
+      {
+       "f": 63,
+       "pos": [
+        -0.372,
+        5.313,
+        5.511
+       ],
+       "target": [
+        1.6,
+        4.6,
+        -2.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold",
+      "kindnessAt": 0
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s35",
+    "frames": 135,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.0,
+       -2.2
+      ],
+      "yaw": 6,
+      "look": [
+       0.0,
+       0.01
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       },
+       {
+        "f": 96,
+        "v": "worried"
+       }
+      ],
+      "talk": [
+       [
+        2,
+        34
+       ],
+       [
+        40,
+        60
+       ],
+       [
+        65,
+        108
+       ],
+       [
+        113,
+        135
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.138,
+        5.172,
+        5.9
+       ],
+       "target": [
+        0.0,
+        4.6,
+        -2.2
+       ]
+      },
+      {
+       "f": 135,
+       "pos": [
+        1.07,
+        5.138,
+        5.414
+       ],
+       "target": [
+        0.0,
+        4.6,
+        -2.2
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold",
+      "kindnessAt": 0
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple",
+      "opacity": 0.28
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s36",
+    "frames": 152,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyleFriendly",
+      "pos": [
+       0.0,
+       2.8
+      ],
+      "yaw": 14,
+      "look": [
+       0.0,
+       0.04
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "worried"
+       },
+       {
+        "f": 30,
+        "v": "sad"
+       },
+       {
+        "f": 89,
+        "v": "welling"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "lookDownSlow",
+        "at": 2
+       }
+      ],
+      "talk": [
+       [
+        31,
+        72
+       ],
+       [
+        76,
+        82
+       ],
+       [
+        90,
+        145
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.576,
+        4.98,
+        10.216
+       ],
+       "target": [
+        0.0,
+        4.45,
+        2.8
+       ]
+      },
+      {
+       "f": 152,
+       "pos": [
+        1.466,
+        4.943,
+        9.697
+       ],
+       "target": [
+        0.0,
+        4.45,
+        2.8
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple",
+      "opacity": 0.22
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s37",
+    "frames": 72,
+    "set": "closetHallway",
+    "look": "SCHOOL_HALL",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       0.0,
+       -1.6
+      ],
+      "yaw": 8,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       },
+       {
+        "f": 33,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 33
+       }
+      ],
+      "talk": [
+       [
+        4,
+        48
+       ],
+       [
+        55,
+        71
+       ]
+      ]
+     },
+     {
+      "character": "kyleFriendly",
+      "pos": [
+       -0.8,
+       2.8
+      ],
+      "yaw": 165,
+      "faces": [
+       {
+        "f": 0,
+        "v": "sad"
+       },
+       {
+        "f": 55,
+        "v": "surprised"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.609,
+        5.219,
+        8.955
+       ],
+       "target": [
+        -0.2,
+        4.4,
+        0.4
+       ]
+      },
+      {
+       "f": 72,
+       "pos": [
+        3.304,
+        5.154,
+        8.27
+       ],
+       "target": [
+        -0.2,
+        4.4,
+        0.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold",
+      "kindnessAt": 0
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s38",
+    "frames": 133,
+    "set": "closetHallway",
+    "look": "PENTHOUSE_GOLD",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": true
+    },
+    "actors": [
+     {
+      "character": "kyleFriendly",
+      "pos": [
+       0.0,
+       2.4
+      ],
+      "yaw": 180,
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       },
+       {
+        "f": 22,
+        "v": "amazed"
+       },
+       {
+        "f": 108,
+        "v": "happyArcs"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": 18
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0.0,
+         2.4
+        ]
+       },
+       {
+        "f": 18,
+        "pos": [
+         0.0,
+         2.4
+        ]
+       },
+       {
+        "f": 133,
+        "pos": [
+         -0.4,
+         -3.6
+        ]
+       }
+      ],
+      "talk": [
+       [
+        59,
+        79
+       ],
+       [
+        83,
+        117
+       ],
+       [
+        123,
+        132
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       2.0,
+       -3.2
+      ],
+      "yaw": -35,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "wave",
+        "at": 22
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2.906,
+        5.708,
+        10.334
+       ],
+       "target": [
+        0.0,
+        4.6,
+        0.2
+       ]
+      },
+      {
+       "f": 133,
+       "pos": [
+        -1.765,
+        6.189,
+        6.643
+       ],
+       "target": [
+        0.2,
+        4.8,
+        -4.5
+       ],
+       "ease": "easeInOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -0.1
+      ],
+      "style": "rusty",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.75,
+       0.22
+      ],
+      "text": "LEVEL 999",
+      "sub": "PENTHOUSE",
+      "theme": "purpleGold",
+      "kindnessAt": 0
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.2,
+       0.08
+      ],
+      "theme": "purple",
+      "meltAt": 4,
+      "meltDur": 26
+     },
+     {
+      "type": "floatChair",
+      "pos": [
+       0,
+       0.55,
+       -16.2
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s39",
+    "frames": 126,
+    "set": "closetHallway",
+    "look": "PENTHOUSE_GOLD",
+    "setParams": {
+     "inside": "penthouse",
+     "hallway": false
+    },
+    "actors": [
+     {
+      "character": "josh",
+      "pos": [
+       6.2,
+       -9.2
+      ],
+      "yaw": 0,
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       },
+       {
+        "f": 10,
+        "v": "amazed"
+       },
+       {
+        "f": 31,
+        "v": "happyArcs"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "cheerLoop",
+        "at": 33
+       }
+      ],
+      "talk": [
+       [
+        39,
+        86
+       ],
+       [
+        93,
+        125
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       2.2,
+       -8.2
+      ],
+      "yaw": 32,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     },
+     {
+      "character": "kyleFriendly",
+      "pos": [
+       0.2,
+       -8.6
+      ],
+      "yaw": 40,
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.607,
+        4.984,
+        1.048
+       ],
+       "target": [
+        5.8,
+        3.0,
+        -6.6
+       ]
+      },
+      {
+       "f": 126,
+       "pos": [
+        3.234,
+        5.267,
+        2.048
+       ],
+       "target": [
+        5.2,
+        3.6,
+        -7.2
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "hotPizza",
+      "pos": [
+       6.2,
+       1.74,
+       -6.4
+      ],
+      "appearAt": 6
+     },
+     {
+      "type": "ding",
+      "at": 6,
+      "pos": [
+       6.2,
+       2.4,
+       -6.4
+      ],
+      "radius": 3.5
+     },
+     {
+      "type": "floatChair",
+      "pos": [
+       0,
+       0.55,
+       -16.2
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s40",
+    "frames": 99,
+    "set": "nanaClosetRoom",
+    "look": "PARTY_EVENING",
+    "setParams": {
+     "skyOpen": false
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       -1.2,
+       0.5
+      ],
+      "yaw": 42,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 56,
+        "v": "happyArcs"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "showPhone",
+        "at": -10
+       }
+      ],
+      "talk": [
+       [
+        20,
+        40
+       ],
+       [
+        47,
+        52
+       ],
+       [
+        56,
+        68
+       ],
+       [
+        73,
+        95
+       ]
+      ]
+     },
+     {
+      "character": "nana",
+      "pos": [
+       1.3,
+       0.4
+      ],
+      "yaw": -42,
+      "faces": [
+       {
+        "f": 0,
+        "v": "calm"
+       },
+       {
+        "f": 47,
+        "v": "bigHappy"
+       }
+      ]
+     },
+     {
+      "character": "josh",
+      "pos": [
+       -3.4,
+       -0.4
+      ],
+      "yaw": 36,
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       }
+      ]
+     },
+     {
+      "character": "kyleFriendly",
+      "pos": [
+       3.5,
+       -0.5
+      ],
+      "yaw": -38,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.0,
+        4.902,
+        9.565
+       ],
+       "target": [
+        0.0,
+        4.1,
+        0.4
+       ]
+      },
+      {
+       "f": 99,
+       "pos": [
+        0.0,
+        4.822,
+        8.648
+       ],
+       "target": [
+        0.0,
+        4.1,
+        0.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -6.45
+      ],
+      "style": "nana",
+      "startOpen": false
+     },
+     {
+      "type": "photoPhone",
+      "handOf": 0,
+      "hands": "R",
+      "scale": 1.45,
+      "offset": [
+       0.15,
+       0.12,
+       0.35
+      ]
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s41",
+    "frames": 136,
+    "set": "nanaClosetRoom",
+    "look": "PARTY_EVENING",
+    "setParams": {
+     "skyOpen": false
+    },
+    "actors": [
+     {
+      "character": "nana",
+      "pos": [
+       0.6,
+       0.2
+      ],
+      "yaw": -14,
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       },
+       {
+        "f": 95,
+        "v": "smug"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 88
+       }
+      ],
+      "talk": [
+       [
+        16,
+        42
+       ],
+       [
+        47,
+        73
+       ],
+       [
+        80,
+        107
+       ],
+       [
+        112,
+        133
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       -2.2,
+       0.4
+      ],
+      "yaw": 40,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 102,
+        "v": "surprised"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.82,
+        5.172,
+        8.256
+       ],
+       "target": [
+        0.6,
+        4.6,
+        0.2
+       ]
+      },
+      {
+       "f": 136,
+       "pos": [
+        -0.721,
+        5.132,
+        7.692
+       ],
+       "target": [
+        0.6,
+        4.6,
+        0.2
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -6.45
+      ],
+      "style": "nana",
+      "startOpen": false
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s42",
+    "frames": 51,
+    "set": "nanaClosetRoom",
+    "look": "PARTY_EVENING",
+    "setParams": {
+     "skyOpen": false
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       -0.8,
+       0.4
+      ],
+      "yaw": 16,
+      "look": [
+       0.04,
+       0.0
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       },
+       {
+        "f": 26,
+        "v": "thinking"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "shrugOut",
+        "at": 26
+       }
+      ],
+      "talk": [
+       [
+        2,
+        19
+       ],
+       [
+        26,
+        50
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.818,
+        5.144,
+        8.011
+       ],
+       "target": [
+        -0.8,
+        4.6,
+        0.4
+       ]
+      },
+      {
+       "f": 51,
+       "pos": [
+        0.705,
+        5.106,
+        7.478
+       ],
+       "target": [
+        -0.8,
+        4.6,
+        0.4
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -6.45
+      ],
+      "style": "nana",
+      "startOpen": false
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s43",
+    "frames": 51,
+    "set": "nanaClosetRoom",
+    "look": "SKY_KINGDOM",
+    "setParams": {
+     "skyOpen": true
+    },
+    "actors": [
+     {
+      "character": "nana",
+      "pos": [
+       -2.7,
+       -4.4
+      ],
+      "yaw": 32,
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "reachForward",
+        "at": 4
+       },
+       {
+        "clip": "wave",
+        "at": 26
+       }
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       2.5,
+       -3.4
+      ],
+      "yaw": -35,
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       },
+       {
+        "f": 18,
+        "v": "amazed"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 18
+       }
+      ]
+     },
+     {
+      "character": "josh",
+      "pos": [
+       3.6,
+       -2.0
+      ],
+      "yaw": -45,
+      "faces": [
+       {
+        "f": 0,
+        "v": "amazed"
+       }
+      ]
+     },
+     {
+      "character": "kyleFriendly",
+      "pos": [
+       -3.4,
+       -2.4
+      ],
+      "yaw": 42,
+      "faces": [
+       {
+        "f": 0,
+        "v": "amazed"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 48,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.006,
+        6.716,
+        8.185
+       ],
+       "target": [
+        0.0,
+        5.2,
+        -6.2
+       ]
+      },
+      {
+       "f": 51,
+       "pos": [
+        -0.614,
+        6.233,
+        3.219
+       ],
+       "target": [
+        0.0,
+        5.0,
+        -8.5
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 12,
+       "f1": 22,
+       "ampDeg": [
+        0.7,
+        0.6
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -6.45
+      ],
+      "style": "nana",
+      "openAt": 12,
+      "openDur": 16
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.55,
+       -6.12
+      ],
+      "text": "LEVEL 999,999",
+      "sub": "SKY KINGDOM",
+      "theme": "gold",
+      "states": [
+       [
+        0,
+        "NANA'S",
+        "CLOSET",
+        "rusty"
+       ],
+       [
+        14,
+        "LEVEL 999,999",
+        "SKY KINGDOM",
+        "gold"
+       ]
+      ]
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.1,
+       -6.3
+      ],
+      "theme": "gold",
+      "opacity": 0.32
+     },
+     {
+      "type": "portalFlash",
+      "pos": [
+       0,
+       4.3,
+       -6.0
+      ],
+      "at": 12,
+      "dur": 20,
+      "size": 8.0,
+      "intensity": 0.34,
+      "color": "#ffe87a"
+     },
+     {
+      "type": "levelExpand",
+      "pos": [
+       0,
+       5.0,
+       -5.8
+      ],
+      "at": 14,
+      "dur": 26,
+      "radius": 9.5,
+      "theme": "gold"
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s44",
+    "frames": 83,
+    "set": "nanaClosetRoom",
+    "look": "SKY_KINGDOM",
+    "setParams": {
+     "skyOpen": true
+    },
+    "actors": [
+     {
+      "character": "brian",
+      "pos": [
+       2.0,
+       -3.6
+      ],
+      "yaw": -14,
+      "faces": [
+       {
+        "f": 0,
+        "v": "hollowShock"
+       },
+       {
+        "f": 51,
+        "v": "surprised"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "armsUp",
+        "at": 46
+       }
+      ],
+      "talk": [
+       [
+        21,
+        81
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.649,
+        5.144,
+        4.063
+       ],
+       "target": [
+        2.0,
+        4.6,
+        -3.6
+       ]
+      },
+      {
+       "f": 83,
+       "pos": [
+        0.743,
+        5.106,
+        3.526
+       ],
+       "target": [
+        2.0,
+        4.6,
+        -3.6
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -6.45
+      ],
+      "style": "nana",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.55,
+       -6.12
+      ],
+      "text": "LEVEL 999,999",
+      "sub": "SKY KINGDOM",
+      "theme": "gold"
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.1,
+       -6.3
+      ],
+      "theme": "gold",
+      "opacity": 0.28
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s45",
+    "frames": 138,
+    "set": "nanaClosetRoom",
+    "look": "SKY_KINGDOM",
+    "setParams": {
+     "skyOpen": true
+    },
+    "actors": [
+     {
+      "character": "nana",
+      "pos": [
+       -2.2,
+       -4.0
+      ],
+      "yaw": 18,
+      "faces": [
+       {
+        "f": 0,
+        "v": "bigHappy"
+       },
+       {
+        "f": 67,
+        "v": "smug"
+       },
+       {
+        "f": 106,
+        "v": "wink"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "nod",
+        "at": 6
+       },
+       {
+        "clip": "shrugOut",
+        "at": 82
+       }
+      ],
+      "talk": [
+       [
+        7,
+        50
+       ],
+       [
+        60,
+        77
+       ],
+       [
+        82,
+        96
+       ],
+       [
+        100,
+        115
+       ],
+       [
+        120,
+        138
+       ]
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.221,
+        5.172,
+        3.937
+       ],
+       "target": [
+        -2.2,
+        4.6,
+        -4.0
+       ]
+      },
+      {
+       "f": 138,
+       "pos": [
+        -0.36,
+        5.132,
+        3.381
+       ],
+       "target": [
+        -2.2,
+        4.6,
+        -4.0
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -6.45
+      ],
+      "style": "nana",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.55,
+       -6.12
+      ],
+      "text": "LEVEL 999,999",
+      "sub": "SKY KINGDOM",
+      "theme": "gold"
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.1,
+       -6.3
+      ],
+      "theme": "gold",
+      "opacity": 0.28
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   },
+   {
+    "id": "s46",
+    "frames": 125,
+    "set": "nanaClosetRoom",
+    "look": "SKY_KINGDOM",
+    "setParams": {
+     "skyOpen": true
+    },
+    "actors": [
+     {
+      "character": "kyleFriendly",
+      "pos": [
+       0.2,
+       -2.4
+      ],
+      "yaw": 180,
+      "faces": [
+       {
+        "f": 0,
+        "v": "happyArcs"
+       },
+       {
+        "f": 16,
+        "v": "hollowShock"
+       },
+       {
+        "f": 39,
+        "v": "poutShock"
+       },
+       {
+        "f": 90,
+        "v": "sad"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "walk",
+        "at": -4
+       },
+       {
+        "clip": "startle",
+        "at": 16
+       },
+       {
+        "clip": "slipFall",
+        "at": 21
+       },
+       {
+        "clip": "sitFloor",
+        "at": 30
+       }
+      ],
+      "path": [
+       {
+        "f": 0,
+        "pos": [
+         0.2,
+         -2.4
+        ]
+       },
+       {
+        "f": 16,
+        "pos": [
+         0.0,
+         -5.2
+        ]
+       },
+       {
+        "f": 28,
+        "pos": [
+         0.2,
+         -3.4
+        ]
+       }
+      ],
+      "talk": [
+       [
+        65,
+        92
+       ],
+       [
+        96,
+        99
+       ],
+       [
+        104,
+        123
+       ]
+      ]
+     },
+     {
+      "character": "nana",
+      "pos": [
+       -2.9,
+       -4.2
+      ],
+      "yaw": 28,
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       }
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       2.8,
+       -3.8
+      ],
+      "yaw": -28,
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        3.125,
+        5.692,
+        5.898
+       ],
+       "target": [
+        0.0,
+        4.5,
+        -5.0
+       ]
+      },
+      {
+       "f": 125,
+       "pos": [
+        2.166,
+        5.067,
+        5.448
+       ],
+       "target": [
+        0.2,
+        3.4,
+        -3.8
+       ],
+       "ease": "easeOutSine"
+      }
+     ],
+     "shake": [
+      {
+       "f0": 16,
+       "f1": 26,
+       "ampDeg": [
+        1.3,
+        1.0
+       ],
+       "mode": "random",
+       "decay": 0.12
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -6.45
+      ],
+      "style": "nana",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.55,
+       -6.12
+      ],
+      "text": "LEVEL 999,999",
+      "sub": "SKY KINGDOM",
+      "theme": "gold"
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.1,
+       -6.3
+      ],
+      "theme": "gold",
+      "hitAt": 16,
+      "hitUV": [
+       0.5,
+       0.52
+      ]
+     },
+     {
+      "type": "popText",
+      "at": 16,
+      "pos": [
+       0,
+       6.2,
+       -5.0
+      ],
+      "text": "BONK!",
+      "color": "#ffe066",
+      "stroke": "#3a2408",
+      "size": 1.6,
+      "dur": 22
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    },
+    "motionBlur": "off"
+   },
+   {
+    "id": "s47",
+    "frames": 126,
+    "set": "nanaClosetRoom",
+    "look": "SKY_KINGDOM",
+    "setParams": {
+     "skyOpen": true
+    },
+    "actors": [
+     {
+      "character": "nana",
+      "pos": [
+       -1.2,
+       -3.8
+      ],
+      "yaw": 18,
+      "faces": [
+       {
+        "f": 0,
+        "v": "smug"
+       },
+       {
+        "f": 57,
+        "v": "laugh"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "handRight",
+        "at": 57
+       }
+      ],
+      "talk": [
+       [
+        3,
+        20
+       ],
+       [
+        24,
+        32
+       ],
+       [
+        36,
+        51
+       ],
+       [
+        57,
+        70
+       ],
+       [
+        78,
+        100
+       ]
+      ]
+     },
+     {
+      "character": "brian",
+      "pos": [
+       2.2,
+       -3.6
+      ],
+      "yaw": -26,
+      "faces": [
+       {
+        "f": 0,
+        "v": "laugh"
+       }
+      ],
+      "clips": [
+       {
+        "clip": "cheerLoop",
+        "at": 78
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 46,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        1.384,
+        5.0,
+        4.592
+       ],
+       "target": [
+        -0.4,
+        4.4,
+        -3.8
+       ]
+      },
+      {
+       "f": 126,
+       "pos": [
+        1.223,
+        4.946,
+        3.836
+       ],
+       "target": [
+        -0.4,
+        4.4,
+        -3.8
+       ],
+       "ease": "easeOutSine"
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "closetDoor",
+      "pos": [
+       0,
+       0,
+       -6.45
+      ],
+      "style": "nana",
+      "startOpen": true
+     },
+     {
+      "type": "levelSign",
+      "pos": [
+       0,
+       9.55,
+       -6.12
+      ],
+      "text": "LEVEL 999,999",
+      "sub": "SKY KINGDOM",
+      "theme": "gold"
+     },
+     {
+      "type": "forceBarrier",
+      "pos": [
+       0,
+       4.1,
+       -6.3
+      ],
+      "theme": "gold",
+      "opacity": 0.3
+     },
+     {
+      "type": "mopProp",
+      "handOf": 0,
+      "hands": "R",
+      "at": 57,
+      "sweep": false
+     },
+     {
+      "type": "ding",
+      "at": 102,
+      "pos": [
+       -0.5,
+       5.2,
+       -3.2
+      ],
+      "radius": 5.0
+     },
+     {
+      "type": "popText",
+      "at": 102,
+      "pos": [
+       0,
+       6.4,
+       -3.0
+      ],
+      "text": "DING!",
+      "color": "#ffd23c",
+      "stroke": "#240840",
+      "size": 1.8,
+      "dur": 24
+     }
+    ],
+    "shadow": {
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "extent": 28
+    }
+   }
+  ]
+ },
+ "captions": [
+  {
+   "w": "HOW",
+   "f": 28
+  },
+  {
+   "w": "is",
+   "f": 38
+  },
+  {
+   "w": "there",
+   "f": 45
+  },
+  {
+   "w": "a",
+   "f": 50
+  },
+  {
+   "w": "MANSION",
+   "f": 57
+  },
+  {
+   "w": "in",
+   "f": 74
+  },
+  {
+   "w": "a",
+   "f": 78
+  },
+  {
+   "w": "broom",
+   "f": 83
+  },
+  {
+   "w": "closet?!",
+   "f": 95
+  },
+  {
+   "w": "",
+   "f": 118
+  },
+  {
+   "w": "Yesterday,",
+   "f": 163
+  },
+  {
+   "w": "this",
+   "f": 189
+  },
+  {
+   "w": "closet",
+   "f": 194
+  },
+  {
+   "w": "barely",
+   "f": 208
+  },
+  {
+   "w": "fit",
+   "f": 220
+  },
+  {
+   "w": "one",
+   "f": 232
+  },
+  {
+   "w": "mop.",
+   "f": 239
+  },
+  {
+   "w": "",
+   "f": 253
+  },
+  {
+   "w": "Then",
+   "f": 254
+  },
+  {
+   "w": "Kyle",
+   "f": 266
+  },
+  {
+   "w": "locked",
+   "f": 278
+  },
+  {
+   "w": "me",
+   "f": 286
+  },
+  {
+   "w": "inside...",
+   "f": 290
+  },
+  {
+   "w": "and",
+   "f": 323
+  },
+  {
+   "w": "every",
+   "f": 328
+  },
+  {
+   "w": "time",
+   "f": 338
+  },
+  {
+   "w": "he",
+   "f": 342
+  },
+  {
+   "w": "bullied",
+   "f": 350
+  },
+  {
+   "w": "me,",
+   "f": 359
+  },
+  {
+   "w": "it",
+   "f": 374
+  },
+  {
+   "w": "leveled",
+   "f": 379
+  },
+  {
+   "w": "up.",
+   "f": 392
+  },
+  {
+   "w": "",
+   "f": 400
+  },
+  {
+   "w": "Enjoy",
+   "f": 495
+  },
+  {
+   "w": "your",
+   "f": 503
+  },
+  {
+   "w": "new",
+   "f": 508
+  },
+  {
+   "w": "office,",
+   "f": 513
+  },
+  {
+   "w": "Brian!",
+   "f": 523
+  },
+  {
+   "w": "",
+   "f": 541
+  },
+  {
+   "w": "Everyone",
+   "f": 544
+  },
+  {
+   "w": "yells",
+   "f": 561
+  },
+  {
+   "w": "when",
+   "f": 573
+  },
+  {
+   "w": "Kyle",
+   "f": 578
+  },
+  {
+   "w": "traps",
+   "f": 588
+  },
+  {
+   "w": "them.",
+   "f": 601
+  },
+  {
+   "w": "I",
+   "f": 616
+  },
+  {
+   "w": "just...",
+   "f": 621
+  },
+  {
+   "w": "started",
+   "f": 646
+  },
+  {
+   "w": "cleaning.",
+   "f": 656
+  },
+  {
+   "w": "",
+   "f": 669
+  },
+  {
+   "w": "Honestly,",
+   "f": 670
+  },
+  {
+   "w": "this",
+   "f": 696
+  },
+  {
+   "w": "mop",
+   "f": 702
+  },
+  {
+   "w": "just",
+   "f": 711
+  },
+  {
+   "w": "needed",
+   "f": 719
+  },
+  {
+   "w": "a",
+   "f": 724
+  },
+  {
+   "w": "friend.",
+   "f": 728
+  },
+  {
+   "w": "",
+   "f": 743
+  },
+  {
+   "w": "Dude.",
+   "f": 840
+  },
+  {
+   "w": "Did",
+   "f": 862
+  },
+  {
+   "w": "your",
+   "f": 867
+  },
+  {
+   "w": "broom",
+   "f": 873
+  },
+  {
+   "w": "closet",
+   "f": 884
+  },
+  {
+   "w": "just...",
+   "f": 900
+  },
+  {
+   "w": "grow",
+   "f": 921
+  },
+  {
+   "w": "a",
+   "f": 927
+  },
+  {
+   "w": "sofa?",
+   "f": 932
+  },
+  {
+   "w": "",
+   "f": 954
+  },
+  {
+   "w": "I",
+   "f": 956
+  },
+  {
+   "w": "think...",
+   "f": 966
+  },
+  {
+   "w": "staying",
+   "f": 985
+  },
+  {
+   "w": "calm",
+   "f": 997
+  },
+  {
+   "w": "when",
+   "f": 1006
+  },
+  {
+   "w": "Kyle's",
+   "f": 1011
+  },
+  {
+   "w": "mean",
+   "f": 1026
+  },
+  {
+   "w": "levels",
+   "f": 1040
+  },
+  {
+   "w": "it",
+   "f": 1048
+  },
+  {
+   "w": "up.",
+   "f": 1052
+  },
+  {
+   "w": "",
+   "f": 1063
+  },
+  {
+   "w": "Wait.",
+   "f": 1072
+  },
+  {
+   "w": "Go",
+   "f": 1085
+  },
+  {
+   "w": "make",
+   "f": 1090
+  },
+  {
+   "w": "him",
+   "f": 1094
+  },
+  {
+   "w": "mad",
+   "f": 1099
+  },
+  {
+   "w": "RIGHT",
+   "f": 1111
+  },
+  {
+   "w": "NOW!",
+   "f": 1123
+  },
+  {
+   "w": "",
+   "f": 1136
+  },
+  {
+   "w": "Oops!",
+   "f": 1167
+  },
+  {
+   "w": "Watch",
+   "f": 1186
+  },
+  {
+   "w": "where",
+   "f": 1191
+  },
+  {
+   "w": "you're",
+   "f": 1195
+  },
+  {
+   "w": "standing,",
+   "f": 1202
+  },
+  {
+   "w": "mop",
+   "f": 1217
+  },
+  {
+   "w": "boy.",
+   "f": 1226
+  },
+  {
+   "w": "",
+   "f": 1239
+  },
+  {
+   "w": "No",
+   "f": 1241
+  },
+  {
+   "w": "worries!",
+   "f": 1249
+  },
+  {
+   "w": "Hey,",
+   "f": 1270
+  },
+  {
+   "w": "you",
+   "f": 1287
+  },
+  {
+   "w": "got",
+   "f": 1289
+  },
+  {
+   "w": "some",
+   "f": 1297
+  },
+  {
+   "w": "on",
+   "f": 1300
+  },
+  {
+   "w": "your",
+   "f": 1304
+  },
+  {
+   "w": "sleeve",
+   "f": 1310
+  },
+  {
+   "w": "too.",
+   "f": 1318
+  },
+  {
+   "w": "",
+   "f": 1332
+  },
+  {
+   "w": "Best",
+   "f": 1471
+  },
+  {
+   "w": "milkshake",
+   "f": 1481
+  },
+  {
+   "w": "in",
+   "f": 1497
+  },
+  {
+   "w": "the",
+   "f": 1499
+  },
+  {
+   "w": "building.",
+   "f": 1505
+  },
+  {
+   "w": "",
+   "f": 1525
+  },
+  {
+   "w": "Wait",
+   "f": 1526
+  },
+  {
+   "w": "a",
+   "f": 1534
+  },
+  {
+   "w": "second.",
+   "f": 1544
+  },
+  {
+   "w": "Where",
+   "f": 1567
+  },
+  {
+   "w": "did",
+   "f": 1572
+  },
+  {
+   "w": "you",
+   "f": 1577
+  },
+  {
+   "w": "get",
+   "f": 1582
+  },
+  {
+   "w": "that?!",
+   "f": 1586
+  },
+  {
+   "w": "",
+   "f": 1600
+  },
+  {
+   "w": "Broom",
+   "f": 1601
+  },
+  {
+   "w": "closet.",
+   "f": 1609
+  },
+  {
+   "w": "Want",
+   "f": 1633
+  },
+  {
+   "w": "a",
+   "f": 1639
+  },
+  {
+   "w": "sip?",
+   "f": 1644
+  },
+  {
+   "w": "",
+   "f": 1655
+  },
+  {
+   "w": "Oh...",
+   "f": 1658
+  },
+  {
+   "w": "I'm",
+   "f": 1681
+  },
+  {
+   "w": "getting",
+   "f": 1691
+  },
+  {
+   "w": "inside",
+   "f": 1700
+  },
+  {
+   "w": "that",
+   "f": 1709
+  },
+  {
+   "w": "closet.",
+   "f": 1717
+  },
+  {
+   "w": "",
+   "f": 1733
+  },
+  {
+   "w": "Kyle",
+   "f": 1736
+  },
+  {
+   "w": "figured",
+   "f": 1747
+  },
+  {
+   "w": "out",
+   "f": 1757
+  },
+  {
+   "w": "the",
+   "f": 1760
+  },
+  {
+   "w": "rule.",
+   "f": 1764
+  },
+  {
+   "w": "Sort",
+   "f": 1790
+  },
+  {
+   "w": "of.",
+   "f": 1797
+  },
+  {
+   "w": "",
+   "f": 1809
+  },
+  {
+   "w": "Your",
+   "f": 1812
+  },
+  {
+   "w": "jacket's",
+   "f": 1819
+  },
+  {
+   "w": "ugly!",
+   "f": 1836
+  },
+  {
+   "w": "Your",
+   "f": 1858
+  },
+  {
+   "w": "shoes",
+   "f": 1864
+  },
+  {
+   "w": "are",
+   "f": 1874
+  },
+  {
+   "w": "tiny!",
+   "f": 1879
+  },
+  {
+   "w": "",
+   "f": 1908
+  },
+  {
+   "w": "Thanks",
+   "f": 1951
+  },
+  {
+   "w": "for",
+   "f": 1958
+  },
+  {
+   "w": "the",
+   "f": 1961
+  },
+  {
+   "w": "workout,",
+   "f": 1967
+  },
+  {
+   "w": "Kyle!",
+   "f": 1980
+  },
+  {
+   "w": "",
+   "f": 1991
+  },
+  {
+   "w": "WHY",
+   "f": 1993
+  },
+  {
+   "w": "aren't",
+   "f": 2002
+  },
+  {
+   "w": "you",
+   "f": 2013
+  },
+  {
+   "w": "mad?!",
+   "f": 2024
+  },
+  {
+   "w": "",
+   "f": 2044
+  },
+  {
+   "w": "Hey,",
+   "f": 2078
+  },
+  {
+   "w": "you",
+   "f": 2094
+  },
+  {
+   "w": "dropped",
+   "f": 2096
+  },
+  {
+   "w": "your",
+   "f": 2104
+  },
+  {
+   "w": "keychain,",
+   "f": 2110
+  },
+  {
+   "w": "man.",
+   "f": 2120
+  },
+  {
+   "w": "",
+   "f": 2132
+  },
+  {
+   "w": "Real",
+   "f": 2136
+  },
+  {
+   "w": "kindness?",
+   "f": 2145
+  },
+  {
+   "w": "Jackpot.",
+   "f": 2176
+  },
+  {
+   "w": "",
+   "f": 2199
+  },
+  {
+   "w": "LET",
+   "f": 2314
+  },
+  {
+   "w": "ME",
+   "f": 2317
+  },
+  {
+   "w": "IN!",
+   "f": 2324
+  },
+  {
+   "w": "I",
+   "f": 2347
+  },
+  {
+   "w": "BUILT",
+   "f": 2352
+  },
+  {
+   "w": "THIS!",
+   "f": 2363
+  },
+  {
+   "w": "I",
+   "f": 2382
+  },
+  {
+   "w": "bullied",
+   "f": 2387
+  },
+  {
+   "w": "you",
+   "f": 2396
+  },
+  {
+   "w": "for",
+   "f": 2401
+  },
+  {
+   "w": "ten",
+   "f": 2406
+  },
+  {
+   "w": "minutes!",
+   "f": 2420
+  },
+  {
+   "w": "",
+   "f": 2435
+  },
+  {
+   "w": "Read",
+   "f": 2438
+  },
+  {
+   "w": "the",
+   "f": 2445
+  },
+  {
+   "w": "sign,",
+   "f": 2450
+  },
+  {
+   "w": "Kyle.",
+   "f": 2468
+  },
+  {
+   "w": "",
+   "f": 2481
+  },
+  {
+   "w": "Fine!",
+   "f": 2489
+  },
+  {
+   "w": "Uh...",
+   "f": 2509
+  },
+  {
+   "w": "nice",
+   "f": 2531
+  },
+  {
+   "w": "purple",
+   "f": 2537
+  },
+  {
+   "w": "hat!",
+   "f": 2547
+  },
+  {
+   "w": "Very...",
+   "f": 2568
+  },
+  {
+   "w": "purple!",
+   "f": 2596
+  },
+  {
+   "w": "",
+   "f": 2608
+  },
+  {
+   "w": "Yeah,",
+   "f": 2638
+  },
+  {
+   "w": "the",
+   "f": 2658
+  },
+  {
+   "w": "door",
+   "f": 2662
+  },
+  {
+   "w": "didn't",
+   "f": 2670
+  },
+  {
+   "w": "buy",
+   "f": 2677
+  },
+  {
+   "w": "that.",
+   "f": 2684
+  },
+  {
+   "w": "",
+   "f": 2696
+  },
+  {
+   "w": "Kyle...",
+   "f": 2699
+  },
+  {
+   "w": "you",
+   "f": 2728
+  },
+  {
+   "w": "already",
+   "f": 2737
+  },
+  {
+   "w": "live",
+   "f": 2745
+  },
+  {
+   "w": "in",
+   "f": 2752
+  },
+  {
+   "w": "a",
+   "f": 2756
+  },
+  {
+   "w": "real",
+   "f": 2762
+  },
+  {
+   "w": "mansion.",
+   "f": 2771
+  },
+  {
+   "w": "Why",
+   "f": 2793
+  },
+  {
+   "w": "do",
+   "f": 2797
+  },
+  {
+   "w": "you",
+   "f": 2799
+  },
+  {
+   "w": "want",
+   "f": 2803
+  },
+  {
+   "w": "my",
+   "f": 2810
+  },
+  {
+   "w": "closet?",
+   "f": 2817
+  },
+  {
+   "w": "",
+   "f": 2835
+  },
+  {
+   "w": "Because",
+   "f": 2863
+  },
+  {
+   "w": "nobody",
+   "f": 2875
+  },
+  {
+   "w": "knocks",
+   "f": 2887
+  },
+  {
+   "w": "on",
+   "f": 2896
+  },
+  {
+   "w": "my",
+   "f": 2901
+  },
+  {
+   "w": "door.",
+   "f": 2908
+  },
+  {
+   "w": "",
+   "f": 2917
+  },
+  {
+   "w": "Here...",
+   "f": 2922
+  },
+  {
+   "w": "everyone",
+   "f": 2943
+  },
+  {
+   "w": "wants",
+   "f": 2955
+  },
+  {
+   "w": "to",
+   "f": 2962
+  },
+  {
+   "w": "hang",
+   "f": 2967
+  },
+  {
+   "w": "out.",
+   "f": 2972
+  },
+  {
+   "w": "",
+   "f": 2981
+  },
+  {
+   "w": "Well...",
+   "f": 2988
+  },
+  {
+   "w": "you're",
+   "f": 3014
+  },
+  {
+   "w": "invited.",
+   "f": 3017
+  },
+  {
+   "w": "Come",
+   "f": 3039
+  },
+  {
+   "w": "on",
+   "f": 3045
+  },
+  {
+   "w": "in.",
+   "f": 3048
+  },
+  {
+   "w": "",
+   "f": 3059
+  },
+  {
+   "w": "Whoa...",
+   "f": 3115
+  },
+  {
+   "w": "hey,",
+   "f": 3139
+  },
+  {
+   "w": "sorry",
+   "f": 3154
+  },
+  {
+   "w": "about",
+   "f": 3164
+  },
+  {
+   "w": "your",
+   "f": 3171
+  },
+  {
+   "w": "books.",
+   "f": 3179
+  },
+  {
+   "w": "",
+   "f": 3192
+  },
+  {
+   "w": "Okay,",
+   "f": 3228
+  },
+  {
+   "w": "apologize",
+   "f": 3239
+  },
+  {
+   "w": "AGAIN!",
+   "f": 3258
+  },
+  {
+   "w": "I",
+   "f": 3282
+  },
+  {
+   "w": "want",
+   "f": 3287
+  },
+  {
+   "w": "ice",
+   "f": 3291
+  },
+  {
+   "w": "cream!",
+   "f": 3301
+  },
+  {
+   "w": "",
+   "f": 3318
+  },
+  {
+   "w": "Look,",
+   "f": 3335
+  },
+  {
+   "w": "Nana!",
+   "f": 3344
+  },
+  {
+   "w": "Level",
+   "f": 3362
+  },
+  {
+   "w": "nine",
+   "f": 3371
+  },
+  {
+   "w": "hundred",
+   "f": 3379
+  },
+  {
+   "w": "ninety-nine!",
+   "f": 3388
+  },
+  {
+   "w": "",
+   "f": 3415
+  },
+  {
+   "w": "Aww,",
+   "f": 3430
+  },
+  {
+   "w": "how",
+   "f": 3449
+  },
+  {
+   "w": "cute!",
+   "f": 3461
+  },
+  {
+   "w": "Just",
+   "f": 3494
+  },
+  {
+   "w": "like",
+   "f": 3502
+  },
+  {
+   "w": "my",
+   "f": 3509
+  },
+  {
+   "w": "little",
+   "f": 3516
+  },
+  {
+   "w": "closet.",
+   "f": 3526
+  },
+  {
+   "w": "",
+   "f": 3551
+  },
+  {
+   "w": "Wait.",
+   "f": 3552
+  },
+  {
+   "w": "YOUR",
+   "f": 3576
+  },
+  {
+   "w": "closet?",
+   "f": 3586
+  },
+  {
+   "w": "",
+   "f": 3604
+  },
+  {
+   "w": "Nana...",
+   "f": 3673
+  },
+  {
+   "w": "WHO",
+   "f": 3698
+  },
+  {
+   "w": "bullied",
+   "f": 3703
+  },
+  {
+   "w": "YOU?!",
+   "f": 3717
+  },
+  {
+   "w": "",
+   "f": 3736
+  },
+  {
+   "w": "Oh,",
+   "f": 3742
+  },
+  {
+   "w": "sweetie.",
+   "f": 3757
+  },
+  {
+   "w": "I",
+   "f": 3795
+  },
+  {
+   "w": "drove",
+   "f": 3802
+  },
+  {
+   "w": "a",
+   "f": 3809
+  },
+  {
+   "w": "school",
+   "f": 3817
+  },
+  {
+   "w": "bus",
+   "f": 3824
+  },
+  {
+   "w": "for",
+   "f": 3835
+  },
+  {
+   "w": "forty",
+   "f": 3841
+  },
+  {
+   "w": "years.",
+   "f": 3855
+  },
+  {
+   "w": "",
+   "f": 3876
+  },
+  {
+   "w": "Come",
+   "f": 3938
+  },
+  {
+   "w": "on!",
+   "f": 3944
+  },
+  {
+   "w": "I",
+   "f": 3963
+  },
+  {
+   "w": "said",
+   "f": 3969
+  },
+  {
+   "w": "sorry!",
+   "f": 3977
+  },
+  {
+   "w": "",
+   "f": 3999
+  },
+  {
+   "w": "You",
+   "f": 4001
+  },
+  {
+   "w": "were",
+   "f": 4006
+  },
+  {
+   "w": "on",
+   "f": 4011
+  },
+  {
+   "w": "my",
+   "f": 4016
+  },
+  {
+   "w": "bus",
+   "f": 4022
+  },
+  {
+   "w": "in",
+   "f": 4028
+  },
+  {
+   "w": "third",
+   "f": 4034
+  },
+  {
+   "w": "grade,",
+   "f": 4040
+  },
+  {
+   "w": "Kyle.",
+   "f": 4055
+  },
+  {
+   "w": "Grab",
+   "f": 4076
+  },
+  {
+   "w": "a",
+   "f": 4083
+  },
+  {
+   "w": "broom.",
+   "f": 4085
+  },
+  {
+   "w": "",
+   "f": 4101
+  }
+ ],
+ "hud": [
+  {
+   "f": 0,
+   "off": true
+  },
+  {
+   "f": 161,
+   "closet": {
+    "level": 999,
+    "name": "PENTHOUSE"
+   }
+  },
+  {
+   "f": 252,
+   "off": true
+  },
+  {
+   "f": 542,
+   "closet": {
+    "level": 0,
+    "name": "BROOM CLOSET"
+   }
+  },
+  {
+   "f": 764,
+   "off": true
+  },
+  {
+   "f": 954,
+   "closet": {
+    "level": 1,
+    "name": "COZY ROOM"
+   }
+  },
+  {
+   "f": 1133,
+   "off": true
+  },
+  {
+   "f": 1367,
+   "closet": {
+    "level": 10,
+    "name": "ARCADE"
+   }
+  },
+  {
+   "f": 1445,
+   "off": true
+  },
+  {
+   "f": 3189,
+   "closet": {
+    "level": 999,
+    "name": "PENTHOUSE"
+   }
+  },
+  {
+   "f": 3315,
+   "off": true
+  },
+  {
+   "f": 3652,
+   "closet": {
+    "level": 999999,
+    "name": "SKY KINGDOM",
+    "gold": true
+   }
+  },
+  {
+   "f": 3873,
+   "off": true
+  },
+  {
+   "f": 3998,
+   "closet": {
+    "level": 999999,
+    "name": "SKY KINGDOM",
+    "gold": true
+   }
+  }
+ ],
+ "overlays": [
+  {
+   "f0": 10,
+   "f1": 18,
+   "kind": "flash",
+   "color": "#ffe894"
+  },
+  {
+   "f0": 397,
+   "f1": 425,
+   "kind": "banner",
+   "text": "24 HOURS EARLIER",
+   "color": "#ffd23c"
+  },
+  {
+   "f0": 770,
+   "f1": 778,
+   "kind": "flash",
+   "color": "#e0b0ff"
+  },
+  {
+   "f0": 1337,
+   "f1": 1344,
+   "kind": "flash",
+   "color": "#e0b0ff"
+  },
+  {
+   "f0": 2224,
+   "f1": 2234,
+   "kind": "flash",
+   "color": "#ffe680"
+  },
+  {
+   "f0": 3615,
+   "f1": 3625,
+   "kind": "flash",
+   "color": "#fff0a8"
+  }
+ ],
+ "pick": [
+  3,
+  12,
+  20,
+  37,
+  69,
+  101,
+  121,
+  138,
+  154,
+  430,
+  443,
+  455,
+  770,
+  786,
+  801,
+  1148,
+  1186,
+  1223,
+  1334,
+  1348,
+  1361,
+  1378,
+  1406,
+  1433,
+  1456,
+  1484,
+  1512,
+  1822,
+  1856,
+  1890,
+  1911,
+  1927,
+  1942,
+  2046,
+  2058,
+  2070,
+  2204,
+  2224,
+  2243,
+  2259,
+  2278,
+  2297,
+  2441,
+  2458,
+  2474,
+  2503,
+  2557,
+  2611,
+  2994,
+  3020,
+  3045,
+  3075,
+  3122,
+  3169,
+  3207,
+  3252,
+  3296,
+  3608,
+  3626,
+  3644,
+  3891,
+  3935,
+  3979,
+  4016,
+  4061,
+  4105
+ ]
+}

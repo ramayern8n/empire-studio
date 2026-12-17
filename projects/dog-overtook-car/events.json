@@ -1,0 +1,62 @@
+{
+  "bump_hit": {
+    "shot": "s1_rear_approach",
+    "local": 28,
+    "global": 28,
+    "sec": 0.9333
+  },
+  "tire_land": {
+    "shot": "s2_pop_and_roll",
+    "local": 13,
+    "global": 51,
+    "sec": 1.7
+  },
+  "hamster_start": {
+    "shot": "s3_wheel_start",
+    "local": 10,
+    "global": 100,
+    "sec": 3.3333
+  },
+  "full_sprint": {
+    "shot": "s4_wheel_sprint",
+    "local": 0,
+    "global": 129,
+    "sec": 4.3
+  },
+  "closing_fast": {
+    "shot": "s5_front_closing",
+    "local": 0,
+    "global": 177,
+    "sec": 5.9
+  },
+  "brian_notices": {
+    "shot": "s6_side_by_side",
+    "local": 16,
+    "global": 223,
+    "sec": 7.4333
+  },
+  "shock_cu": {
+    "shot": "s7_brian_shock",
+    "local": 0,
+    "global": 240,
+    "sec": 8.0
+  },
+  "turbo_boost": {
+    "shot": "s8_dog_turbo",
+    "local": 6,
+    "global": 264,
+    "sec": 8.8
+  },
+  "dust_overtake": {
+    "shot": "s9_overtake_dust",
+    "local": 0,
+    "global": 279,
+    "sec": 9.3
+  },
+  "slow_blink": {
+    "shot": "s10_brian_done",
+    "local": 24,
+    "global": 339,
+    "sec": 11.3
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "fps": 30,
+  "total_frames": 449,
+  "total_sec": 14.967,
+  "events": {
+    "pour_start": {
+      "shot": "s1_couch_pour",
+      "local": 10,
+      "global": 10,
+      "sec": 0.3333
+    },
+    "macro_pour": {
+      "shot": "s2_bag_closeup",
+      "local": 0,
+      "global": 42,
+      "sec": 1.4
+    },
+    "gulp": {
+      "shot": "s3_gulp_and_idea",
+      "local": 6,
+      "global": 70,
+      "sec": 2.3333
+    },
+    "empty_shock": {
+      "shot": "s3_gulp_and_idea",
+      "local": 26,
+      "global": 90,
+      "sec": 3.0
+    },
+    "shake_empty": {
+      "shot": "s3_gulp_and_idea",
+      "local": 38,
+      "global": 102,
+      "sec": 3.4
+    },
+    "idea_smug": {
+      "shot": "s3_gulp_and_idea",
+      "local": 58,
+      "global": 122,
+      "sec": 4.0667
+    },
+    "bag_grunt": {
+      "shot": "s4_push_giant_bag",
+      "local": 6,
+      "global": 140,
+      "sec": 4.6667
+    },
+    "bag_splash": {
+      "shot": "s4_push_giant_bag",
+      "local": 36,
+      "global": 170,
+      "sec": 5.6667
+    },
+    "pitcher_grunt": {
+      "shot": "s5_push_giant_pitcher",
+      "local": 6,
+      "global": 202,
+      "sec": 6.7333
+    },
+    "pitcher_splash": {
+      "shot": "s5_push_giant_pitcher",
+      "local": 34,
+      "global": 230,
+      "sec": 7.6667
+    },
+    "jump_leap": {
+      "shot": "s6_donut_cannonball",
+      "local": 16,
+      "global": 274,
+      "sec": 9.1333
+    },
+    "cannonball_splash": {
+      "shot": "s6_donut_cannonball",
+      "local": 40,
+      "global": 298,
+      "sec": 9.9333
+    },
+    "scoop_ball": {
+      "shot": "s7_float_snack",
+      "local": 14,
+      "global": 342,
+      "sec": 11.4
+    },
+    "crunch_bite": {
+      "shot": "s7_float_snack",
+      "local": 30,
+      "global": 358,
+      "sec": 11.9333
+    },
+    "smug_hold": {
+      "shot": "s7_float_snack",
+      "local": 50,
+      "global": 378,
+      "sec": 12.6
+    },
+    "family_size_line": {
+      "shot": "s8_family_size_reveal",
+      "local": 0,
+      "global": 396,
+      "sec": 13.2
+    }
+  }
+}

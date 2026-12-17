@@ -1,0 +1,99 @@
+{
+ "brian": {
+  "skin": "#ffa966",
+  "hair": {
+   "style": "backwardsCap",
+   "color": "#85482a",
+   "hat": "#521179",
+   "logo": {
+    "text": "ES",
+    "color": "#fcaa00",
+    "outline": "#764803"
+   }
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#521179",
+    "strip": "#fff7ec",
+    "trim": "#fdf4e8",
+    "buttons": "#fcaa00",
+    "ribbing": true,
+    "letters": {
+     "text": "ES",
+     "color": "#fcaa00",
+     "outline": "#764803"
+    },
+    "backLetters": {
+     "text": "ES",
+     "color": "#fcaa00",
+     "outline": "#764803"
+    }
+   },
+   "sleeves": {
+    "color": "#521179",
+    "length": 0.8,
+    "cuff": "#fdf4e8"
+   },
+   "legs": {
+    "color": "#343337",
+    "shoes": "#fbf3e6",
+    "shoeStripes": [
+     "#521179",
+     "#fcaa00"
+    ]
+   }
+  },
+  "model": "detailed"
+ },
+ "brianSoot": {
+  "skin": "#54392c",
+  "hair": {
+   "style": "backwardsCap",
+   "color": "#2a1a14",
+   "hat": "#2e1048",
+   "logo": {
+    "text": "ES",
+    "color": "#fcaa00",
+    "outline": "#764803"
+   }
+  },
+  "outfit": {
+   "torso": {
+    "kind": "varsity",
+    "color": "#2e1048",
+    "strip": "#8d8078",
+    "trim": "#7a6e66",
+    "buttons": "#fcaa00",
+    "ribbing": true,
+    "letters": {
+     "text": "ES",
+     "color": "#fcaa00",
+     "outline": "#764803"
+    },
+    "backLetters": {
+     "text": "ES",
+     "color": "#fcaa00",
+     "outline": "#764803"
+    }
+   },
+   "sleeves": {
+    "color": "#2e1048",
+    "length": 0.8,
+    "cuff": "#7a6e66"
+   },
+   "legs": {
+    "color": "#343337",
+    "shoes": "#fbf3e6",
+    "shoeStripes": [
+     "#521179",
+     "#fcaa00"
+    ]
+   }
+  },
+  "model": "detailed",
+  "accessories": {
+   "soot": true
+  }
+ }
+}

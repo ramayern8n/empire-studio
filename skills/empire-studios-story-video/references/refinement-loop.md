@@ -21,17 +21,17 @@ For every new or heavily changed **set, hero object, character, or effect**:
 7. **Record the approval** in the project's memory note and `docs/cost_log.md` (rounds, what each round changed).
 8. After the items are approved, go to the shot board (stage 4). If a board shows an item is wrong in context, go back to its sheet.
 
-## Detail checklist: sets (what took the hibachi from v1 to v2)
-Flat colours are the main enemy; the hits' set quality is animated-movie level, the flops had flat light and empty rooms.
-- **Textured surfaces, seeded and procedural** (canvas textures drawn from `rng(seed)`; never `Math.random`): wall pattern (damask), wainscot or skirting, carpet or floor, wood grain, stone (granite), brushed metal with lamp glints and a heat band.
-- **Trim and framing:** beams, mouldings, door and window frames, shoji/lattice panels, picture frames with prints.
-- **Light you can see:** recessed lights, lanterns (with ribs), sconces, plus one warm `PointLight` in the room. The fixtures are visible light sources, not just a tint.
-- **Main furniture with real construction:** table = top, chrome edge, wooden body; chairs = wood, cushion, curved back, arms, brass feet; hood = brushed steel with slats, strip, duct and pipe.
-- **Place settings and small props with scale discipline:** plates, bowls, shakers, bottles, teapot. Scale things DOWN until the frame reads right; the pilot's food and plates were too big at first (plates ×0.62, soy bottle ×0.55).
-- **Occupants and background:** other tables with rounded-block diners, food and tools on the cooking surface, a plant (bonsai).
-- **Portrait framing check:** the horizontal view is only about 10 studs wide at 20 studs. Anything near the lens blocks the shot. Move condiments and props off the camera lines of EVERY shot, and check the set sheet's "back of the room" and "wide" views.
-- **Parametrise the set** (`width, depth, height, hole, hood, condiments, seats, background`) so a shot can remove or move things (the ceiling hole, the hood).
-- **Check the ceiling and hood from below** when anything will break or fly through them.
+## Detail checklist: sets (Empire Cinema standard — animated-movie quality)
+Flat colours, neon grass, and low-poly faceted trees are banned; every new set must look like a polished semi-realistic stylized animated film (`references/cinema-graphics.md`).
+- **Empire Cinema Look (`CINEMA_*`):** Always light the sheet and video with `CINEMA_DAY`, `CINEMA_LIVING`, `CINEMA_INDOOR`, `CINEMA_SUNSET`, or `CINEMA_NIGHT` (`AgX` + PMREM HDRI + 3-point angled lighting + GTAO + `cinemaAvatar: true`).
+- **Paired PBR surfaces (`src/engine/tex/pbr.ts`, seeded — never `Math.random`):** Use `MeshPhysicalMaterial` with `map` + `bumpMap` + `roughnessMap` for floors, tiles, decks, walls, plaster, brick, asphalt, natural olive grass, leather, and wood.
+- **Sculpted foliage & world dressing (`src/engine/sets/cinemaProps.ts`):** Use `addCinemaTree`, `addCinemaBush`, `addCinemaPottedPlant`, and `addCinemaFence` — **NEVER build new trees from `IcosahedronGeometry` or plain boxes**. Place plants/fences/pergolas so angled sunlight casts real crisp shadows on walls and ground.
+- **Real architectural depth & trim:** Recessed windows with exterior frame, inner sash, reflective glass, and outdoor view/bokeh (never flat wall stickers); baseboards, crown mouldings, door frames with handles, wall corner shading, and framed prints.
+- **3 layers of depth:** Foreground framing details (off camera centerlines), detailed midground furniture with real construction (legs, cushions, bevels, everyday objects), and rich background (trees, fences, neighbour roofs, gentle haze).
+- **Light you can see:** Recessed lights, lanterns (with ribs), floor lamps, sconces, plus subtle warm `PointLight` accents (kept gentle so `AgX` blacks stay rich and never wash out).
+- **Place settings and small props with scale discipline:** Scale small props carefully so nothing dwarfs characters or blocks the portrait lens (10 studs wide at 20 studs distance).
+- **Zero Z-fighting (NEVER coplanar overlapping faces!):** Never put two planes, cylinder caps, or box edges at the same `x`, `y`, or `z` (e.g., pot top cap and soil disc at the same `y`, pool coping corners intersecting, rug flush with floor, decal flush with wall). Leave `>= 0.03–0.05` studs clearance, use `openEnded: true` on hollow pots/cups/pitchers with contents recessed below the rim, trim border pieces cleanly at corners without overlap, and inspect sheets closely for any radial/striped texture flicker.
+- **Parametrise the set** so individual shots can toggle doors, holes, furniture, or props cleanly.
 
 ## Detail checklist: hero objects (bottle, lighter, bib, ...)
 Real shape (ribbed body, neck, nozzle), a label or colour band, correct orientation in the hand (the pilot's bottle first pointed with the flat base forward: render it and look), correct scale next to the hand, and a socket/prop entry in `src/schema/shots.ts` + registry item.

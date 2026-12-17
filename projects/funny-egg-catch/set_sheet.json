@@ -1,0 +1,815 @@
+{
+  "shots": {
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "shots": [
+      {
+        "id": "k_island_main",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            5.5,
+            2.8,
+            -1.0
+          ],
+          "extent": 18
+        },
+        "actors": [
+          {
+            "character": "marcus",
+            "pos": [
+              6.3,
+              -2.25
+            ],
+            "yaw": 0,
+            "clips": [
+              {
+                "clip": "eggNudgeFirst",
+                "at": -10
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "smug"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 44,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                4.2,
+                4.2,
+                9.6
+              ],
+              "target": [
+                5.8,
+                2.9,
+                -0.8
+              ]
+            }
+          ]
+        },
+        "vfx": [
+          {
+            "type": "heroEgg",
+            "pos": [
+              5.3,
+              3.06,
+              0.05
+            ],
+            "scale": 1.25
+          },
+          {
+            "type": "heroEgg",
+            "pos": [
+              6.9,
+              3.06,
+              0.25
+            ],
+            "scale": 1.25
+          }
+        ]
+      },
+      {
+        "id": "k_es_logo",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            6.4,
+            2.2,
+            0.5
+          ],
+          "extent": 12
+        },
+        "actors": [
+          {
+            "character": "marcus",
+            "pos": [
+              6.3,
+              -2.25
+            ],
+            "yaw": 0,
+            "clips": [
+              {
+                "clip": "eggNudgeFirst",
+                "at": -10
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "confident"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                5.4,
+                2.6,
+                6.4
+              ],
+              "target": [
+                6.35,
+                2.15,
+                0.4
+              ]
+            }
+          ]
+        },
+        "vfx": [
+          {
+            "type": "heroEgg",
+            "pos": [
+              5.1,
+              3.06,
+              0.15
+            ],
+            "scale": 1.25
+          }
+        ]
+      },
+      {
+        "id": "k_window_erik",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -9.5,
+            2.8,
+            0.0
+          ],
+          "extent": 18
+        },
+        "actors": [
+          {
+            "character": "erik",
+            "pos": [
+              -10.5,
+              0.0
+            ],
+            "yaw": 90,
+            "clips": [
+              {
+                "clip": "cartonHoldToss",
+                "at": -10
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "surprised"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 45,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -6.2,
+                3.4,
+                8.8
+              ],
+              "target": [
+                -10.8,
+                3.0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        "vfx": [
+          {
+            "type": "eggCarton",
+            "handOf": 0,
+            "hands": "R",
+            "throwAt": 16,
+            "throwOrigin": [
+              -10.5,
+              4.7,
+              0.0
+            ],
+            "handOffset": [
+              0.0,
+              0.28,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "k_carton_toss",
+        "frames": 1,
+        "startAt": 24,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -9.5,
+            2.8,
+            0.0
+          ],
+          "extent": 18
+        },
+        "actors": [
+          {
+            "character": "erik",
+            "pos": [
+              -10.5,
+              0.0
+            ],
+            "yaw": 90,
+            "clips": [
+              {
+                "clip": "cartonHoldToss",
+                "at": 0
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "determined"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 46,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -6.0,
+                3.5,
+                9.6
+              ],
+              "target": [
+                -10.8,
+                3.0,
+                -0.2
+              ]
+            }
+          ]
+        },
+        "vfx": [
+          {
+            "type": "eggCarton",
+            "handOf": 0,
+            "hands": "R",
+            "throwAt": 16,
+            "throwOrigin": [
+              -10.5,
+              4.7,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "id": "k_dive",
+        "frames": 1,
+        "startAt": 12,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -3.0,
+            2.0,
+            0.0
+          ],
+          "extent": 18
+        },
+        "actors": [
+          {
+            "character": "erik",
+            "pos": [
+              0.0,
+              0.0
+            ],
+            "yaw": 0,
+            "contactShadow": 0,
+            "attach": {
+              "to": "world",
+              "offset": [
+                0.0,
+                -2.5,
+                0.0
+              ],
+              "keys": [
+                {
+                  "f": 0,
+                  "pos": [
+                    -2.5,
+                    0.82,
+                    -0.24
+                  ],
+                  "rot": [
+                    86,
+                    90,
+                    0
+                  ]
+                }
+              ]
+            },
+            "clips": [
+              {
+                "clip": "supermanDive",
+                "at": -10
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "determined"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 46,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -2.2,
+                2.4,
+                8.8
+              ],
+              "target": [
+                -2.8,
+                1.4,
+                -0.2
+              ]
+            }
+          ]
+        },
+        "vfx": [
+          {
+            "type": "worldAnchor"
+          },
+          {
+            "type": "diveStreaks",
+            "xKeys": [
+              {
+                "f": 0,
+                "v": -6.0
+              },
+              {
+                "f": 20,
+                "v": 1.0
+              }
+            ],
+            "y": 0.72,
+            "z": -0.24,
+            "startF": 0
+          }
+        ]
+      },
+      {
+        "id": "k_broken_hole",
+        "frames": 1,
+        "startAt": 16,
+        "set": "eggKitchen",
+        "setParams": {
+          "broken": true
+        },
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            4.5,
+            2.4,
+            -0.5
+          ],
+          "extent": 16
+        },
+        "actors": [
+          {
+            "character": "marcus",
+            "pos": [
+              6.3,
+              -2.25
+            ],
+            "yaw": 0,
+            "clips": [
+              {
+                "clip": "islandRecoilPeek",
+                "at": 0
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "hollowShock"
+              }
+            ]
+          },
+          {
+            "character": "erik",
+            "pos": [
+              0.0,
+              0.0
+            ],
+            "yaw": 0,
+            "contactShadow": 0,
+            "attach": {
+              "to": "world",
+              "offset": [
+                0.0,
+                -2.6,
+                0.0
+              ],
+              "keys": [
+                {
+                  "f": 0,
+                  "pos": [
+                    4.15,
+                    0.86,
+                    -0.24
+                  ],
+                  "rot": [
+                    92,
+                    90,
+                    0
+                  ]
+                }
+              ]
+            },
+            "clips": [
+              {
+                "clip": "stuckTwitch",
+                "at": -10
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "crossEyed"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 44,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                3.5,
+                4.1,
+                9.6
+              ],
+              "target": [
+                4.8,
+                2.4,
+                -0.4
+              ]
+            }
+          ]
+        },
+        "vfx": [
+          {
+            "type": "worldAnchor"
+          },
+          {
+            "type": "islandSmash",
+            "pos": [
+              4.0,
+              1.05,
+              -0.24
+            ],
+            "t0": 10
+          }
+        ]
+      },
+      {
+        "id": "k_egg_splat",
+        "frames": 1,
+        "startAt": 20,
+        "set": "eggKitchen",
+        "setParams": {
+          "broken": true
+        },
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            3.4,
+            1.6,
+            -0.2
+          ],
+          "extent": 12
+        },
+        "actors": [
+          {
+            "character": "erik",
+            "pos": [
+              0.0,
+              0.0
+            ],
+            "yaw": 0,
+            "contactShadow": 0,
+            "attach": {
+              "to": "world",
+              "offset": [
+                0.0,
+                -2.6,
+                0.0
+              ],
+              "keys": [
+                {
+                  "f": 0,
+                  "pos": [
+                    4.15,
+                    0.86,
+                    -0.24
+                  ],
+                  "rot": [
+                    92,
+                    90,
+                    0
+                  ]
+                }
+              ]
+            },
+            "clips": [
+              {
+                "clip": "stuckTwitch",
+                "at": -10
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "crossEyed"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 40,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                2.2,
+                3.0,
+                4.8
+              ],
+              "target": [
+                3.2,
+                1.1,
+                -0.24
+              ]
+            }
+          ]
+        },
+        "vfx": [
+          {
+            "type": "worldAnchor"
+          },
+          {
+            "type": "heroEgg",
+            "pos": [
+              3.25,
+              1.24,
+              -0.24
+            ],
+            "scale": 1.35,
+            "crackAt": 10,
+            "splatPos": [
+              3.25,
+              1.26,
+              -0.24
+            ]
+          }
+        ]
+      },
+      {
+        "id": "k_finale",
+        "frames": 1,
+        "startAt": 88,
+        "set": "eggKitchen",
+        "setParams": {
+          "broken": true
+        },
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            5.2,
+            2.6,
+            -0.5
+          ],
+          "extent": 16
+        },
+        "actors": [
+          {
+            "character": "marcus",
+            "pos": [
+              6.3,
+              -2.25
+            ],
+            "yaw": 0,
+            "clips": [
+              {
+                "clip": "eggSecondAndSmug",
+                "at": 0
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "smug"
+              }
+            ]
+          },
+          {
+            "character": "erik",
+            "pos": [
+              0.0,
+              0.0
+            ],
+            "yaw": 0,
+            "contactShadow": 0,
+            "attach": {
+              "to": "world",
+              "offset": [
+                0.0,
+                -2.6,
+                0.0
+              ],
+              "keys": [
+                {
+                  "f": 0,
+                  "pos": [
+                    4.15,
+                    0.86,
+                    -0.24
+                  ],
+                  "rot": [
+                    92,
+                    90,
+                    0
+                  ]
+                }
+              ]
+            },
+            "clips": [
+              {
+                "clip": "stuckTwitch",
+                "at": -10
+              }
+            ],
+            "faces": [
+              {
+                "f": 0,
+                "v": "crossEyed"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                4.6,
+                4.0,
+                8.8
+              ],
+              "target": [
+                5.2,
+                2.55,
+                -0.6
+              ]
+            }
+          ]
+        },
+        "vfx": [
+          {
+            "type": "worldAnchor"
+          },
+          {
+            "type": "heroEgg",
+            "pos": [
+              3.25,
+              1.24,
+              -0.24
+            ],
+            "scale": 1.35,
+            "crackAt": 10,
+            "splatPos": [
+              3.25,
+              1.26,
+              -0.24
+            ]
+          }
+        ]
+      }
+    ],
+    "cast": {
+      "marcus": {
+        "model": "detailed",
+        "skin": "#945732",
+        "hair": {
+          "style": "fade",
+          "color": "#181618"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "soccer",
+            "color": "#1648c4",
+            "trim": "#f6f8fc",
+            "accent": "#e8b42c",
+            "number": "10",
+            "numberColor": "#ffffff",
+            "numberOutline": "#0d2468",
+            "crest": "#0e2b7a"
+          },
+          "sleeves": {
+            "color": "#1648c4",
+            "length": 0.42
+          },
+          "legs": {
+            "color": "#12328c",
+            "length": 0.56,
+            "stripe": "#f6f8fc",
+            "socks": "#f5f7fc",
+            "sockStripe": "#1648c4",
+            "shoes": "#f6f7fa",
+            "shoeStripes": [
+              "#1648c4",
+              "#e8b42c"
+            ]
+          }
+        },
+        "face": {
+          "brow": "#171414",
+          "browWeight": 1.08,
+          "eyeScale": 1.04,
+          "friendly": true
+        }
+      },
+      "erik": {
+        "model": "detailed",
+        "skin": "#f5cfa8",
+        "hair": {
+          "style": "manBun",
+          "color": "#e6c366",
+          "hat": "#1b1e24"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "soccer",
+            "color": "#6ac2ea",
+            "trim": "#ffffff",
+            "accent": "#1b3a6e",
+            "number": "9",
+            "numberColor": "#17325c",
+            "numberOutline": "#ffffff",
+            "crest": "#1c4a8a"
+          },
+          "sleeves": {
+            "color": "#6ac2ea",
+            "length": 0.42
+          },
+          "legs": {
+            "color": "#f4f6fa",
+            "length": 0.56,
+            "stripe": "#6ac2ea",
+            "socks": "#6ac2ea",
+            "sockStripe": "#ffffff",
+            "shoes": "#f7f8fa",
+            "shoeStripes": [
+              "#6ac2ea",
+              "#1b3a6e"
+            ]
+          }
+        },
+        "face": {
+          "brow": "#b59246",
+          "browWeight": 1.15,
+          "eyeScale": 1.04
+        }
+      }
+    }
+  },
+  "captions": []
+}

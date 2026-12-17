@@ -1,4 +1,38 @@
 {
+  "animal:caramelPup": {
+    "aliases": [
+      "filhote caramelo",
+      "cachorrinho",
+      "puppy",
+      "cachorro",
+      "filhote"
+    ],
+    "tags": [
+      "dog",
+      "pet",
+      "library/caramelPup"
+    ]
+  },
+  "characterVariant:miniBrian": {
+    "aliases": [
+      "Mini Brian",
+      "Brian bebê",
+      "Brian criança",
+      "Baby Brian",
+      "Brian pequeno",
+      "Mini Bright",
+      "Mini Bryant"
+    ],
+    "tags": [
+      "bebê",
+      "criança",
+      "baby",
+      "kid",
+      "toddler",
+      "infantil",
+      "library/miniBrian"
+    ]
+  },
   "character:brian": {
     "aliases": [
       "protagonista",
@@ -22,6 +56,83 @@
     ],
     "tags": [
       "friend"
+    ]
+  },
+  "character:maya": {
+    "aliases": [
+      "namorada",
+      "namoradinha",
+      "girlfriend",
+      "menina",
+      "garota",
+      "Maya"
+    ],
+    "tags": [
+      "girlfriend",
+      "star",
+      "female"
+    ]
+  },
+  "animal:cartoonMouse": {
+    "aliases": [
+      "rato",
+      "ratinho",
+      "camundongo",
+      "mouse",
+      "queijo"
+    ],
+    "tags": [
+      "animal",
+      "sdf",
+      "cheese"
+    ]
+  },
+  "set:mouseLiving": {
+    "aliases": [
+      "sala",
+      "sala de estar",
+      "sofa",
+      "living room"
+    ],
+    "tags": [
+      "interior",
+      "cinema",
+      "living"
+    ]
+  },
+  "effect:ceilingFan": {
+    "aliases": [
+      "ventilador",
+      "ventilador de teto",
+      "fan"
+    ],
+    "tags": [
+      "ceiling",
+      "anchor",
+      "spin"
+    ]
+  },
+  "effect:cinemaMop": {
+    "aliases": [
+      "rodo",
+      "esfregao",
+      "mop"
+    ],
+    "tags": [
+      "prop",
+      "handOf",
+      "pbr"
+    ]
+  },
+  "object:hairBow": {
+    "aliases": [
+      "laco",
+      "tiara",
+      "hairbow"
+    ],
+    "tags": [
+      "accessory",
+      "hair"
     ]
   },
   "character:baker": {
@@ -101,6 +212,155 @@
     "tags": [
       "baby",
       "accessory"
+    ]
+  },
+  "effect:beetle": {
+    "aliases": [
+      "besouro",
+      "bicho"
+    ],
+    "tags": [
+      "inseto",
+      "animal"
+    ]
+  },
+  "effect:grasshopper": {
+    "aliases": [
+      "gafanhoto",
+      "grilo"
+    ],
+    "tags": [
+      "inseto",
+      "animal"
+    ]
+  },
+  "effect:junkStorm": {
+    "aliases": [
+      "sucção",
+      "berro",
+      "objetos voando"
+    ],
+    "tags": [
+      "efeito"
+    ]
+  },
+  "effect:garageParts": {
+    "aliases": [
+      "portão de garagem",
+      "tampa da lavadora"
+    ],
+    "tags": [
+      "garagem"
+    ]
+  },
+  "set:laundryGarage": {
+    "aliases": [
+      "garagem",
+      "lavanderia",
+      "lavadora"
+    ],
+    "tags": [
+      "casa"
+    ]
+  },
+  "set:garageStreet": {
+    "aliases": [
+      "casa vista da rua",
+      "rua com garagem"
+    ],
+    "tags": [
+      "rua",
+      "casa"
+    ]
+  },
+  "effect:balanceBike": {
+    "aliases": [
+      "motinha",
+      "bicicleta sem pedal"
+    ],
+    "tags": [
+      "brinquedo"
+    ]
+  },
+  "set:houseSidewalk": {
+    "aliases": [
+      "calçada de casa",
+      "lado da casa"
+    ],
+    "tags": [
+      "quintal",
+      "rua"
+    ]
+  },
+  "set:sportsField": {
+    "aliases": [
+      "caixa de areia do salto",
+      "campo de atletismo",
+      "campo de esportes",
+      "salto com vara"
+    ],
+    "tags": [
+      "field",
+      "school",
+      "sport"
+    ]
+  },
+  "effect:crookedStick": {
+    "aliases": [
+      "galho",
+      "pau torto",
+      "vara"
+    ],
+    "tags": [
+      "stick"
+    ]
+  },
+  "effect:stickTree": {
+    "aliases": [
+      "pau vira árvore",
+      "árvore gigante"
+    ],
+    "tags": [
+      "tree"
+    ]
+  },
+  "effect:sandBall": {
+    "aliases": [
+      "bola de areia gigante"
+    ],
+    "tags": [
+      "ball",
+      "sand"
+    ]
+  },
+  "effect:sandBits": {
+    "aliases": [
+      "areia grudada"
+    ],
+    "tags": [
+      "sand"
+    ]
+  },
+  "effect:shirtPull": {
+    "aliases": [
+      "camisa presa no galho",
+      "camisa puxada",
+      "enroscado pela roupa"
+    ],
+    "tags": [
+      "shirt",
+      "snag"
+    ]
+  },
+  "torso:jersey": {
+    "aliases": [
+      "camisa esportiva",
+      "uniforme",
+      "uniforme roxo ES"
+    ],
+    "tags": [
+      "brian",
+      "sport"
     ]
   }
 }

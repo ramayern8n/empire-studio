@@ -1,0 +1,907 @@
+{
+ "shots": {
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "shots": [
+   {
+    "id": "a1_bug",
+    "frames": 1,
+    "startAt": 20,
+    "set": "laundryGarage",
+    "setParams": {},
+    "look": "PATIO_DAY",
+    "shadow": {
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "extent": 16
+    },
+    "actors": [],
+    "camera": {
+     "fov": 28,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -2.6,
+        1.8,
+        7.0
+       ],
+       "target": [
+        0,
+        0.55,
+        3.6
+       ]
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "grasshopper",
+      "keys": [
+       {
+        "f": 0,
+        "pos": [
+         0,
+         0,
+         3.6
+        ],
+        "yaw": -18
+       }
+      ]
+     },
+     {
+      "type": "garageParts",
+      "t0": 1000000000.0
+     }
+    ],
+    "motionBlur": "off"
+   },
+   {
+    "id": "a2_bug_side",
+    "frames": 1,
+    "startAt": 20,
+    "set": "laundryGarage",
+    "setParams": {},
+    "look": "PATIO_DAY",
+    "shadow": {
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "extent": 16
+    },
+    "actors": [],
+    "camera": {
+     "fov": 34,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        5.2,
+        1.25,
+        3.5
+       ],
+       "target": [
+        0,
+        0.45,
+        3.45
+       ]
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "grasshopper",
+      "keys": [
+       {
+        "f": 0,
+        "pos": [
+         0,
+         0,
+         3.6
+        ]
+       }
+      ]
+     },
+     {
+      "type": "garageParts",
+      "t0": 1000000000.0
+     }
+    ],
+    "motionBlur": "off"
+   },
+   {
+    "id": "a3_shirt",
+    "frames": 1,
+    "startAt": 20,
+    "set": "laundryGarage",
+    "setParams": {},
+    "look": "PATIO_DAY",
+    "shadow": {
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "extent": 10
+    },
+    "actors": [
+     {
+      "character": "mini",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 1.4,
+      "clips": [
+       {
+        "clip": "cryFists",
+        "at": -30
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "sad"
+       }
+      ],
+      "blink": false
+     }
+    ],
+    "camera": {
+     "fov": 34,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -1.8,
+        3.1,
+        7.6
+       ],
+       "target": [
+        -0.1,
+        2.4,
+        0
+       ]
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "grasshopper",
+      "bodyOf": 0,
+      "keys": [
+       {
+        "f": 0,
+        "on": "chest",
+        "pos": [
+         -0.42,
+         -0.2,
+         0.02
+        ],
+        "scale": 0.56,
+        "yaw": 16
+       }
+      ]
+     },
+     {
+      "type": "garageParts",
+      "t0": 1000000000.0
+     }
+    ],
+    "motionBlur": "off"
+   },
+   {
+    "id": "a4_silent",
+    "frames": 1,
+    "startAt": 20,
+    "set": "laundryGarage",
+    "setParams": {},
+    "look": "PATIO_DAY",
+    "shadow": {
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "extent": 10
+    },
+    "actors": [
+     {
+      "character": "mini",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 1.4,
+      "clips": [
+       {
+        "clip": "cryFists",
+        "at": -30
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "silentCry"
+       }
+      ],
+      "blink": false,
+      "flushKeys": [
+       {
+        "f": 0,
+        "v": 0.45
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 29,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.7,
+        2.9,
+        7.4
+       ],
+       "target": [
+        0,
+        2.7,
+        0
+       ]
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "grasshopper",
+      "bodyOf": 0,
+      "keys": [
+       {
+        "f": 0,
+        "on": "chest",
+        "pos": [
+         -0.42,
+         -0.2,
+         0.02
+        ],
+        "scale": 0.56,
+        "yaw": 16
+       }
+      ]
+     },
+     {
+      "type": "garageParts",
+      "t0": 1000000000.0
+     }
+    ],
+    "motionBlur": "off"
+   },
+   {
+    "id": "a5_gulp",
+    "frames": 1,
+    "startAt": 30,
+    "set": "laundryGarage",
+    "setParams": {},
+    "look": "PATIO_DAY",
+    "shadow": {
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "extent": 16
+    },
+    "actors": [
+     {
+      "character": "mini",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 1.4,
+      "clips": [
+       {
+        "clip": "gulpArch",
+        "at": -30
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "gulp"
+       }
+      ],
+      "blink": false,
+      "puffKeys": [
+       {
+        "f": 0,
+        "v": 0.55
+       }
+      ],
+      "cheekKeys": [
+       {
+        "f": 0,
+        "v": 0.5
+       }
+      ]
+     },
+     {
+      "character": "josh",
+      "pos": [
+       3.1,
+       0.4
+      ],
+      "yaw": -55,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": -30
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "surprised"
+       }
+      ],
+      "blink": false
+     }
+    ],
+    "camera": {
+     "fov": 43,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -0.3,
+        4.0,
+        16
+       ],
+       "target": [
+        0.8,
+        2.8,
+        0
+       ]
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "grasshopper",
+      "bodyOf": 0,
+      "keys": [
+       {
+        "f": 0,
+        "on": "chest",
+        "pos": [
+         -0.42,
+         -0.2,
+         0.02
+        ],
+        "scale": 0.56,
+        "yaw": 16
+       }
+      ],
+      "grip": [
+       {
+        "f": 0,
+        "v": 1
+       }
+      ]
+     },
+     {
+      "type": "junkStorm",
+      "mode": "suck",
+      "mouthOf": 0,
+      "t0": 0,
+      "capFrom": [
+       3.0,
+       5.1,
+       0.3
+      ],
+      "capAt": 20
+     },
+     {
+      "type": "garageParts",
+      "t0": 1000000000.0
+     }
+    ],
+    "motionBlur": "off"
+   },
+   {
+    "id": "a6_brace",
+    "frames": 1,
+    "startAt": 44,
+    "set": "laundryGarage",
+    "setParams": {},
+    "look": "PATIO_DAY",
+    "shadow": {
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "extent": 10
+    },
+    "actors": [
+     {
+      "character": "mini",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 1.4,
+      "clips": [
+       {
+        "clip": "gulpArch",
+        "at": -30
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "gulp"
+       }
+      ],
+      "blink": false,
+      "puffKeys": [
+       {
+        "f": 0,
+        "v": 0.55
+       }
+      ],
+      "cheekKeys": [
+       {
+        "f": 0,
+        "v": 0.5
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 30,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        -2.2,
+        2.6,
+        4.4
+       ],
+       "target": [
+        -0.2,
+        2.05,
+        0.7
+       ]
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "grasshopper",
+      "bodyOf": 0,
+      "keys": [
+       {
+        "f": 0,
+        "on": "chest",
+        "pos": [
+         -0.42,
+         -0.2,
+         0.02
+        ],
+        "scale": 0.56,
+        "yaw": 16
+       }
+      ],
+      "grip": [
+       {
+        "f": 0,
+        "v": 1
+       }
+      ],
+      "lookUp": [
+       {
+        "f": 0,
+        "v": 38
+       }
+      ],
+      "gape": [
+       {
+        "f": 0,
+        "v": 0.7
+       }
+      ]
+     },
+     {
+      "type": "garageParts",
+      "t0": 1000000000.0
+     }
+    ],
+    "motionBlur": "off"
+   },
+   {
+    "id": "a7_nose",
+    "frames": 1,
+    "startAt": 20,
+    "set": "laundryGarage",
+    "setParams": {
+     "wrecked": true
+    },
+    "look": "PATIO_DAY",
+    "shadow": {
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "extent": 10
+    },
+    "actors": [
+     {
+      "character": "mini",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 1.4,
+      "clips": [
+       {
+        "clip": "rest",
+        "at": -30
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "crossEyed"
+       }
+      ],
+      "blink": false
+     }
+    ],
+    "camera": {
+     "fov": 27,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        0.4,
+        3.1,
+        7.2
+       ],
+       "target": [
+        0,
+        2.85,
+        0
+       ]
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "grasshopper",
+      "bodyOf": 0,
+      "keys": [
+       {
+        "f": 0,
+        "on": "nose",
+        "pos": [
+         0.0,
+         -0.16,
+         0.08
+        ],
+        "scale": 0.46,
+        "yaw": 58
+       }
+      ]
+     },
+     {
+      "type": "garageParts",
+      "t0": 1000000000.0
+     }
+    ],
+    "motionBlur": "off"
+   },
+   {
+    "id": "a8_wail",
+    "frames": 1,
+    "startAt": 17,
+    "set": "laundryGarage",
+    "setParams": {},
+    "look": "PATIO_DAY",
+    "shadow": {
+     "focus": [
+      0,
+      3,
+      0
+     ],
+     "extent": 16
+    },
+    "actors": [
+     {
+      "character": "mini",
+      "pos": [
+       0,
+       0
+      ],
+      "scale": 1.4,
+      "clips": [
+       {
+        "clip": "wailOut",
+        "at": -30
+       }
+      ],
+      "faces": [
+       {
+        "f": 0,
+        "v": "cryOpen"
+       }
+      ],
+      "blink": false,
+      "flushKeys": [
+       {
+        "f": 0,
+        "v": 0.6
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "fov": 40,
+     "keys": [
+      {
+       "f": 0,
+       "pos": [
+        2.0,
+        3.0,
+        11.5
+       ],
+       "target": [
+        0,
+        2.3,
+        0
+       ]
+      }
+     ]
+    },
+    "vfx": [
+     {
+      "type": "grasshopper",
+      "bodyOf": 0,
+      "keys": [
+       {
+        "f": 0,
+        "on": "chest",
+        "pos": [
+         -0.42,
+         -0.2,
+         0.02
+        ],
+        "scale": 0.56,
+        "yaw": 16
+       }
+      ],
+      "grip": [
+       {
+        "f": 0,
+        "v": 1
+       }
+      ],
+      "cling": [
+       {
+        "f": 0,
+        "v": 1
+       }
+      ],
+      "lids": [
+       {
+        "f": 0,
+        "v": 0.6
+       }
+      ]
+     },
+     {
+      "type": "junkStorm",
+      "mode": "blast",
+      "mouthOf": 0,
+      "t0": 6
+     },
+     {
+      "type": "garageParts",
+      "t0": 8
+     }
+    ],
+    "motionBlur": "off"
+   }
+  ],
+  "cast": {
+   "mini": {
+    "skin": "#ffa966",
+    "hair": {
+     "style": "backwardsCap",
+     "color": "#85482a",
+     "hat": "#521179",
+     "logo": {
+      "text": "ES",
+      "color": "#fcaa00",
+      "outline": "#764803"
+     }
+    },
+    "outfit": {
+     "torso": {
+      "kind": "varsity",
+      "color": "#521179",
+      "strip": "#fff7ec",
+      "trim": "#fdf4e8",
+      "buttons": "#fcaa00",
+      "ribbing": true,
+      "letters": {
+       "text": "ES",
+       "color": "#fcaa00",
+       "outline": "#764803"
+      },
+      "backLetters": {
+       "text": "ES",
+       "color": "#fcaa00",
+       "outline": "#764803"
+      }
+     },
+     "sleeves": {
+      "color": "#521179",
+      "length": 0.8,
+      "cuff": "#fdf4e8"
+     },
+     "legs": {
+      "color": "#343337",
+      "shoes": "#fbf3e6",
+      "shoeStripes": [
+       "#521179",
+       "#fcaa00"
+      ]
+     }
+    },
+    "model": "mini"
+   },
+   "brian": {
+    "skin": "#ffa966",
+    "hair": {
+     "style": "backwardsCap",
+     "color": "#85482a",
+     "hat": "#521179",
+     "logo": {
+      "text": "ES",
+      "color": "#fcaa00",
+      "outline": "#764803"
+     }
+    },
+    "outfit": {
+     "torso": {
+      "kind": "varsity",
+      "color": "#521179",
+      "strip": "#fff7ec",
+      "trim": "#fdf4e8",
+      "buttons": "#fcaa00",
+      "ribbing": true,
+      "letters": {
+       "text": "ES",
+       "color": "#fcaa00",
+       "outline": "#764803"
+      },
+      "backLetters": {
+       "text": "ES",
+       "color": "#fcaa00",
+       "outline": "#764803"
+      }
+     },
+     "sleeves": {
+      "color": "#521179",
+      "length": 0.8,
+      "cuff": "#fdf4e8"
+     },
+     "legs": {
+      "color": "#7b34b5",
+      "shoes": "#fbf3e6",
+      "shoeStripes": [
+       "#521179",
+       "#fcaa00"
+      ],
+      "length": 0.5,
+      "stripe": "#ffffff"
+     }
+    },
+    "model": "detailed"
+   },
+   "josh": {
+    "model": "detailed",
+    "skin": "#f1c8a0",
+    "hair": {
+     "style": "messy",
+     "color": "#432414"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "overshirt",
+      "color": "#1d6e8c",
+      "strip": "#f3f3f1",
+      "trim": "#cfd6da"
+     },
+     "sleeves": {
+      "color": "#1d6e8c",
+      "length": 0.4
+     },
+     "legs": {
+      "color": "#a98d68",
+      "shoes": "#1b1b1e",
+      "sole": "#8b8e94",
+      "cargo": true
+     }
+    },
+    "accessories": {
+     "pendant": "#3fb2ff"
+    }
+   },
+   "joshCap": {
+    "model": "detailed",
+    "skin": "#f1c8a0",
+    "hair": {
+     "style": "backwardsCap",
+     "color": "#432414",
+     "hat": "#1d6e8c"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "overshirt",
+      "color": "#1d6e8c",
+      "strip": "#f3f3f1",
+      "trim": "#cfd6da"
+     },
+     "sleeves": {
+      "color": "#1d6e8c",
+      "length": 0.4
+     },
+     "legs": {
+      "color": "#a98d68",
+      "shoes": "#1b1b1e",
+      "sole": "#8b8e94",
+      "cargo": true
+     }
+    },
+    "accessories": {
+     "pendant": "#3fb2ff"
+    }
+   },
+   "nana": {
+    "model": "detailed",
+    "skin": "#b98562",
+    "hair": {
+     "style": "bun",
+     "color": "#e9e6e1",
+     "hat": "#b9b4ad"
+    },
+    "outfit": {
+     "torso": {
+      "kind": "stripes",
+      "color": "#b8506a",
+      "color2": "#f4dce4",
+      "bands": 6
+     },
+     "sleeves": {
+      "color": "#b8506a"
+     },
+     "legs": {
+      "color": "#4a3a40",
+      "shoes": "#f2f0ee"
+     }
+    }
+   }
+  }
+ },
+ "captions": []
+}

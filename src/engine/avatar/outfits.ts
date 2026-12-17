@@ -13,12 +13,15 @@ export type TorsoPrint =
   | { kind: "bomber"; color: string; color2: string; strip: string; trim?: string } // colour-block jacket: upper half `color`, lower half `color2` (the classic avatar shows just the two halves)
   | { kind: "overshirt"; color: string; strip: string; trim?: string } // open short-sleeved shirt over a tee (the classic avatar shows the tee as a centre panel)
   | { kind: "baker"; color: string; apron: string; trim?: string } // white jacket under a bib apron (the classic avatar shows only the apron)
-  | { kind: "coat"; color: string; trim: string }; // buttoned, belted coat with a collar and pockets: trim = buttons, belt, seams
+  | { kind: "hoodie"; color: string; cord: string; letters?: Monogram } // pullover (the classic avatar shows it plain)
+  | { kind: "coat"; color: string; trim: string } // buttoned, belted coat with a collar and pockets: trim = buttons, belt, seams
+  | { kind: "police"; color: string; badge?: string; tag?: string; belt?: string }
+  | { kind: "soccer"; color: string; trim: string; accent?: string; number: string; numberColor?: string; numberOutline?: string; crest?: string };
 
 export type Outfit = {
   torso: TorsoPrint;
   sleeves?: { color: string; length?: number; cuff?: string; lower?: string }; // length 0..1 of the arm covered (default 1); cuff = varsity-style striped cuff colour
-  legs: { color: string; length?: number; shoes?: string; shoeStripes?: string[] }; // length < 1 = shorts (rest is skin); shoeStripes = slanted stripes on the shoes
+  legs: { color: string; length?: number; shoes?: string; shoeStripes?: string[]; ragged?: boolean }; // length < 1 = shorts (rest is skin); shoeStripes = slanted stripes on the shoes
 };
 
 const cache = new Map<string, THREE.Texture>();

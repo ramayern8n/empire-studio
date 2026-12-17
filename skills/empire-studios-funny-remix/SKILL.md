@@ -1,24 +1,37 @@
 ---
 name: empire-studios-funny-remix
-description: Empire Studios' "Funny Remix" format - a 13 to 20 second vertical Short that cuts a real viral clip (3 to 5 s, with its own sound) hard into the same moment recreated in the studio's blocky Roblox-style 3D world, which then pushes the clip's own premise to ONE absurd escalation and ends on a held close-up reaction of Brian. Everything Roblox is rendered in code (Three.js + Remotion, no AI image or video generators). Runs in approved stages - analyse the clip, gag script, refined set and props, board, sound, render, assemble - with a refinement loop (show a sheet, ask "good or refine?", repeat) on every new set, object, character or effect. Use whenever the user sends a short real clip (kid, pet, fail, fire, prank) to recreate, says "funny remix", "recria esse clipe", "versão Roblox deste vídeo", "remix", or asks for the Daily-Roblox-style Short in this studio, even if they do not name the format.
+description: Empire Studios' "Funny Remix" format - a 13 to 20 second vertical Short that cuts a real viral clip (3 to 5 s, with its own sound) hard into the same moment recreated in Empire Cinema 2.0 (canonical blocky Roblox-style Brian & cast inside PHOTOREALISTIC Blender 5.2 Cycles OptiX worlds with Poly Haven 2K HDRIs, 2K PBR textures, and real 3D photogrammetric trees/foliage — reference: 032 - Never Laugh At The Baby Cow), which then pushes the clip's own premise to ONE absurd escalation and ends on a held close-up reaction of Brian. Never uses AI video generators and NEVER falls back to flat Three.js blocks. Runs in approved stages - analyse the clip, gag script, refined Blender set & look board, sound, Cycles OptiX 1080x1920 render, assemble. Use whenever the user sends a short real clip (kid, pet, fail, fire, prank) to recreate, says "funny remix", "recria esse clipe", "versão Roblox deste vídeo", "remix", or asks for the Daily-Roblox-style Short in this studio, even if they do not name the format.
 ---
 
-# Empire Studios Funny Remix: real clip, then our Roblox version with one escalation
+# Empire Studios Funny Remix: real clip, then our Empire Cinema 2.0 (Blender 5.2 Cycles OptiX) version with one escalation
 
-> **Status (2026-12-08): READY FOR USE.** Proven end to end on the FIYAA pilot and refined by the user's review; the user plans to use it on many clips. Known weak point: the fire effect (see the end of this file).
+> **Status (2026-12-15): EMPIRE CINEMA 2.0 (BLENDER 5.2 CYCLES OPTIX) IS NOW THE MANDATORY DEFAULT ENGINE!** Proven end-to-end on `030 - Snapping Turtle Prank Gone Wrong.mp4` and `032 - Never Laugh At The Baby Cow.mp4` (RTX 4060, `1080×1920`, `AgX - Punchy`). Do NOT render new Funny Remixes in the legacy Three.js/Remotion engine unless the user explicitly asks for it.
 
-Format measured on 14 Shorts (10 hits, 4 flops) and proven by one pilot (the hibachi fire clip, December 2026). A code engine renders the Roblox part; you author **data files and a small generator**, not engine code, unless something is missing from the registry.
+Format measured on 14 Shorts (10 hits, 4 flops) and upgraded to **Empire Cinema 2.0** (`empire-studio-blender/`): **ONLY the characters are canonical blocky Roblox avatars (`brian`, `kyle`, `josh`, `nana`, `baker`, `guard`, `maya`); EVERYTHING ELSE in the scene (sky, lighting, ground, buildings, vehicles, props, trees, grass, animals) is PHOTOREALISTIC / semi-realistic 3D rendered in Blender 5.2 Cycles OptiX on the RTX 4060!**
 
-This skill is a **recipe**. The engine, the cast, the sets and the lessons live in the studio folder (the one with `lab/lessons.md`, `projects/`, `scripts/registry.ts`). It sits beside `empire-studios-story-video`, which owns the engine and its `template/`.
+This skill is a **recipe** shared across Gemini, Claude, and GPT. The Blender 5.2 engine, canonical `.glb` cast, Poly Haven 2K HDRIs/textures/foliage, and director scripts live in `empire-studio-blender/`; audio `sfx/`, `data/cast.json`, `data/voices.json`, `save_final.py`, and `lab/lessons.md` live beside it in `empire-studio/`.
 
 ## Working with this user
 - They write in Brazilian Portuguese: reply in Portuguese, plain words, short. Titles and any text in the video stay in English.
-- They watch plan usage: no needless tool calls, one fresh session per video, log every step in `docs/cost_log.md` (wall time, rounds, 5-hour and weekly percent from `get_usage`, before and after).
+- They watch plan usage: no needless tool calls, one fresh session per video.
 - **The rights to the real clip are decided by the user. Do not raise copyright again.**
-- Their GPU is a 1 GB card: always `render_parts.py --concurrency 1` (see `references/lessons.md`).
-- **Quality is the point.** The first pilot version was "very good" for a first pass; the refined one was "MUITO melhor". The user explicitly wants the iterative loop in `references/refinement-loop.md` on everything new. Never declare a set, object, character or effect finished yourself.
+- **GPU is an NVIDIA RTX 4060** with Blender 5.2 (`C:\Program Files\Blender Foundation\Blender 5.2\blender.exe`): Cycles OptiX (`24–48 spp` + `OPENIMAGEDENOISE` + `use_persistent_data = True`) renders `1080×1920` photorealistic frames fast (~1–4 s/frame!).
+- **Quality is the point.** Always render a Look Board (`--mode board`, ~12–14 key frames at `540×960` Cycles OptiX) and inspect EVERY shot for framing, eye-lines, realistic materials/foliage, zero clipping, and zero Z-fighting before rendering the full `1080×1920` sequence.
 
-At the start of every session read `lab/lessons.md` and `references/lessons.md` (this skill). They override defaults here.
+At the start of every session read `ESTADO-ATUAL-PROJETOS.md` (workspace root — live inventory of all videos, sets, cast/extras/viral cameos, creatures/pets, Sculta props & voices), `empire-studio/docs/empire-cinema-master-playbook.md`, `empire-studio/docs/empire-cinema-v2-blender.md`, `empire-studio-blender/README.md`, `empire-studio/lab/lessons.md`, and `C:\Users\Administrador\.agents\blender-hub\SHARED_WORKFLOW.md`.
+
+## Empire Cinema 2.0 Graphics Standard — BLENDER 5.2 PHOTOREALISTIC WORLDS (MANDATORY, NEVER SKIP!)
+Visual quality is Empire Studios' #1 competitive edge — **exact visual benchmark: `Videos finais/Shorts/032 - Never Laugh At The Baby Cow.mp4`**:
+- **Engine:** ALWAYS render in **Blender 5.2 Cycles OptiX** (`empire-studio-blender/scripts/empire_director.py`, `setup_render_gpu(engine="CYCLES", width=1080, height=1920, samples=28..48, look="AgX - Punchy", motion_blur=True)`). **NEVER** start a new video in the legacy Three.js/Remotion renderer!
+- **Canonical Roblox Cast ONLY (`empire-studio-blender/scripts/canonical_cast.py`):** ALWAYS load characters via `cc.load_canonical_character("brian", ...)` from `empire-studio-blender/cast/glb/*.glb` (exported from `empire-studio/data/cast.json` via `npx tsx scripts/export_cast_glb.ts`), keeping 100% original blocky hands, purple `ES` varsity jacket, backwards cap, and canonical 26 expressions (`cc.set_canonical_face(char, "smugTongue")`). If a new character is added to `cast.json` (like `maya`), export their `.glb` first!
+- **Realistic Worlds, Textures & Vegetation (NEVER "blocky Roblox/Lego" scenery!):**
+  - **Real 2K Sky HDRIs (CC0 Poly Haven):** `empire-studio-blender/assets/hdris/` (`kloofendal_48d_partly_cloudy_puresky_2k.exr`, `autumn_meadow_2k.exr`, `hausdorf_meadow_2k.exr`, `kiara_interior_2k.exr`). Download new CC0 HDRIs via `empire-studio-blender/scripts/download_polyhaven.py` when needed.
+  - **Real 2K PBR Textures (CC0 Poly Haven — Diffuse + Normal + Roughness + AO + Displacement):** `empire-studio-blender/assets/textures/`. NEVER use flat colors or painted cartoon blocks for pavement, bricks, asphalt, concrete, plaster, wood, or stone — download real Poly Haven 2K PBR sets (`download_texture()`) and reuse them permanently!
+  - **Real 3D Photogrammetric Trees, Bushes, Grass & LOD Depth:** ALWAYS dress outdoor/street/park sets with real 3D Poly Haven foliage (`jacaranda_tree`, `tree_small_02`, `shrub_01`, `grass_medium_01/02`, `fern_02`, `potted_plant_01` in `assets/foliage/` & `assets/props/`), real distant treeline/skyline depth layers, and physical camera **Depth of Field (`f/2.8–f/5.6`)** so background trees/buildings fall into authentic cinematic bokeh while casting real lacy sunlight shadows!
+  - **Realistic Hero Props, Animals & Sculta Hybrid (`assets/props/sculta/`):** build reusable props/machines/vehicles/bosses FIRST in **Sculta** (`sculta.cmd`, ~200ms watertight GLB, 5× fewer tokens!) and load via `sculta_props.load_prop(...)`; populate crowds with our **11 reusable canonical extras** (`cast/extras/*.glb`, zero purple!).
+- **Cinema 2.5 Hollywood Playbook & Token Economy (MANDATORY — read `empire-studio/docs/empire-cinema-master-playbook.md`):** ALWAYS use **Sculta first** (`sculta.cmd` -> `assets/props/sculta/*.glb`) for reusable props/machines/vehicles/bosses (**5× fewer tokens**), enable `ed.setup_cinema_compositor()` (zero-cost Fog Glow bloom + chromatic impact glitch), `cc.enable_hair_motion(char)` for secondary hair movement on close-ups/action, GPU `OPTIX` denoiser on RTX 4060 (~60% faster than CPU OIDN), 3-stage expression-locked lip-sync (`_talkE/_talkA/_blink`), and inspect **ONE stitched contact sheet** + surgical `--only`/`--frames` reruns to save 70–80% weekly quota!
+- **Zero Z-fighting:** never leave coplanar overlapping planes; physically cut holes/recesses in meshes or separate layers by `>= 1–2 cm`.
+- **Reference Implementation:** study `empire-studio-blender/projects/baby_cow/animate_cow.py` for the exact canonical workflow (`--mode board`, `--mode render`, `--start`, `--end`, Cycles OptiX persistent data, canonical face swaps, and FFmpeg assembly).
 
 ## The studio and what it needs
 1. Find the studio (a folder with `lab/lessons.md`). Never copy a template over an existing studio.
@@ -37,7 +50,15 @@ Commands are for Windows (`.venv/Scripts/python`); on macOS/Linux use `.venv/bin
 5. Shot variety: wide to place, detail of the object, camera moving with the action, reaction close-ups.
 6. **Always end on a reaction close-up held 1.5 to 2.5 s.** Never an empty screen or an effect.
 7. Brian is the protagonist (bib, hat, whatever the role asks), recurring support cast (Nana, Josh, Kyle...). Strong expressions: `amazed`, `smug`, `hollowShock`, `laugh`, `scream`.
-8. Real sound for the original; synced sound effects (one hit every 1.2 to 2 s, plus a deliberate silence before the big moment) for the Roblox part. No narration, no text in the Roblox part.
+8. Real sound for the original; synced sound effects (one hit every 1.2 to 2 s, plus a deliberate silence before the big moment) for the Roblox part. No text in the Roblox part and no narration by default; a short spoken line is allowed only when the joke needs it (see "Audio and final videos").
+
+## Audio and final videos (read the studio's `docs/audio-elevenlabs.md`)
+- **ElevenLabs is optional: use it only when it makes sense** (ask: does this moment lose something without it?). Worth it for character vocal reactions (scream, cry, "huh?"), the sound that carries the joke, or a line the joke needs; never for pops, clicks and whooshes the library has. Order: `sfx/`, then synthesis, then ElevenLabs. Generate after the shots are timed, as one priced list; a video usually needs 200 to 300 credits. Only voice and sound effects. Full rules in the guide's "Quando usar".
+- **Plan credits only:** no API key, no buying credits, no top-up. Check the balance, price with `estimate_only`, say the cost, wait for yes, `generations_count: 1`, at most 500 credits per video without asking again.
+- **English:** every line, reaction, on-screen text, title and hashtag of ours is in English; the real clip keeps its original sound, whatever its language. In the gag script show each line in English with its Portuguese translation.
+- **Fixed voices:** only from `data/voices.json`, only when `approved` is true. The ElevenLabs voice named "Brian" is NOT our Brian.
+- A spoken line or a new paid sound is listed in the gag script with its estimated credits, so it is approved at gate 2.
+- **When the user approves the Short**, run `python scripts/save_final.py out/<name>.mp4 "<Name>" --social textos.json` (see workspace `CLAUDE.md` for `textos.json` fields: `youtube_title`, `youtube_description`, `tiktok`, `instagram`, `snapchat`). It automatically classifies into `Shorts` (vertical <= 60 s), `Historinhas` (vertical > 60 s), or `Videos longos` (horizontal), prefixes that folder's next sequential number starting at `001` (`001 - <Name>.mp4`, `002 - ...`), copies to `Videos finais` and Google Drive, and writes **one strictly ordered title file per folder** (`titulos - Shorts.txt`, `titulos - Historinhas.txt`, `titulos - Videos longos.txt`). A later approved version uses the same clean `<Name>`, keeps its original number, and replaces the file. Never save `_v1`, `_roblox` or unapproved renders.
 
 ## The pipeline
 **Stop at every gate marked ✋ and wait for the user's approval.** If the user changes something after a gate, redo the stages after it. Log each stage in `docs/cost_log.md`.
@@ -68,7 +89,7 @@ Everything the script needs that is new goes through `references/refinement-loop
 Write the generator `projects/<name>/make_final.py` (hand-timed shots in frames, a `--board` mode) and run `scripts/remix_board.sh projects/<name>` (about 70 s, two frames per shot). Fix framing, occlusion and timing from the board, not from the full render. Check every shot at 25 % and 85 %.
 
 ### 5. Sound
-Write the project's mix with `scripts/remix_audio.py` (helper `Mix`; the pilot's `mix_audio.py` shows a full 12.5 s timeline). Copy the wav to `public/` and name it in `final.json` (`"audio"`).
+Write the project's mix with `scripts/remix_audio.py` (helper `Mix`; the pilot's `mix_audio.py` shows a full 12.5 s timeline). Copy the wav to `public/` and name it in `final.json` (`"audio"`). For an ElevenLabs sound or line, follow `docs/audio-elevenlabs.md` (save it into `sfx/` so it is never paid twice).
 
 ### 6. Render
 `rm -rf out/<name>_roblox_parts` if `final.json` changed, then in the background and without other heavy commands:
@@ -79,7 +100,7 @@ About 1.5 to 3 minutes per 125-frame part. Check frames are not blank (white fra
 `scripts/remix_assemble.sh "<clip>" <start> <dur> out/<name>_roblox.mp4 out/<name>.mp4`. Make a contact sheet (one frame per 0.5 s) and read the loudness. Keep the previous version as `_v1`. Send the file and ask for the user's verdict.
 
 ### 8. Learn
-Add what you learned to `references/lessons.md` (this skill) and to the studio's `lab/lessons.md`; complete `docs/cost_log.md`; add new items to the registry; sync new engine files into `empire-studios-story-video/template/` so the two skills stay equal. Offer a title in the hits' style: a short situation or consequence phrase, 1 to 2 emojis, 0 to 3 hashtags, hinting at the escalation without spoiling it.
+Add what you learned to `references/lessons.md` (this skill) and to the studio's `lab/lessons.md`; complete `docs/cost_log.md`; add new items to the registry; save the approved video with `scripts/save_final.py` (see "Audio and final videos"); sync new engine files into `empire-studios-story-video/template/` so the two skills stay equal. Offer a title in the hits' style: a short situation or consequence phrase, 1 to 2 emojis, 0 to 3 hashtags, hinting at the escalation without spoiling it.
 
 ## Known weak points (offer these as rounds when the user asks for more quality)
 - **Fire effect:** the pilot's `flame`/`fireColumn` read as soft glow, not as flames. The user called it the one thing they disliked in the refined version. Before using fire as a hero effect again, build real tongue-shaped flames (noise-driven, yellow-white core, orange-red edge, dark smoke) and show an effect sheet first.

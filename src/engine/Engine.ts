@@ -89,8 +89,9 @@ export class Engine {
     const c = this.composers.get(stage);
     if (c) { c.dispose(); (c as any).renderTarget1?.dispose(); (c as any).renderTarget2?.dispose(); for (const pass of (c as any).passes ?? []) pass.dispose?.(); this.composers.delete(stage); }
     stage.scene.traverse((o: any) => {
-      o.geometry?.dispose?.();
+      if (!o.geometry?.userData?.keep) o.geometry?.dispose?.();
       for (const m of Array.isArray(o.material) ? o.material : o.material ? [o.material] : []) {
+        if (m.userData?.keep) continue; // shared with other shots (the game map)
         for (const v of Object.values(m)) if (v && (v as any).isTexture) (v as any).dispose();
         for (const u of Object.values(m.uniforms ?? {})) if ((u as any)?.value?.isTexture) (u as any).value.dispose();
         m.dispose?.();

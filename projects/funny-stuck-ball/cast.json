@@ -1,0 +1,195 @@
+{
+  "brian": {
+    "skin": "#ffa966",
+    "hair": {
+      "style": "backwardsCap",
+      "color": "#85482a",
+      "hat": "#521179",
+      "logo": {
+        "text": "ES",
+        "color": "#fcaa00",
+        "outline": "#764803"
+      }
+    },
+    "outfit": {
+      "torso": {
+        "kind": "jersey",
+        "color": "#521179",
+        "trim": "#fcaa00",
+        "letters": {
+          "text": "ES",
+          "color": "#fcaa00",
+          "outline": "#3d1262"
+        }
+      },
+      "sleeves": {
+        "color": "#521179",
+        "length": 0.42,
+        "cuff": "#fcaa00"
+      },
+      "legs": {
+        "color": "#521179",
+        "shoes": "#1b1c22",
+        "shoeStripes": [
+          "#521179",
+          "#fcaa00"
+        ],
+        "length": 0.5,
+        "stripe": "#ffffff",
+        "sockR": true,
+        "sockL": true
+      }
+    },
+    "model": "detailed"
+  },
+  "brianNoR": {
+    "skin": "#ffa966",
+    "hair": {
+      "style": "backwardsCap",
+      "color": "#85482a",
+      "hat": "#521179",
+      "logo": {
+        "text": "ES",
+        "color": "#fcaa00",
+        "outline": "#764803"
+      }
+    },
+    "outfit": {
+      "torso": {
+        "kind": "jersey",
+        "color": "#521179",
+        "trim": "#fcaa00",
+        "letters": {
+          "text": "ES",
+          "color": "#fcaa00",
+          "outline": "#3d1262"
+        }
+      },
+      "sleeves": {
+        "color": "#521179",
+        "length": 0.42,
+        "cuff": "#fcaa00"
+      },
+      "legs": {
+        "color": "#521179",
+        "shoes": "#1b1c22",
+        "shoeStripes": [
+          "#521179",
+          "#fcaa00"
+        ],
+        "length": 0.5,
+        "stripe": "#ffffff",
+        "sockR": true,
+        "sockL": true
+      }
+    },
+    "model": "detailed"
+  },
+  "brianSocks": {
+    "skin": "#ffa966",
+    "hair": {
+      "style": "backwardsCap",
+      "color": "#85482a",
+      "hat": "#521179",
+      "logo": {
+        "text": "ES",
+        "color": "#fcaa00",
+        "outline": "#764803"
+      }
+    },
+    "outfit": {
+      "torso": {
+        "kind": "jersey",
+        "color": "#521179",
+        "trim": "#fcaa00",
+        "letters": {
+          "text": "ES",
+          "color": "#fcaa00",
+          "outline": "#3d1262"
+        }
+      },
+      "sleeves": {
+        "color": "#521179",
+        "length": 0.42,
+        "cuff": "#fcaa00"
+      },
+      "legs": {
+        "color": "#521179",
+        "shoes": "#1b1c22",
+        "shoeStripes": [
+          "#521179",
+          "#fcaa00"
+        ],
+        "length": 0.5,
+        "stripe": "#ffffff",
+        "sockR": true,
+        "sockL": true
+      }
+    },
+    "model": "detailed"
+  },
+  "kyle": {
+    "model": "detailed",
+    "skin": "#f2c9a5",
+    "hair": {
+      "style": "backwardsCap",
+      "color": "#17171b",
+      "hat": "#141416"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "jersey",
+        "color": "#4f1a24",
+        "trim": "#f0e8dc",
+        "letters": {
+          "text": "23",
+          "color": "#f4ede0",
+          "outline": "#240a10"
+        }
+      },
+      "sleeves": {
+        "color": "#4f1a24",
+        "length": 0.35,
+        "cuff": "#f0e8dc"
+      },
+      "legs": {
+        "color": "#1a1b22",
+        "shoes": "#e8e4dc",
+        "length": 0.5,
+        "stripe": "#f0e8dc"
+      }
+    }
+  },
+  "josh": {
+    "model": "detailed",
+    "skin": "#f1c8a0",
+    "hair": {
+      "style": "messy",
+      "color": "#432414"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "jersey",
+        "color": "#ebeae4",
+        "trim": "#2b6f88",
+        "letters": {
+          "text": "07",
+          "color": "#2b6f88",
+          "outline": "#163a48"
+        }
+      },
+      "sleeves": {
+        "color": "#ebeae4",
+        "length": 0.4,
+        "cuff": "#2b6f88"
+      },
+      "legs": {
+        "color": "#1b1e26",
+        "shoes": "#202228",
+        "sole": "#8b8e94",
+        "cargo": true,
+        "length": 0.5
+      }
+    }
+  }
+}

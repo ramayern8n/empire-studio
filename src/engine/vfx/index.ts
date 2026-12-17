@@ -1,3 +1,4 @@
+import { buildAirStream, buildBalloon, buildFallingBoxes } from "./balloon";
 // Effects library. Every effect is stateless: what it shows at frame f is computed from f and a seed only, so frames
 // can be rendered in any order and sub-frame samples (motion blur) just work. Sizes are studs, times are frames at 30 fps.
 // Looks and timings follow the measurements in reconstruction report D, section 5, and were tuned by eye against
@@ -6,9 +7,34 @@ import * as THREE from "three";
 import { Registry } from "../core/registry";
 import { hash01, rng } from "../core/rng";
 import { noiseCanvas, softDiscTexture } from "../tex/textures";
+import { buildSparks, buildSwingRide } from "./swingRide";
+import { buildBrickHouse, buildHammock, buildResistanceBand, buildRubble, buildWindGust, buildYardLoose } from "./backyard";
+import { buildGolfBall, buildMoon } from "./golf";
+import { buildBasketball, buildHoop } from "./basket";
+import { buildArmchair, buildBirds, buildBowlLamp, buildHeadShard, buildPunchCloud, buildShockRing, buildSoccerBall, buildSplinters, buildTeacup } from "./ballSky";
+import { buildStrawBurst, buildToad } from "./toad";
+import { buildGrasshopper } from "./grasshopper";
+import { buildGarageParts, buildJunkStorm } from "./wailStorm";
+import { buildButterfly, buildButterflySwarm } from "./butterfly";
+import { buildBalanceBike, buildBeetle, buildBikeDust } from "./beetleBike";
+import { buildAlien, buildSoundRings, buildTractorBeam, buildUfo } from "./ufo";
+import { buildPupDog } from "./pupDogs";
+import { buildEarSteam, buildFishLine, buildKitten, buildSushi } from "./sushiCat";
+import { buildGasFlash, buildHouseBlast } from "./blast";
+import { buildBirthdayCake, buildFartPuff } from "./party";
+import { buildFish } from "./fish";
+import { buildCarp } from "./carp";
+import { buildRipples, buildSoftServeFx, buildSplash, buildWalkers } from "./icecream";
+import { buildPovHand } from "./povHand";
+import { buildTears } from "./tears";
+import { buildBubbles, buildPopFlash } from "./aqua";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 
-export type Vfx = { object: THREE.Object3D; update: (f: number, camera: THREE.PerspectiveCamera) => void };
+import { buildAuraTag, buildBanana, buildBurst, buildDing, buildGiantZero, buildPigeon, buildPopText, buildRoofOpen, buildScanner, buildSkyZeros, buildSnack, buildSpaghetti, buildTrayFly } from "./school";
+import { buildPocketRock, buildLadle, buildPlane, buildRecipeCard, buildSoupBowl, buildSoupCart, buildSoupPot, buildSponge } from "./soup";
+/** `anchors`: named points an actor, a camera or another effect can attach to (see `attach` in shots) */
+import { buildBlinker, buildScraps, buildOpenPants, buildPuffs, buildSwingSeat, buildTireTracks, buildWoodChips, buildWorldAnchor } from "./carWalk";
+export type Vfx = { object: THREE.Object3D; update: (f: number, camera: THREE.PerspectiveCamera) => void; anchors?: Record<string, THREE.Object3D> };
 export type VfxBuilder = (params: Record<string, any>, seed: number) => Vfx;
 export const vfx = new Registry<VfxBuilder>("vfx");
 
@@ -636,7 +662,7 @@ vfx.add("ceilingBurst", (p, seed) => {
     parts.push({ m, base: new THREE.Vector3(hx, p.hood.y ?? y - 3, hz), v: new THREE.Vector3(0.05, 0.7, 0.1), spin: new THREE.Vector3(0.012, 0.02, 0.03), delay: 2 });
     g.add(m);
   }
-  const sky = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshBasicMaterial({ color: "#8cc4f2", fog: false }));
+  const sky = new THREE.Mesh(new THREE.PlaneGeometry(400, 400), new THREE.MeshBasicMaterial({ color: p.sky ?? "#8cc4f2", fog: false }));
   sky.rotation.x = Math.PI / 2; sky.position.set(cx, y + 30, cz);
   g.add(sky);
   const GRAV = 0.045;
@@ -688,3 +714,267 @@ vfx.add("fireColumn", (p, seed) => {
     },
   };
 });
+
+// ---------------------------------------------------------------- fairground (see swingRide.ts)
+vfx.add("swingRide", (p) => buildSwingRide(p));
+vfx.add("sparks", (p, seed) => buildSparks(p, seed));
+vfx.add("basketball", (p) => buildBasketball(p));
+vfx.add("hoop", (p) => buildHoop(p));
+vfx.add("golfBall", (p) => buildGolfBall(p));
+vfx.add("moon", (p, seed) => buildMoon(p, seed));
+vfx.add("toad", (p) => buildToad(p));
+vfx.add("grasshopper", (p) => buildGrasshopper(p));
+vfx.add("junkStorm", (p, seed) => buildJunkStorm(p, seed));
+vfx.add("garageParts", (p, seed) => buildGarageParts(p, seed));
+vfx.add("butterfly", (p) => buildButterfly(p));
+vfx.add("butterflySwarm", (p, seed) => buildButterflySwarm(p, seed));
+vfx.add("balanceBike", (p) => buildBalanceBike(p));
+vfx.add("beetle", (p) => buildBeetle(p));
+vfx.add("bikeDust", (p) => buildBikeDust(p));
+vfx.add("ufo", (p) => buildUfo(p));
+vfx.add("tractorBeam", (p, seed) => buildTractorBeam(p, seed));
+vfx.add("alien", (p) => buildAlien(p));
+vfx.add("soundRings", (p) => buildSoundRings(p));
+vfx.add("pupDog", (p) => buildPupDog(p));
+vfx.add("kitten", (p) => buildKitten(p));
+vfx.add("fishLine", (p) => buildFishLine(p));
+vfx.add("sushi", (p) => buildSushi(p));
+vfx.add("earSteam", (p, seed) => buildEarSteam(p, seed));
+vfx.add("birthdayCake", (p) => buildBirthdayCake(p));
+vfx.add("fartPuff", (p, seed) => buildFartPuff(p, seed));
+vfx.add("gasFlash", (p) => buildGasFlash(p));
+vfx.add("houseBlast", (p, seed) => buildHouseBlast(p, seed));
+vfx.add("fish", (p) => buildFish(p));
+vfx.add("carp", (p) => buildCarp(p));
+vfx.add("softServe", (p) => buildSoftServeFx(p));
+vfx.add("povHand", (p) => buildPovHand(p));
+vfx.add("splash", (p, seed) => buildSplash(p, seed));
+vfx.add("ripples", (p) => buildRipples(p));
+vfx.add("walkers", (p) => buildWalkers(p));
+vfx.add("tears", (p, seed) => buildTears(p, seed));
+vfx.add("bubbles", (p, seed) => buildBubbles(p, seed));
+vfx.add("popFlash", (p) => buildPopFlash(p));
+vfx.add("strawBurst", (p, seed) => buildStrawBurst(p, seed));
+vfx.add("blinker", (p) => buildBlinker(p));
+vfx.add("scraps", (p, seed) => buildScraps(p, seed));
+vfx.add("worldAnchor", () => buildWorldAnchor());
+vfx.add("openPants", (p) => buildOpenPants(p));
+vfx.add("swingSeat", (p) => buildSwingSeat(p));
+vfx.add("tireTracks", (p) => buildTireTracks(p));
+vfx.add("woodChips", (p, seed) => buildWoodChips(p, seed));
+vfx.add("puffs", (p, seed) => buildPuffs(p, seed));
+
+vfx.add("balloon", (p) => buildBalloon(p));
+vfx.add("airStream", (p, seed) => buildAirStream(p, seed));
+vfx.add("fallingBoxes", (p) => buildFallingBoxes(p));
+
+// funny-remix backyard fails
+vfx.add("brickHouse", (p) => buildBrickHouse(p));
+vfx.add("resistanceBand", (p) => buildResistanceBand(p));
+vfx.add("rubble", (p, seed) => buildRubble(p, seed));
+vfx.add("hammock", (p) => buildHammock(p));
+vfx.add("yardLoose", (p) => buildYardLoose(p));
+vfx.add("windGust", (p, seed) => buildWindGust(p, seed));
+
+// funny-ball-sky
+vfx.add("soccerBall", (p) => buildSoccerBall(p));
+vfx.add("bowlLamp", (p, seed) => buildBowlLamp(p, seed));
+vfx.add("headShard", (p) => buildHeadShard(p));
+vfx.add("armchair", (p) => buildArmchair(p));
+vfx.add("teacup", (p) => buildTeacup(p));
+vfx.add("birds", (p, seed) => buildBirds(p, seed));
+vfx.add("punchCloud", (p, seed) => buildPunchCloud(p, seed));
+vfx.add("shockRing", (p) => buildShockRing(p));
+vfx.add("splinters", (p, seed) => buildSplinters(p, seed));
+
+// funny-remix field fails
+import { buildCrookedStick, buildSandBall, buildSandBits, buildShirtPull, buildStickTree } from "./field";
+vfx.add("crookedStick", (p) => buildCrookedStick(p));
+vfx.add("stickTree", (p) => buildStickTree(p));
+vfx.add("sandBall", (p) => buildSandBall(p));
+vfx.add("sandBits", (p) => buildSandBits(p));
+
+// funny-remix milk bag
+import { buildBigCookie, buildFloatChairs, buildMilkBag, buildMilkBurst, buildMilkFace, buildMilkFlood, buildMilkJet, buildRaftTable, buildToyTrumpet } from "./milk";
+vfx.add("milkBag", (p) => buildMilkBag(p));
+vfx.add("milkBurst", (p, seed) => buildMilkBurst(p, seed));
+vfx.add("milkJet", (p, seed) => buildMilkJet(p, seed));
+vfx.add("milkFlood", (p, seed) => buildMilkFlood(p, seed));
+vfx.add("milkFace", (p, seed) => buildMilkFace(p, seed));
+vfx.add("toyTrumpet", (p) => buildToyTrumpet(p));
+vfx.add("bigCookie", (p) => buildBigCookie(p));
+vfx.add("floatChairs", (p) => buildFloatChairs(p));
+vfx.add("raftTable", (p, seed) => buildRaftTable(p, seed));
+vfx.add("shirtPull", (p) => buildShirtPull(p));
+
+// aura zero
+vfx.add("auraTag", (p, seed) => buildAuraTag(p));
+vfx.add("popText", (p, seed) => buildPopText(p));
+vfx.add("ding", (p, seed) => buildDing(p, seed));
+vfx.add("burst", (p, seed) => buildBurst(p, seed));
+vfx.add("trayFly", (p, seed) => buildTrayFly(p));
+vfx.add("spaghetti", (p, seed) => buildSpaghetti(p, seed));
+vfx.add("pigeon", (p, seed) => buildPigeon(p));
+vfx.add("scanner", (p, seed) => buildScanner(p));
+vfx.add("skyZeros", (p, seed) => buildSkyZeros(p));
+vfx.add("giantZero", (p, seed) => buildGiantZero(p));
+vfx.add("snack", (p, seed) => buildSnack(p));
+vfx.add("banana", (p, seed) => buildBanana(p));
+vfx.add("roofOpen", (p, seed) => buildRoofOpen(p));
+
+// grandma soup
+vfx.add("soupCart", (p, seed) => buildSoupCart(p, seed));
+vfx.add("soupPot", (p, seed) => buildSoupPot(p, seed));
+vfx.add("soupBowl", (p, seed) => buildSoupBowl(p, seed));
+vfx.add("recipeCard", (p) => buildRecipeCard(p));
+vfx.add("pocketRock", (p, seed) => buildPocketRock(p, seed));
+vfx.add("ladle", (p) => buildLadle(p));
+vfx.add("plane", (p) => buildPlane(p));
+vfx.add("sponge", (p, seed) => buildSponge(p, seed));
+
+// cookie trade
+import { buildBigFish, buildBigKey, buildBlackCar, buildChefHat, buildCookie, buildFishingRod, buildFridge, buildGate, buildGiantCake, buildGoldenEgg, buildHen, buildJacket, buildScooter, buildSneaker } from "./cookie";
+vfx.add("cookie", (p, seed) => buildCookie(p, seed));
+vfx.add("sneaker", (p) => buildSneaker(p));
+vfx.add("fishingRod", (p) => buildFishingRod(p));
+vfx.add("chefHat", (p) => buildChefHat(p));
+vfx.add("giantCake", (p, seed) => buildGiantCake(p, seed));
+vfx.add("pinkScooter", (p) => buildScooter(p));
+vfx.add("hen", (p) => buildHen(p));
+vfx.add("goldenEgg", (p, seed) => buildGoldenEgg(p, seed));
+vfx.add("bigKey", (p, seed) => buildBigKey(p, seed));
+vfx.add("goldGate", (p) => buildGate(p));
+vfx.add("fridge", (p) => buildFridge(p));
+vfx.add("blackCar", (p) => buildBlackCar(p));
+vfx.add("jacket", (p) => buildJacket(p));
+vfx.add("bigFish", (p) => buildBigFish(p));
+
+// teste-hydrogen: donkey & carrot
+import { buildCarrot, buildDonkey } from "./donkey";
+vfx.add("donkey", (p) => buildDonkey(p));
+vfx.add("carrot", (p) => buildCarrot(p));
+
+// Studio Empire series
+import { buildSeConfetti, buildSeDebris, buildSeFire, buildSeProp, buildSeRays, buildSeSmoke } from "./empire";
+vfx.add("seRays", (p, seed) => buildSeRays(p, seed));
+vfx.add("seProp", (p) => buildSeProp(p));
+vfx.add("seConfetti", (p, seed) => buildSeConfetti(p, seed));
+vfx.add("seDebris", (p, seed) => buildSeDebris(p, seed));
+vfx.add("seSmoke", (p, seed) => buildSeSmoke(p, seed));
+vfx.add("seFire", (p, seed) => buildSeFire(p, seed));
+
+// teste-neon: upgraded donkey & carrot
+import { buildCarrotNeon, buildDonkeyNeon } from "./donkeyNeon";
+vfx.add("donkeyNeon", (p) => buildDonkeyNeon(p));
+vfx.add("carrotNeon", (p) => buildCarrotNeon(p));
+
+// funny-stuck-ball: outdoor park hoop, slide sandal & thrown court props
+import { buildCourtProp, buildOutdoorHoop, buildSlipper } from "./stuckCourt";
+vfx.add("outdoorHoop", (p) => buildOutdoorHoop(p));
+vfx.add("slipper", (p) => buildSlipper(p));
+vfx.add("courtProp", (p) => buildCourtProp(p));
+
+// secret-closet: closet door, glowing level sign, purple/gold barrier, portal flash & hero props
+import {
+  buildClosetDoor,
+  buildCrookedFrame,
+  buildFloatChair,
+  buildForceBarrier,
+  buildGoldKeychain,
+  buildHotPizza,
+  buildLevelExpand,
+  buildLevelSign,
+  buildMilkshakeCup,
+  buildMopProp,
+  buildNapkinProp,
+  buildPhotoPhone,
+  buildPortalFlash,
+  buildSchoolBooks,
+  buildSchoolChair,
+  buildSodaSpill,
+} from "./secretCloset";
+vfx.add("closetDoor", (p) => buildClosetDoor(p));
+vfx.add("levelSign", (p) => buildLevelSign(p));
+vfx.add("forceBarrier", (p, seed) => buildForceBarrier(p, seed));
+vfx.add("portalFlash", (p, seed) => buildPortalFlash(p, seed));
+vfx.add("levelExpand", (p, seed) => buildLevelExpand(p, seed));
+vfx.add("schoolChair", (p) => buildSchoolChair(p));
+vfx.add("mopProp", (p) => buildMopProp(p));
+vfx.add("crookedFrame", (p) => buildCrookedFrame(p));
+vfx.add("sodaSpill", (p, seed) => buildSodaSpill(p, seed));
+vfx.add("napkinProp", (p) => buildNapkinProp(p));
+vfx.add("milkshakeCup", (p) => buildMilkshakeCup(p));
+vfx.add("schoolBooks", (p) => buildSchoolBooks(p));
+vfx.add("goldKeychain", (p) => buildGoldKeychain(p));
+vfx.add("hotPizza", (p, seed) => buildHotPizza(p, seed));
+vfx.add("floatChair", (p) => buildFloatChair(p));
+vfx.add("photoPhone", (p) => buildPhotoPhone(p));
+
+// funny-choco-pool: foil choco bag, ceramic milk pitcher, macro bag closeup, pink donut floatie, pool milk/balls/splashes
+import {
+  buildChocoBag,
+  buildChocoBagCloseup,
+  buildChocoBallSingle,
+  buildChocoPoolFill,
+  buildDonutFloat,
+  buildMilkPitcher,
+} from "./chocoPool";
+vfx.add("chocoBag", (p) => buildChocoBag(p));
+vfx.add("milkPitcher", (p) => buildMilkPitcher(p));
+vfx.add("chocoBagCloseup", (p) => buildChocoBagCloseup(p));
+vfx.add("donutFloat", (p) => buildDonutFloat(p));
+vfx.add("chocoPoolFill", (p, seed) => buildChocoPoolFill(p, seed));
+vfx.add("chocoBallSingle", (p) => buildChocoBallSingle(p));
+
+// dog-overtook-car: Empire Cinema G-Wagon SUV, spinning spare-tire dog cage & billowing tire dust/turbo sparks
+import { buildEmpireSuv, buildRoadDust, buildTireDogCage } from "./dogCar";
+vfx.add("empireSuv", (p) => buildEmpireSuv(p));
+vfx.add("tireDogCage", (p) => buildTireDogCage(p));
+vfx.add("roadDust", (p, seed) => buildRoadDust(p, seed));
+
+
+// funny-parkour-wall: folded takeout bag, animated 20th-floor sliding window, sneaker dust puffs & comic whistle waves
+import { makeSlidingWindow, makeTakeoutBag, makeWallDust, makeWhistleWaves } from "./parkourProps";
+vfx.add("takeoutBag", (p) => makeTakeoutBag(p));
+vfx.add("slidingWindow", (p) => makeSlidingWindow(p));
+vfx.add("wallDust", (p, seed) => makeWallDust(p, seed));
+vfx.add("whistleWaves", (p) => makeWhistleWaves(p));
+
+// funny-mouse-fan: Pixar SDF cartoon mouse (+ Swiss cheese), 5-blade animated ceiling fan (+ blade anchor), and PBR microfiber mop
+import { buildCartoonMouse, buildCeilingFan, buildCinemaMop } from "./mouseFan";
+vfx.add("cartoonMouse", (p) => buildCartoonMouse(p));
+vfx.add("ceilingFan", (p) => buildCeilingFan(p));
+vfx.add("cinemaMop", (p) => buildCinemaMop(p));
+
+// funny-my-precious: Halloween pumpkin keychain, 4-tier rotating keychain display rack & golden angelic light rays
+import { buildAngelicRays, buildKeychainRack, buildPumpkinKeychain } from "./keychainProps";
+vfx.add("pumpkinKeychain", (p) => buildPumpkinKeychain(p));
+vfx.add("keychainRack", (p) => buildKeychainRack(p));
+vfx.add("angelicRays", (p) => buildAngelicRays(p));
+
+// funny-paint-hole: Roblox spawn pad with forcefield shimmer, chalky pit dust bursts, volumetric pit sun shaft & spilled paint bucket prop
+import { buildPaintBucketProp, buildPitDust, buildSpawnPad, buildSunShaft } from "./paintHole";
+vfx.add("spawnPad", (p) => buildSpawnPad(p));
+vfx.add("pitDust", (p, seed) => buildPitDust(p, seed));
+vfx.add("sunShaft", (p, seed) => buildSunShaft(p, seed));
+vfx.add("paintBucketProp", (p) => buildPaintBucketProp(p));
+
+// funny-grandpa-ramp: realistic sunlit fjord water, foaming cinema splash, metallic gold trophy & star sparkles
+import { buildCinemaSplash, buildFjordWater, buildGoldenTrophy, buildGoldSparkles } from "./fjordProps";
+vfx.add("fjordWater", (p) => buildFjordWater(p));
+vfx.add("cinemaSplash", (p, seed) => buildCinemaSplash(p, seed));
+vfx.add("goldenTrophy", (p) => buildGoldenTrophy(p));
+vfx.add("goldSparkles", (p, seed) => buildGoldSparkles(p, seed));
+
+// funny-egg-catch: sculpted rolling/cracking egg + yolk splat, 12-egg carton toss/scatter, island smash burst & dive speed streaks
+import { buildDiveStreaks, buildEggCarton, buildHeroEgg, buildIslandSmash } from "./eggCatch";
+vfx.add("heroEgg", (p, seed) => buildHeroEgg(p, seed));
+vfx.add("eggCarton", (p, seed) => buildEggCarton(p, seed));
+vfx.add("islandSmash", (p, seed) => buildIslandSmash(p, seed));
+vfx.add("diveStreaks", (p, seed) => buildDiveStreaks(p, seed));
+
+// funny-skeleton-backflip: airport X-ray skeleton kiosk, articulated 3D cartoon skeleton & Empire rolling suitcase
+import { buildCartoonSkeleton, buildRollingSuitcase, buildSkeletonKiosk } from "./airport";
+vfx.add("skeletonKiosk", (p) => buildSkeletonKiosk(p));
+vfx.add("cartoonSkeleton", (p) => buildCartoonSkeleton(p));
+vfx.add("rollingSuitcase", (p) => buildRollingSuitcase(p));

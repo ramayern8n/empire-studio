@@ -1,4 +1,30 @@
 {
-  "object": ["squeezeBottle", "soySauceBottle", "saltShaker", "bib"],
-  "scenery": ["ceilingHood"]
+  "object": [
+    "squeezeBottle",
+    "soySauceBottle",
+    "saltShaker",
+    "bib",
+    "mossTube",
+    "fishBib",
+    "kitten",
+    "fishLine",
+    "sushi",
+    "earSteam",
+    "headband",
+    "wristbands",
+    "deliveryPack",
+    "whistle",
+    "takeoutBag",
+    "hairBow",
+    "cinemaMop",
+    "ceilingFan"
+  ],
+  "scenery": [
+    "ceilingHood",
+    "aquariumHall",
+    "kelpMural",
+    "sushiDesk"
+  ],
+  "characterVariant": ["miniBrian"],
+  "animal": ["caramelPup", "cartoonMouse"]
 }

@@ -1,6 +1,6 @@
 ---
 name: empire-studios-story-video
-description: Empire Studios' production pipeline for narrated, captioned story shorts starring Brian and the studio's own blocky Roblox-style characters in a lit 3D world, rendered entirely in code (Three.js + Remotion, no AI image or video generators). Runs in approved stages - titles, script, voice-over, character sheets, beat table and storyboard, render, then a quality review scored against the target video, with lessons carried into the next video. Also creates new Empire Studios characters from a reference image. Use this whenever the user wants title ideas, a script, character sheets, a storyboard or a finished MP4 for a blocky-avatar or Roblox-style story video, a new character for the Empire Studios cast, says "make a video", "next video", "new titles" in this studio, uploads a voice-over for one, or asks for a quality check or score of a rendered video, even if they don't name the style.
+description: Empire Studios' production pipeline for narrated, captioned story shorts and long videos starring Brian and the studio's canonical blocky Roblox-style characters inside PHOTOREALISTIC Blender 5.2 (Cycles OptiX / EEVEE Raytracing) worlds with Poly Haven 2K HDRIs, 2K PBR textures, and real 3D photogrammetric trees/foliage (Empire Cinema 2.0 — reference: 032 - Never Laugh At The Baby Cow; no AI video generators, NEVER flat Three.js blocks). Runs in approved stages - titles, script, voice-over, character sheets, beat table and Blender Look Board, render, then quality review. Also creates new Empire Studios characters from a reference image. Use this whenever the user wants title ideas, a script, character sheets, a storyboard or a finished MP4 for a blocky-avatar or Roblox-style story video, a new character for the Empire Studios cast, says "make a video", "next video", "new titles" in this studio, uploads a voice-over for one, or asks for a quality check or score of a rendered video, even if they don't name the style.
 ---
 
 # Empire Studios story video — production pipeline
@@ -46,7 +46,17 @@ Learned while making the first full video (December 2026).
 - **Log each stage in `docs/cost_log.md`:** wall time, rounds, and the 5-hour and weekly plan percent before and after (`get_usage`). Their weekly plan is the real limit.
 - Their GPU is a 1 GB card: render with `render_parts.py --concurrency 1` when a shot has fire or many particles (Chrome runs out of memory at 2).
 
-At the start of every session in the studio, read `lab/lessons.md`. It overrides the defaults in this skill where they differ.
+At the start of every session in the studio, read `lab/lessons.md` and `docs/empire-cinema-graphics.md` (`references/cinema-graphics.md`). They override the defaults in this skill where they differ.
+
+## Empire Cinema 2.0 Graphics Standard — BLENDER 5.2 PHOTOREALISTIC WORLDS (MANDATORY on EVERY new story, Historinha, and Long Video!)
+Visual quality is Empire Studios' #1 competitive edge — **exact visual benchmark: `Videos finais/Shorts/032 - Never Laugh At The Baby Cow.mp4`**:
+- **Engine:** ALWAYS build and render new videos in **`empire-studio-blender/` (Blender 5.2 + RTX 4060)**: `CYCLES` OptiX (`24–48 spp` + `OPENIMAGEDENOISE`) for Shorts/hero shots, `BLENDER_EEVEE` Raytracing (`taa_render_samples >= 32`) for longer Historinhas and Long Videos, ALWAYS `AgX - Punchy` + real optical Depth of Field (`f/2.8–f/5.6`). **NEVER** start a new video in the legacy Three.js/Remotion renderer unless explicitly requested by the user!
+- **Canonical Roblox Cast ONLY (`empire-studio-blender/scripts/canonical_cast.py`):** ALWAYS import Brian & cast via `cc.load_canonical_character(...)` from `empire-studio-blender/cast/glb/*.glb` (exported from `empire-studio/data/cast.json` via `npx tsx scripts/export_cast_glb.ts`), preserving blocky hands, canonical outfits, backwards `ES` cap, and 26 official expressions (`cast/faces_canonical/`).
+- **Photorealistic Worlds, Textures, Trees & Vegetation (NEVER flat blocks or fake cartoon trees!):**
+  - **Real 2K Sky HDRIs (CC0 Poly Haven)** in `empire-studio-blender/assets/hdris/`.
+  - **Real 2K PBR Textures (CC0 Poly Haven — Diffuse + Normal + Roughness + AO + Displacement)** in `empire-studio-blender/assets/textures/` for every major surface (pavement, brick, stone, wood, asphalt, plaster, grass). Download missing CC0 assets via `empire-studio-blender/scripts/download_polyhaven.py`.
+  - **Real 3D Photogrammetric Trees, Bushes & Grass (CC0 Poly Haven):** ALWAYS use real foliage models (`jacaranda_tree`, `tree_small_02`, `shrub_01`, `grass_medium_01/02`, `fern_02`, `potted_plant_01`) with 3 depth layers (foreground, detailed midground, distant realistic treeline/skyline with optical bokeh) and real laced sun shadows.
+- **Full guide (MANDATORY):** ALWAYS read **`ESTADO-ATUAL-PROJETOS.md`** (in the studio workspace root — live inventory of all completed & active videos, `player2_ep1/` scripts, `.blend` sets, 9 core cast + 11 extras + 19 viral cameos `cast/viral/`, 99 Nights creatures & pets, 13+ Sculta props, approved voices, and latest **v4 scripts**) AND `empire-studio/docs/empire-cinema-master-playbook.md` (the definitive cross-AI Cinema 2.5 playbook covering **tool decision matrix [Sculta vs Blender vs Poly Haven]**, **70–80% weekly quota optimization**, **live hair physics `cc.enable_hair_motion()`**, **Blender 5.2 Compositor `ed.setup_cinema_compositor()` [Fog Glow Bloom + Chromatic Glitch + Motion Blur]**, **3-stage expression-locked lip-sync `_talkE/_talkA/_blink`**, **emissive eye masks `_emit.png` + eye flames**, **extreme camera angles & impact frames**, **minimalist `[ ]` HUDs & 3D code cylinders**, **11 reusable canonical extras `cast/extras/*.glb`**, **RTX 4060 `OPTIX` denoiser vs EEVEE Raytracing**, and **stereo inside-the-head thought audio**), plus `empire-studio/docs/empire-cinema-v2-blender.md` and `C:\Users\Administrador\.agents\blender-hub\SHARED_WORKFLOW.md`. Keep Three.js/Remotion only for exporting `.glb` cast files or overlaying captions/HUD after Blender rendering.
 
 ## The pipeline
 Nine stages. **Stop at every gate marked ✋ and wait for the user's approval.** Do not run ahead: each later stage depends on what was approved. If the user changes something after a gate, redo the stages after it.
@@ -75,7 +85,9 @@ Ask the user to record the approved script and give you the file. Save it as `pr
 .venv/Scripts/python scripts/align.py projects/<name>/audio/narration.wav projects/<name>/script.txt projects/<name>/words.json
 .venv/Scripts/python scripts/voice_check.py projects/<name>/audio/narration.wav projects/<name>/words.json
 ```
-Report the result in plain words: pace against the 188 words per minute target, pauses, any words the aligner could not hear, clipping or noise. The user decides whether to re-record. Never substitute a synthetic voice unless the user asks for a test.
+Report the result in plain words: pace against the 188 words per minute target, pauses, any words the aligner could not hear, clipping or noise. The user decides whether to re-record.
+
+**Or Brian's fixed voice (ElevenLabs).** The user allows it. Offer it with the credit estimate (about 0.5 to 1 credit per character, so a 400-word script is roughly 1,100 to 2,200 credits) and use it only after a yes, following the studio's `docs/audio-elevenlabs.md`: voice from `data/voices.json` with `approved` true, one take. Never use any other synthetic voice in place of the user's recording.
 
 - **Pauses too long** (median well over 0.36 s) is the usual fault of generated voices. Offer to shorten them: keep the original, run `scripts/tighten_pauses.py <in.wav> words.json <out.wav>` (it removes only silence), run `align.py` and `voice_check.py` again, and send the new file for the user to hear before approval.
 - **If the user asks for a voice description** to design a similar voice in a text-to-speech service, read `references/voice.md`. Do not generate the voice yourself unless asked; it costs the user credits.
@@ -118,7 +130,7 @@ For a story of more than about 30 shots, write the shots with a small generator 
 This gives the beat table (`projects/<name>/beats.md`), a storyboard sheet with one frame per shot, and colour and detail scores for it. Compare the sheet with the target as described in `references/qa-and-learning.md` (section 2). Fix `story.json` and repeat until you would approve it yourself. Then show the user the storyboard sheet, the beat table and the scores, and say what you changed after comparing.
 
 ### 6. Project file ✋
-**Sound effects first.** The hit and whoosh alone are too few. Read `sfx/usage.md`: it lists every sound in the studio's library and where the user wants each one used. Two kinds work together:
+**Sound effects first.** A sound the library lacks may also be generated with ElevenLabs (`docs/audio-elevenlabs.md`: estimate, ask, one take, keep it in `sfx/`). The hit and whoosh alone are too few. Read `sfx/usage.md`: it lists every sound in the studio's library and where the user wants each one used. Two kinds work together:
 - **the user's pack** (pops, clicks, whooshes, risers, a transition, a shutter, ticking, loading, money): the punctuation of the edit. Use them through the whole video, following the user's own instructions in that file;
 - **story-world sounds** (rain, fire, thunder, crowds and whatever this story shows): if the library lacks one, list it in `projects/<name>/sfx_wanted.json` (start from `sfx/wanted_world.json`) and, **after the user agrees to the download**, fetch public-domain recordings:
 ```
@@ -154,6 +166,8 @@ Confirm a hit by rendering that frame alone (`npx remotion still ... --frame=N`)
 ### 8. Quality review
 Follow `references/qa-and-learning.md` (section 3): timing check, measured score against the target profile, then a visual review with fresh eyes (a sub-agent if you can start one), then `qa_score.py log`. Report to the user: the final score, the previous videos' scores, the weakest categories with their numbers, and the frames you looked at. If the log prints **GOAL REACHED** (85 or more), say so first: the user asked to be reminded so the self-improving loop can be switched off.
 
+**Final video.** When the user accepts the video, run `python scripts/save_final.py out/<name>.mp4 "<Name>" --social textos.json` (see workspace `CLAUDE.md` for `textos.json` rules): it automatically classifies into `Shorts` (vertical <= 60 s), `Historinhas` (vertical > 60 s), or `Videos longos` (horizontal), prefixes that folder's next sequential number starting at `001` (`001 - <Name>.mp4`, `002 - ...`), copies to `Videos finais` and Google Drive, and updates `titulos para postar.txt` grouped by folder in numerical order. Updating an existing video with the same `<Name>` keeps its original number.
+
 ### 9. Learn
 While `lab/config.json` has `"self_improve": true`: write `lab/reports/<name>.md`, update `lab/lessons.md`, and build wrong defaults into the studio's engine as described in `references/qa-and-learning.md`. Tell the user what will be done differently next time.
 
@@ -173,7 +187,7 @@ While `lab/config.json` has `"self_improve": true`: write `lab/reports/<name>.md
 ## What this skill cannot do
 - 10 sets and 8 lighting looks exist (`references/catalogue.md`); a story has to be staged in those, dressed with props and effects, or the engine extended (`references/extending.md`).
 - Three looks are calibrated against the target; the others may need per-shot `lookOverrides`.
-- The narration is recorded by the user. Sound effects are the synthesised hit and whoosh plus the recordings in `sfx/`; the music is a plain synthesised pad unless the user gives a file.
+- The narration is recorded by the user, or spoken by Brian's fixed ElevenLabs voice when the user agrees. Sound effects are the synthesised hit and whoosh plus the recordings in `sfx/`; the music is a plain synthesised pad unless the user gives a file.
 - The score measures style statistics plus a visual review. It is evidence, not proof of likeness.
 
 ## Reference files

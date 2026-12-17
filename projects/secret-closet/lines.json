@@ -1,0 +1,344 @@
+[
+ {
+  "n": 1,
+  "who": "kyle",
+  "text": "HOW is there a MANSION in a broom closet?!",
+  "seconds": 2.96,
+  "file": "01_kyle.wav",
+  "edge": 0.003,
+  "rms": 0.106
+ },
+ {
+  "n": 2,
+  "who": "brian",
+  "text": "Yesterday, this closet barely fit one mop.",
+  "seconds": 2.89,
+  "file": "02_brian.wav",
+  "edge": 0.001,
+  "rms": 0.043
+ },
+ {
+  "n": 3,
+  "who": "brian",
+  "text": "Then Kyle locked me inside... and every time he bullied me, it leveled up.",
+  "seconds": 4.76,
+  "file": "03_brian.wav",
+  "edge": 0.003,
+  "rms": 0.033
+ },
+ {
+  "n": 4,
+  "who": "kyle",
+  "text": "Enjoy your new office, Brian!",
+  "seconds": 2.5,
+  "file": "04_kyle.wav",
+  "edge": 0.001,
+  "rms": 0.059
+ },
+ {
+  "n": 5,
+  "who": "brian",
+  "text": "Everyone yells when Kyle traps them. I just... started cleaning.",
+  "seconds": 4.04,
+  "file": "05_brian.wav",
+  "edge": 0.001,
+  "rms": 0.032
+ },
+ {
+  "n": 6,
+  "who": "brian",
+  "text": "Honestly, this mop just needed a friend.",
+  "seconds": 2.32,
+  "file": "06_brian.wav",
+  "edge": 0.001,
+  "rms": 0.024
+ },
+ {
+  "n": 7,
+  "who": "josh",
+  "text": "Dude. Did your broom closet just... grow a sofa?",
+  "seconds": 3.69,
+  "file": "07_josh.wav",
+  "edge": 0.002,
+  "rms": 0.062
+ },
+ {
+  "n": 8,
+  "who": "brian",
+  "text": "I think... staying calm when Kyle's mean levels it up.",
+  "seconds": 3.46,
+  "file": "08_brian.wav",
+  "edge": 0.0,
+  "rms": 0.026
+ },
+ {
+  "n": 9,
+  "who": "josh",
+  "text": "Wait. Go make him mad RIGHT NOW!",
+  "seconds": 2.27,
+  "file": "09_josh.wav",
+  "edge": 0.012,
+  "rms": 0.113
+ },
+ {
+  "n": 10,
+  "who": "kyle",
+  "text": "Oops! Watch where you're standing, mop boy.",
+  "seconds": 2.5,
+  "file": "10_kyle.wav",
+  "edge": 0.0,
+  "rms": 0.04
+ },
+ {
+  "n": 11,
+  "who": "brian",
+  "text": "No worries! Hey, you got some on your sleeve too.",
+  "seconds": 2.92,
+  "file": "11_brian.wav",
+  "edge": 0.001,
+  "rms": 0.058
+ },
+ {
+  "n": 12,
+  "who": "josh",
+  "text": "Best milkshake in the building.",
+  "seconds": 1.68,
+  "file": "12_josh.wav",
+  "edge": 0.003,
+  "rms": 0.102
+ },
+ {
+  "n": 13,
+  "who": "kyle",
+  "text": "Wait a second. Where did you get that?!",
+  "seconds": 2.35,
+  "file": "13_kyle.wav",
+  "edge": 0.001,
+  "rms": 0.041
+ },
+ {
+  "n": 14,
+  "who": "brian",
+  "text": "Broom closet. Want a sip?",
+  "seconds": 1.67,
+  "file": "14_brian.wav",
+  "edge": 0.001,
+  "rms": 0.034
+ },
+ {
+  "n": 15,
+  "who": "kyle",
+  "text": "Oh... I'm getting inside that closet.",
+  "seconds": 2.38,
+  "file": "15_kyle.wav",
+  "edge": 0.005,
+  "rms": 0.008
+ },
+ {
+  "n": 16,
+  "who": "brian",
+  "text": "Kyle figured out the rule. Sort of.",
+  "seconds": 2.31,
+  "file": "16_brian.wav",
+  "edge": 0.001,
+  "rms": 0.043
+ },
+ {
+  "n": 17,
+  "who": "kyle",
+  "text": "Your jacket's ugly! Your shoes are tiny!",
+  "seconds": 3.14,
+  "file": "17_kyle.wav",
+  "edge": 0.041,
+  "rms": 0.06
+ },
+ {
+  "n": 18,
+  "who": "brian",
+  "text": "Thanks for the workout, Kyle!",
+  "seconds": 1.21,
+  "file": "18_brian.wav",
+  "edge": 0.003,
+  "rms": 0.103
+ },
+ {
+  "n": 19,
+  "who": "kyle",
+  "text": "WHY aren't you mad?!",
+  "seconds": 1.62,
+  "file": "19_kyle.wav",
+  "edge": 0.032,
+  "rms": 0.083
+ },
+ {
+  "n": 20,
+  "who": "brian",
+  "text": "Hey, you dropped your keychain, man.",
+  "seconds": 1.67,
+  "file": "20_brian.wav",
+  "edge": 0.001,
+  "rms": 0.046
+ },
+ {
+  "n": 21,
+  "who": "brian",
+  "text": "Real kindness? Jackpot.",
+  "seconds": 2.06,
+  "file": "21_brian.wav",
+  "edge": 0.001,
+  "rms": 0.03
+ },
+ {
+  "n": 22,
+  "who": "kyle",
+  "text": "LET ME IN! I BUILT THIS! I bullied you for ten minutes!",
+  "seconds": 4.14,
+  "file": "22_kyle.wav",
+  "edge": 0.016,
+  "rms": 0.081
+ },
+ {
+  "n": 23,
+  "who": "brian",
+  "text": "Read the sign, Kyle.",
+  "seconds": 1.36,
+  "file": "23_brian.wav",
+  "edge": 0.003,
+  "rms": 0.05
+ },
+ {
+  "n": 24,
+  "who": "kyle",
+  "text": "Fine! Uh... nice purple hat! Very... purple!",
+  "seconds": 4.06,
+  "file": "24_kyle.wav",
+  "edge": 0.003,
+  "rms": 0.051
+ },
+ {
+  "n": 25,
+  "who": "josh",
+  "text": "Yeah, the door didn't buy that.",
+  "seconds": 1.88,
+  "file": "25_josh.wav",
+  "edge": 0.002,
+  "rms": 0.072
+ },
+ {
+  "n": 26,
+  "who": "brian",
+  "text": "Kyle... you already live in a real mansion. Why do you want my closet?",
+  "seconds": 4.42,
+  "file": "26_brian.wav",
+  "edge": 0.0,
+  "rms": 0.029
+ },
+ {
+  "n": 27,
+  "who": "kyle",
+  "text": "Because nobody knocks on my door.",
+  "seconds": 1.73,
+  "file": "27_kyle.wav",
+  "edge": 0.002,
+  "rms": 0.011
+ },
+ {
+  "n": 28,
+  "who": "kyle",
+  "text": "Here... everyone wants to hang out.",
+  "seconds": 1.88,
+  "file": "28_kyle.wav",
+  "edge": 0.008,
+  "rms": 0.015
+ },
+ {
+  "n": 29,
+  "who": "brian",
+  "text": "Well... you're invited. Come on in.",
+  "seconds": 2.31,
+  "file": "29_brian.wav",
+  "edge": 0.001,
+  "rms": 0.049
+ },
+ {
+  "n": 30,
+  "who": "kyle",
+  "text": "Whoa... hey, sorry about your books.",
+  "seconds": 2.71,
+  "file": "30_kyle.wav",
+  "edge": 0.008,
+  "rms": 0.023
+ },
+ {
+  "n": 31,
+  "who": "josh",
+  "text": "Okay, apologize AGAIN! I want ice cream!",
+  "seconds": 3.15,
+  "file": "31_josh.wav",
+  "edge": 0.002,
+  "rms": 0.085
+ },
+ {
+  "n": 32,
+  "who": "brian",
+  "text": "Look, Nana! Level nine hundred ninety-nine!",
+  "seconds": 2.61,
+  "file": "32_brian.wav",
+  "edge": 0.001,
+  "rms": 0.074
+ },
+ {
+  "n": 33,
+  "who": "nana",
+  "text": "Aww, how cute! Just like my little closet.",
+  "seconds": 4.37,
+  "file": "33_nana.wav",
+  "edge": 0.001,
+  "rms": 0.059
+ },
+ {
+  "n": 34,
+  "who": "brian",
+  "text": "Wait. YOUR closet?",
+  "seconds": 1.63,
+  "file": "34_brian.wav",
+  "edge": 0.001,
+  "rms": 0.04
+ },
+ {
+  "n": 35,
+  "who": "brian",
+  "text": "Nana... WHO bullied YOU?!",
+  "seconds": 2.62,
+  "file": "35_brian.wav",
+  "edge": 0.006,
+  "rms": 0.099
+ },
+ {
+  "n": 36,
+  "who": "nana",
+  "text": "Oh, sweetie. I drove a school bus for forty years.",
+  "seconds": 4.52,
+  "file": "36_nana.wav",
+  "edge": 0.001,
+  "rms": 0.051
+ },
+ {
+  "n": 37,
+  "who": "kyle",
+  "text": "Come on! I said sorry!",
+  "seconds": 2.79,
+  "file": "37_kyle.wav",
+  "edge": 0.003,
+  "rms": 0.049
+ },
+ {
+  "n": 38,
+  "who": "nana",
+  "text": "You were on my bus in third grade, Kyle. Grab a broom.",
+  "seconds": 3.26,
+  "file": "38_nana.wav",
+  "edge": 0.0,
+  "rms": 0.082
+ }
+]

@@ -1,0 +1,24 @@
+{
+  "fps": 30,
+  "total_frames": 366,
+  "total_s": 12.2,
+  "shot_starts": {
+    "s1_ew_keychain": 0,
+    "s2_heavenly_rack": 54,
+    "s3_were_leaving": 117,
+    "s4_suv_roof_reveal": 198,
+    "s5_my_precious": 285
+  },
+  "marks": {
+    "ew_start": 18,
+    "choir_aaah": 57,
+    "hug_jingle": 91,
+    "nana_leaving": 121,
+    "brian_nooo": 151,
+    "rack_lift_jingle": 155,
+    "hallelujah_drop": 198,
+    "roof_jingle_1": 244,
+    "roof_jingle_2": 285,
+    "my_precious_line": 295
+  }
+}

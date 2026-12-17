@@ -1,0 +1,68 @@
+{
+  "fps": 30,
+  "total_frames": 444,
+  "duration_sec": 14.8,
+  "shots": {
+    "s1_point": {
+      "frame": 0,
+      "sec": 0.0,
+      "frames": 66
+    },
+    "s2_approach": {
+      "frame": 66,
+      "sec": 2.2,
+      "frames": 66
+    },
+    "s3_bray1": {
+      "frame": 132,
+      "sec": 4.4,
+      "frames": 60
+    },
+    "s4_flee": {
+      "frame": 192,
+      "sec": 6.4,
+      "frames": 60
+    },
+    "s5a_charge": {
+      "frame": 252,
+      "sec": 8.4,
+      "frames": 30
+    },
+    "s5b_sonic": {
+      "frame": 282,
+      "sec": 9.4,
+      "frames": 42
+    },
+    "s6_hayland": {
+      "frame": 324,
+      "sec": 10.8,
+      "frames": 54
+    },
+    "s7a_close": {
+      "frame": 378,
+      "sec": 12.6,
+      "frames": 24
+    },
+    "s7b_chomp": {
+      "frame": 402,
+      "sec": 13.4,
+      "frames": 42
+    }
+  },
+  "cues": {
+    "point_pop": 0.4,
+    "giggle": 0.6667,
+    "walk_start": 2.2667,
+    "donkey_lean": 3.0667,
+    "inhale1": 4.5,
+    "bray1": 5.1333,
+    "brian_startle": 5.1667,
+    "flee_start": 6.6,
+    "charge_start": 8.4333,
+    "mega_blast": 9.4,
+    "hay_land": 11.2667,
+    "trot_start": 11.0,
+    "chomp": 13.4,
+    "happy_mini_bray": 13.8667
+  }
+}

@@ -7,6 +7,45 @@ Remove a lesson that turned out to be wrong, and say so in the report.
 
 ## Open
 
+From "Empire Cinema 2.5 + Sculta Hybrid & BlackBunny Benchmark" (2026-12-16 — MANDATORY FOR GEMINI, CLAUDE & GPT):
+- **Read `docs/empire-cinema-master-playbook.md` first:** holds the full tool matrix (Sculta vs Blender vs Poly Haven), hair physics, Blender 5.2 compositor, camera/impact frames, cinema HUDs/title cards, RTX 4060 benchmarks, and 70–80% quota-saving rules.
+- **Sculta FIRST for props, machines, furniture, vehicles & bosses (`assets/props/sculta/*.{sculta,glb}`):** compiles watertight in ~200 ms with 5× fewer tokens than raw `bpy` mesh scripts; import in 1 line via `sculta_props.load_prop(...)` (never boost glTF `Emission Strength` unless `em_str > 0.05` or explicit emissive material name!).
+- **Live hair + Blender 5.2 Compositor + GPU OPTIX denoiser are 1-line built-ins:** `cc.enable_hair_motion(char)` animates root-pinned hair tips; `ed.setup_cinema_compositor()` adds zero-cost `Fog Glow` bloom + `Lens Distortion` chromatic spikes; hardware `denoiser="OPTIX"` cuts 1080p RTX 4060 frame time from ~12.5 s down to ~4.5 s (and use `BLENDER_EEVEE` Raytracing ~0.6–1.5 s/frame for 8–10 min long videos!).
+- **Expression-locked 3-stage lip-sync + emissive eye masks:** NEVER swap `cocky` ↔ `neutralTalk` (flickers brows/eyes!) and NEVER place 3D eye spheres (clipping!). Use `_talkE`/`_talkA`/`_blink` and `_emit.png` masks (`cc.set_canonical_face(char, expr, emit_strength=11..14)`), and attach held props directly via `cc.get_hand_world_pos(char, side)`.
+- **Token/quota discipline:** inspect **ONE stitched contact sheet** instead of reading 6–12 individual PNGs, always support `--only`/`--frames` surgical re-renders, and keep 3D holographic code cylinders wider than camera orbit (`r >= cam_rad + 1.0 m`).
+
+From "Empire Cinema Graphics Upgrade" (2026-12-14 — MANDATORY STANDARD FOR ALL FUTURE VIDEOS):
+- **Use `CINEMA_*` looks (`CINEMA_DAY`, `CINEMA_LIVING`, `CINEMA_INDOOR`, `CINEMA_SUNSET`, `CINEMA_NIGHT`) on every new video** (Shorts, Historinhas, and Long Videos): they activate procedural PMREM HDRI (`src/engine/looks/env.ts`), Blender `AgX` tone mapping, 3-point cinema lighting, tight GTAO, and `cinemaAvatar: true` (velvety skin + twill fabric PBR preserving canonical character colors). Full guide: `docs/empire-cinema-graphics.md`.
+- **Every new set must use paired PBR maps (`src/engine/tex/pbr.ts`) and sculpted foliage/architecture (`src/engine/sets/cinemaProps.ts`):** no faceted icosahedron trees, no neon-lime grass, no flat untextured walls/floors, always deep window reveals + trims + 3 depth layers + angled sunlight shadows.
+- **Avoid washed-out `AgX` renders:** keep `env.intensity` 0.30-0.46, `hemi` 0.28-0.44, `bloom.threshold >= 1.12`, and NEVER use pure white `sheenColor` on dark cloth (match sheen tint to the fabric's own hue).
+- **Zero Z-fighting (never coplanar overlapping faces):** never place two planes, cylinder caps, or border pieces on the same x/y/z (e.g. closed pot top cap + soil disc at the same y, overlapping pool coping corners, rug flush on floor). Keep >= 0.03-0.05 studs clearance, use openEnded=true on hollow pots/cups with recessed contents, butt border corners cleanly without overlap, and inspect review sheets for striped/radial texture flicker.
+
+
+From "aura-zero" (2026-12-13):
+- **No music bed under the whole video** (user preferred the version without music). Music only in action or horror
+  moments (2 to 4 per story), well under the voice (about 12 dB); effects and ambience carry the rest. No tune
+  synthesised on the PC: use a real track.
+
+From "funny-field-fails" (2026-12-12):
+- **Show what holds him, in a cutscene** (field-fails v1 -> v2): "he plants the stick, cut, the stick is behind him" read as nothing. A side-view close shot of the catch (twig hooks the jersey, it stretches, yanks him back) before the escalation fixed it. A front view hides the contact: film it from the side.
+
+- **Brian is always in his own purple with the ES symbol**, never the real person's clothes (user on a striped shirt: "not his own outfit"). A sports version: torso kind `jersey`.
+- **A growing or covering thing swallows the hero:** check on the board that he is in front of it at every frame (tree crown, sand ball, bench on top); cut to him on top rather than let the crown pass through him.
+
+From "funny-butterfly-girl" (2026-12-12):
+- **Thin instanced wings render black with ambient occlusion:** shots with a swarm use a look without `post.ao` (`CURTAIN_ROOM_SWARM`, `FLIGHT_DAY`).
+- **Brian keeps his own cap and hair** (user: the clip's beanie and scarf "have nothing to do"); do not dress him as the person in the clip unless asked.
+
+From "funny-icecream-river" (2026-12-12):
+- **Slow enough to read** (user on a 17 s cut: "too fast"): the protagonist never leaves the frame at the key action (turn him to watch it), a mood change needs steps (sad, lip trembling, tears, bawl, decision: about 4 s), each beat about 2 s.
+- **Voice and effects from ElevenLabs beat synthesised vowels** (scream, crying, "huh?", splash, lick): cut and place them by frame with `el()` in the project's `mix_audio.py`.
+- **A hand near the lens must be one smooth mesh, not rounded boxes** (the user called the box hand ugly): use `src/engine/vfx/povHand.ts`.
+- **A reaction with the creature in frame:** a same-moment cut-in with a longer lens (`startAt`, fov 28) grows the face without losing the creature below; a plain push-in lost its eyes.
+
+From "funny-toad-flip" (2026-12-12):
+- **A hero animal must be one smooth body, not stacked rounded boxes** (the user called the block version ugly). Use the distance-field mesh with vertex colours in `src/engine/vfx/toad.ts`; big glossy eyes, thick short limbs.
+- **A black night background reads as empty.** Night sets need a moon, lit windows, trees and fireflies (`src/engine/sets/fenceNight.ts`).
+
 From "mountain-lullaby" (2026-12-04, final 70.5: measured 76.3, visual 57):
 - **One place and one night for too long.** 60 of 99 shots used the volcano set and 85 s were night. Keep any set to
   about a third of `story.json`'s shots and night under 45 s.
@@ -106,3 +145,115 @@ Earlier:
 - **Refine in rounds, with a sheet, before the render** (funny-remix pilot, 2026-12-08). A set built in one pass was "muito pobre"; two review-sheet rounds (8 views, ask "good or refine?") made the video "MUITO melhor". Applies to every new or changed character, set, object and effect: `references/refinement-loop.md` in both skills. Never mark an item done yourself.
 - **Fire is the weak effect** (`flame` too thin, `fireColumn` reads as a glow): build real flames and show an effect sheet before a key shot depends on it.
 - **Render fire shots with `--concurrency 1`** on the 1 GB card.
+
+## Baby and fish remix (2026-12-12)
+- **The detailed avatar draws mouths in `src/engine/avatar/detailed/face.ts`**, not only in `faces.ts`: a new mouth added to one file only renders as no mouth on Brian.
+- **A creature behind a tube or wall:** stage face-to-face shots by moving it out of the opening, not by moving the camera to the front (that shows the baby's back).
+- **Held object in a medium shot:** hold it at waist height (`holdFish`), or it covers the holder's face.
+
+## Swing ride remix (2026-12-12): first video with riding/attached actors
+- **Riding and upside-down actors:** use `attach` (actor, camera, effect) on anchors of a ride effect (`swingRide`: `rig`, `seatN`); keys are in the anchor's frame. Example: `projects/funny-swing-ride/make_final.py`.
+- **A tilting seat moves its rider:** `heroFlare` 0.12 pushed the hero seat 1.6 studs sideways and off-centre; keep it at 0.02.
+- **Speed reads with the camera on the ride** (`camera.attach: "rig"`) plus explicit `motionBlur` ranges: characters stay sharp, the world smears. A world camera with blur made thin seats and chains vanish.
+- **Check what hangs between camera and hero:** a neighbouring seat (`skip`) or Brian's trailing feet blocked three shots.
+- **The `scream` face reads as a grin** in close-ups; use `surprised` or `hollowShock`.
+
+## Car walk remix (2026-12-12): sitting actors that drive
+- **A clip that opens a shot blends in over 6 frames from standing:** start held poses at `at: -10` (a shot began with Brian on his feet).
+- **A new gesture replaces head and chest:** a head turn that must survive needs a clip with `over: true` (`lookCam`).
+- **Sitting on the ground:** hipPitch 90 and rootY -1.9. Keep wheel arms below shoulder pitch 60 or the hands cover the face from the side.
+- **Flying or flipping actors:** `attach` to the `worldAnchor` effect; swap outfits by sending the old actor to y = -300.
+- **A 4:5 clip with action on both edges:** fit the width and fill top and bottom with a blurred copy (`projects/funny-car-walk/clip_916.mp4`).
+- 2026-12-12 sushi-cat: camera easing has no "easeInOutCubic" (use easeInOutSine); the board did not catch it because it renders single frames with `startAt`, check easing names before the full render.
+
+## Basketball push remix (2026-12-12): first big character
+- **A second body type** is `build: "big"` (avatar/detailed/big.ts): jersey painted round a ring mesh, thick legs, arms widened per mesh. Keeps every clip working.
+- **Short hair read as pebbles** with many small blades; large tapered `lock`s swept one way passed (style `crop`), with a headband.
+- **Overhead shots behind a hanging character hide the action** under his arm and cap: use a low side angle, hero high in the portrait frame, threat below.
+- Effects `hoop` (moving net: `bulge`, `swish`, `shake`) and `basketball`; set `gym`.
+
+## Backyard fails (2026-12-12): two real clips in one Short, house that lifts off
+- **An escalation needs a visible cause.** A hammock that starts spinning by itself was rejected; a gust first (trees bending, pergola bulbs swinging, leaves, a flying towel, wind sound) passed. Effect `windGust`, `setParams.wind` on set `backyard`.
+- **Held things follow the hands:** `handOf` + `hands` ("both" | "L" | "R") on an effect; `reel.ts` passes the hand points in `userData.hands`. A fixed point next to the hand was rejected.
+- **Two-handed grip:** shoulderRoll -30, armTwist 90, elbow 66 to 80 brings the fists together (they were 2.6 studs apart without it).
+- **Two clips:** real A + Roblox A + real B + Roblox B, 23 s, approved. Own `assemble.sh` in the project (`remix_assemble.sh` handles one pair).
+
+## Ball through the roof (2026-12-12): kick, lamp, two floors, roof, sky
+- Effects `soccerBall` (`contacts` on a foot, `holdFrom` in a hand, `twinkle`), `bowlLamp`, `headShard`, `armchair` (anchor `seat`), `teacup`, `birds`, `punchCloud`, `shockRing`, `splinters`; sets `hall`, `upstairs`, `rooftop`; `footOf` / `headOf` on effects; clips `keepUps`, `skyKick`, `skyVolley`, `coverHead`, `proudUp`, `chairSip`, `chairBall`.
+- The user asked for more realism in the house: corner shading, relief and everyday details are now the default for a new room.
+
+## Beetle and bike (2026-12-12): balance bike, jewel beetle, side of a house
+- Effects `balanceBike` (`wheelie`, `shake`, `rings`), `beetle` (`grip`, `tap`, `lidL` wink, `feelers`), `bikeDust`; set `houseSidewalk`; look `PATIO_DAY`; prop `lemonade`; clips `squat*`, `lawnSit`, `lawnLower`, `lawnWatch`.
+- The detailed avatar now has knees (channel `knee`, 0 = straight, so older poses are unchanged by construction).
+- Open weak points: Brian's head is cut at the top during the climb; the take-off dust hardly shows.
+
+- **One fully black frame at the start of a splash (2026-12-12, funny-milk-bag):** a mesh scaled to zero on one axis only (the tongue with length 0 at t = 0) has broken normals, and the bloom spreads them over the whole frame. Hide it while t <= 0, or keep a tiny minimum scale. `glitch_check.py` reports it as a "black patch"; look at that exact frame.
+
+- **funny-milk-bag v1 was rejected as rushed (2026-12-13):** give each beat about 2 to 3.5 s, show every change of place on screen (the milk rises and he hops onto the table in one take), never let a prop appear from nowhere (someone brings it), and for food show it all: dip, lift wet, bite, chunk gone, chew. A tiny prop-playing moment (the trumpet) looked bad; cut what does not read.
+- **A spoken line that starts with a laugh lands late:** find the word onset (`ffmpeg -lavfi showspectrumpic`), trim there, and put the mouth `talk` ranges on the same frames.
+- **Sound from the same frames as the picture:** the generator writes `events.json`; the mix reads it (projects/funny-milk-bag).
+- **One-shot clips need `at: -10`** (with their keys 10 frames later); at 0 the first frame still shows the rest pose (standing).
+
+## First long dialogue story (aura zero, 2026-12-13)
+- Drive the timeline from the voice lines (projects/aura-zero/make.py): shot lengths, mouth movement and captions then stay in step when a line or a beat changes.
+- Character redesigns: keep a known character's look (cap, hair); when asked for better hair, offer the simple version beside the fancy one.
+- Bring the final soundtrack to about -14 LUFS (mix.py ends with volume + limiter); a plain mix came out near -20.
+- ElevenLabs bills the direction tags too: count them in the estimate (told 630, cost 1,093).
+- Glows and stars that write depth leave dark patches on labels (ambient occlusion): make them transparent with depthWrite off.
+- A pop-up text tied to a head leaves the frame when the camera pans: place it at a fixed point.
+- A light behind the characters (sunset) darkens every face: keep the key light in front.
+- On this PC the long video renders in about 7 minutes (3,816 frames), far faster than the old estimate: re-render freely.
+
+## Aura zero v2: actions a child can follow (2026-12-13)
+- The user did not understand the fall before "take my hand": `sitLookUp` moves only the upper body, so he stayed standing. For the floor use `sitFloor` / `slipFall` (hips + rootY); check every action on frames of the video, not only one still per shot.
+- Every action needs its cause on screen (who throws the tray, what he slips on, why the kid needs the cookie, the table standing until the zero hits it).
+- The user disliked the synthesised music: ask for a track, or deliver a copy without music (`python mix.py --no-music`).
+- The system ffmpeg (9.1) hangs encoding AAC from audio with long digital silence: use imageio_ffmpeg's binary. `np.convolve` on a whole soundtrack takes minutes: use a cumulative sum.
+
+## Stuck basketball court remix (2026-12-14): nightCourt, outdoorHoop, slipper, ElevenLabs OAuth
+- Volumetric light cones with flat `MeshBasicMaterial` leave sharp geometric edges: use a Fresnel + vertical-fade `ShaderMaterial` (`sets/nightCourt.ts`).
+- High-contrast white lines/nets under night floodlights bloom into neon if `bloom.threshold` is below `1.0`: use `threshold: 1.05`, `strength: 0.22` (`COURT_NIGHT`).
+- Turn `motionBlur: "off"` on fast throwing/crane shots (`s3`–`s6`) so fast props and flying characters read razor-sharp.
+- ElevenLabs `eleven_v4` word timestamps (`media[0].words`) give exact `ofs` trim points so `[gasps] OW!` lands dead-on the impact frame; 5 items (3 lines + 2 SFX) cost only 46 credits total with the 50% MCP discount.
+
+## Chocolate cereal pool remix (2026-12-14): chocoLiving, backyardPool, chocoPool VFX
+- In `lookOverrides`, passing a partial `post` object replaces the entire `post` config and drops `post.grade`: define dedicated looks in `src/engine/looks/index.ts` (`CHOCO_LIVING`, `CHOCO_POOL`) with `bloom.threshold: 1.08` so bright milk never clips to neon.
+- Keep `headPitch` near `1–4` deg (not `18`) with bright open expressions (`confident`/`bigHappy`) in close seated shots, or Brian's bangs cover the upper half of his eyes and make his face look squinted.
+- For pouring liquid into a held container (`milkPitcher` → `chocoBag`), check a full-res still to ensure the pour stream starts cleanly at the spout and terminates inside the open rim — never beside or poking below the container.
+- Filling a pool with milk & cereal reads much more clearly when the pool starts EMPTY (dry mosaic tiles, balls falling onto the floor) and the milk level rises from the bottom (`levelKeys: 0 → 1`) as the giant pitcher dumps, floating the balls up to the brim.
+
+
+## Parkour wall delivery remix (2026-12-15): first full Empire Cinema Funny Remix (`CINEMA_DAY` + `parkourAlley`)
+- **Horizontal wall-running with zero yaw snaps:** attach the actor to `worldAnchor` with `a.yaw = 0` and `pivot.rot = [rx, 0, 90]`. Because `pivot.rotation.order = "YXZ"`, `Rz(90)` plants feet flat on `+X` walls with body along `-X`, and `Rx(rx)` cleanly spins facing around the body axis (`rx = -90` straight up `+Y`, `rx = -48..-78` facing up/outward toward high cameras) while feet stay glued to the wall.
+- **`torsoPitch` leans from the feet (`y = 0`), not the waist:** an actor standing right behind a window sill (`x = 6.35`) with `torsoPitch: 14°` pushed knees `0.24` studs outside the `x = 5.6` exterior wall. Keeping window actors `0.8+` studs inside (`x = 6.85`) eliminates all knee-through-wall clipping.
+- **Preserving accent colors under `cinemaAvatar: true`:** `cinemaEnhanceAvatar` upgrades `MeshStandardMaterial` meshes with `roughness >= 0.7` to a purple-tinted sheen; using `MeshPhysicalMaterial` with `roughness < 0.65` (e.g. `0.52` satin nylon on `deliveryPack`, `0.22` metallic/clearcoat on police badge & whistle) keeps non-purple accessories crisp and vivid.
+- **Reusable meme audio pack saved permanently in `sfx/meme_*.wav` (11 clips, 0 ElevenLabs credits)** and timed directly from `events.json`.
+
+## Mouse & ceiling fan remix (2026-12-15): permanent cast member Maya + Pixar SDF mouse + 360° fan spin (`CINEMA_LIVING` + `mouseLiving`)
+- **New permanent recurring character `maya` (Brian's girlfriend)** saved in `data/cast.json`: detailed model, smooth crown-filled wavy `long` hair (`detailed/hair.ts`), sculpted Empire purple/gold satin headband + side ribbon bow (`accessories.hairBow`), rose-coral hoodie with subtle embroidered circular `ES` chest crest (`hoodie.letters`), indigo denim jeans & rose/gold sneakers.
+- **SDF hero animals (`meshSdf` signature):** `meshSdf(sdf, colorAt, minP3, maxP3, step)` — passing bounds before `colorAt` yields an empty invisible mesh. With proper `smin` + `furGrain` + glossy eyes/lids + tucked paws + Swiss cheese wedge (`cartoonMouse`), Pixar-grade cute animals render cleanly at full `CINEMA_LIVING` speed.
+- **360° spinning ceiling-fan close-ups (`ceilingFan` `blade` anchor + `mouseLiving` 4-wall interior):** enclosing all 4 walls (including a rear media console + glowing floor lamp) gives real bright-to-dark lighting sweeps across Brian's face as `camera.attach: "blade"` orbits 360°.
+- **`userData.hands` is `THREE.Vector3[]`:** when a prop uses `handOf` + `hands: "both"` (`cinemaMop`), average `h[0]` and `h[1]` and combine with `shoulderRoll: -28`, `armTwist: 86`, `elbow: 74` so both fists grip the pole cleanly with zero floating.
+
+## 3D painted sidewalk hole remix (2026-12-15): `londonStreet` PBR set + `makeFlagstonePbr` + `paintHole` VFX (`CINEMA_DAY` + `CINEMA_NIGHT`)
+- **NEVER call `pow(1.0 - abs(dot(vNorm, vView)), p)` unclamped in GLSL under ANGLE/bloom:** when `dot(vNorm, vView)` slightly exceeds `1.0` due to interpolation/precision, `1.0 - ndv` becomes negative, `pow(neg, 2.2)` produces `NaN`, and `UnrealBloomPass` spreads that single NaN pixel into a huge pure-black rectangle covering half the frame (caught by `glitch_check.py` on frames 142 & 152 of `s3_respawn_pad`). Always clamp first: `float ndv = clamp(abs(dot(normalize(vNorm), normalize(vView))), 0.0, 1.0); pow(max(0.0001, 1.0 - ndv), p);`.
+- **Real physical floor cutouts eliminate Z-fighting completely:** building the London sidewalk around the 3D staircase pit from 4 non-overlapping edge-butted stone slabs (`londonStreet.ts`) lets actors fall straight through `y = 0` to `y = -60` with zero overlapping planes.
+- **Verify speech onset before placing `sfx/voz/` clips:** `brian_uh_oh.wav` has `0.52 s` of leading silence; trimming with `ofs=0.50` kept the gravity-freeze punchline dead-on frame, and listening to the final WAV caught a stray voice overlap on a clipped viral boing before rendering.
+
+## Skeleton backflip airport remix (2026-12-15): `airportTerminal`, `cartoonSkeleton`, `skeletonKiosk`, `rollingSuitcase`, `squashKeys` (`CINEMA_INDOOR`)
+- **Always pass `"captions": []` in `sheet.json`, `board.json`, and `final.json`** (otherwise Remotion renders the default `"sample"` text watermark across every tile).
+- **Front-wall camera clearance in 360° interiors:** keep opposite concourse walls at `z >= +16.4` when wide action shots (backflips, step-outs) place cameras at `z = 11–12.6`, preventing accidental wall occlusion on wide angles.
+- **Actor boneless pancake flatten (`squashKeys` in `shots.ts` + `reel.ts`):** `av.root.scale.set(s*(1+0.24*sq), s*max(0.25, 1-0.54*sq), s*(1+0.22*sq))` paired with `hipPitch: 88`, `shoulderRoll: 76`, `rootY: -1.78` gives hilarious boneless jelly splat while keeping Brian's face, ES cap, and varsity jacket 100% readable.
+- **Audition `roblox_audio.wav` before rendering** (`read_file` on WAV): caught shifted timestamps in `source_clip.webm` (`"Spooky Scary Skeletons"` at `5.0–7.2 s`, guitar riff at `10.0–11.3 s`, `"Bye!"` at `11.45–12.0 s`, boneless boing at `12.25–13.05 s`) so every beat & ElevenLabs line (41.5 credits) landed frame-exact.
+
+## Egg catch football remix (2026-12-15): permanent cast `marcus` (#10) & `erik` (#9) + `eggKitchen` (`CINEMA_LIVING`)
+- **Two new permanent recurring football characters saved in `data/cast.json`:** `marcus` (#10 royal-blue `"soccer"` jersey, sleek `fade` hair, blue shorts & white/blue tall soccer socks) and `erik` (#9 sky-blue `"soccer"` jersey, combed-back blonde `manBun`, white shorts & sky-blue tall soccer socks). Added `"soccer"` torso kind (straight pro baseline jersey numbers + embroidered crest + athletic polyester PBR), `fade` and `manBun` hairstyles in `detailed/hair.ts`, and `socks`/`sockStripe` on shorts in `detailed/body.ts`.
+- **Camera `shake.decay` is a per-frame multiplier `< 1.0` (`Math.pow(sh.decay, n)` in `camera/eval.ts`):** setting `decay > 1` (e.g. `2.4`) exponentially amplifies shake off-screen; always use `decay` in `0.70–0.85` (e.g. `0.76`) and confirm zero blips with `glitch_check.py`.
+- **Hiding an actor stuck horizontally inside a cabinet/island:** a detailed avatar's shoulder-to-shoulder width with `RIG.armRoll` is ~2.8 studs; deepen the island cabinet to `3.0` studs (`z = -1.75..+1.25`) and stretch arms forward with inward `shoulderRoll: -24` so nothing ever pokes through the front facade.
+- **Avoid dark backface ribbons on light/blonde hair (`manBun`):** build combed-back crown strands with smooth solid tubes + textured dome rather than `DoubleSide` thin ribbons (`lockThrough`) at the forehead hairline.
+
+## Grandpa fjord ramp remix v2 (2026-12-15): semi-realistic `fjordWater` Fresnel shader + continuous wet oak `fjordRamp` + zero-clipping back-slide (`CINEMA_DAY`)
+- **Zero-clipping curved-ramp back-slide math (`R = 22`):** lying tangent (`rot_offset = 86°`) on a concave upward-curving ramp pushes the head/back `L²/(2R) = 0.57` studs *underneath* the planks. Aligning `rot_offset = 74°` (parallel to the chord angle `90° - atan(L/R)`) with `normal_lift = 0.86` and 14+ dense arc keys keeps feet, purple jacket, and cap gliding 100% cleanly on top of the curved wood with zero penetration!
+- **Semi-realistic water & wood beat flat Roblox shaders (`fjordWater`, `makeWetRampWoodPbr`, `cinemaSplash`):** replacing Voronoi cyan rings with an anisotropic horizontal-wave Schlick Fresnel shader (`fjordWater`) + continuous longitudinal weathered oak geometry (`clearcoat: 0.44`, bolt rows, wet streaks) + smooth-shaded moody spruce/granite mountains + multi-scale misty `cinemaSplash` jumped visual quality to Pixar/Blender level while rendering *faster* (1m54s for 528 frames!).
+- **Guard scaffolding cross-ties against curved surfaces:** only spawn horizontal cross-beams when `cy < topY - 1.35` so no truss bar ever pokes through the front of a curved ramp.
+- **Cartoon treadmill slip-in-place (`rampSlipInPlace`):** adding a 0.4–0.6 s frantic leg-spinning wobble on the grease right before wiping out elevates physical comedy massively.

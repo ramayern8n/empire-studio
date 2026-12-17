@@ -1,0 +1,957 @@
+{
+ "total": 3470,
+ "lines": [
+  {
+   "f": 20,
+   "file": "01_kyle.wav",
+   "who": "kyle"
+  },
+  {
+   "f": 84,
+   "file": "02_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 145,
+   "file": "03_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 360,
+   "file": "04_josh.wav",
+   "who": "josh"
+  },
+  {
+   "f": 417,
+   "file": "05_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 448,
+   "file": "06_josh.wav",
+   "who": "josh"
+  },
+  {
+   "f": 557,
+   "file": "07_kyle.wav",
+   "who": "kyle"
+  },
+  {
+   "f": 640,
+   "file": "08_josh.wav",
+   "who": "josh"
+  },
+  {
+   "f": 791,
+   "file": "09_man.wav",
+   "who": "man"
+  },
+  {
+   "f": 863,
+   "file": "10_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 934,
+   "file": "11_man.wav",
+   "who": "man"
+  },
+  {
+   "f": 1072,
+   "file": "12_baker.wav",
+   "who": "baker"
+  },
+  {
+   "f": 1238,
+   "file": "13_baker.wav",
+   "who": "baker"
+  },
+  {
+   "f": 1401,
+   "file": "14_nana.wav",
+   "who": "nana"
+  },
+  {
+   "f": 1461,
+   "file": "15_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 1492,
+   "file": "16_nana.wav",
+   "who": "nana"
+  },
+  {
+   "f": 1609,
+   "file": "28_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 1761,
+   "file": "17_man.wav",
+   "who": "man"
+  },
+  {
+   "f": 1816,
+   "file": "18_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 1858,
+   "file": "19_man.wav",
+   "who": "man"
+  },
+  {
+   "f": 1973,
+   "file": "30_kyle.wav",
+   "who": "kyle"
+  },
+  {
+   "f": 2255,
+   "file": "20_kyle.wav",
+   "who": "kyle"
+  },
+  {
+   "f": 2538,
+   "file": "21_baker.wav",
+   "who": "baker"
+  },
+  {
+   "f": 2630,
+   "file": "22_baker.wav",
+   "who": "baker"
+  },
+  {
+   "f": 3066,
+   "file": "23_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 3097,
+   "file": "24_josh.wav",
+   "who": "josh"
+  },
+  {
+   "f": 3125,
+   "file": "25_josh.wav",
+   "who": "josh"
+  },
+  {
+   "f": 3259,
+   "file": "29_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 3339,
+   "file": "26_brian.wav",
+   "who": "brian"
+  },
+  {
+   "f": 3363,
+   "file": "27_kyle.wav",
+   "who": "kyle"
+  }
+ ],
+ "sfx": [
+  {
+   "f": 2,
+   "name": "door_creak",
+   "gain": -6
+  },
+  {
+   "f": 8,
+   "name": "crash",
+   "gain": -12
+  },
+  {
+   "f": 30,
+   "name": "thud",
+   "gain": -8
+  },
+  {
+   "f": 48,
+   "name": "thud",
+   "gain": -8
+  },
+  {
+   "f": 127,
+   "name": "bell_pop",
+   "gain": -8
+  },
+  {
+   "f": 147,
+   "name": "sparkle",
+   "gain": -8
+  },
+  {
+   "f": 177,
+   "name": "sad_trombone_short",
+   "gain": -8
+  },
+  {
+   "f": 260,
+   "name": "transition",
+   "gain": 0.0
+  },
+  {
+   "f": 264,
+   "name": "whoosh_air",
+   "gain": -6
+  },
+  {
+   "f": 280,
+   "name": "steps",
+   "gain": -8
+  },
+  {
+   "f": 286,
+   "name": "bell_pop",
+   "gain": -10
+  },
+  {
+   "f": 332,
+   "name": "riser_fear",
+   "gain": -12
+  },
+  {
+   "f": 344,
+   "name": "gulp",
+   "gain": -2
+  },
+  {
+   "f": 487,
+   "name": "pop_soft",
+   "gain": 2
+  },
+  {
+   "f": 490,
+   "name": "whoosh_short",
+   "gain": -2
+  },
+  {
+   "f": 523,
+   "name": "whoosh_quick",
+   "gain": 0.0
+  },
+  {
+   "f": 539,
+   "name": "pop_soft",
+   "gain": 0
+  },
+  {
+   "f": 541,
+   "name": "money",
+   "gain": -6
+  },
+  {
+   "f": 553,
+   "name": "record_scratch",
+   "gain": -10
+  },
+  {
+   "f": 678,
+   "name": "pop_soft",
+   "gain": -4
+  },
+  {
+   "f": 691,
+   "name": "bonk",
+   "gain": -12
+  },
+  {
+   "f": 703,
+   "name": "transition",
+   "gain": -4
+  },
+  {
+   "f": 707,
+   "name": "steps",
+   "gain": -8
+  },
+  {
+   "f": 719,
+   "name": "frog_croak",
+   "gain": -10
+  },
+  {
+   "f": 753,
+   "name": "gen_splash_dive",
+   "gain": 0
+  },
+  {
+   "f": 782,
+   "name": "gen_splash_dive",
+   "gain": -4
+  },
+  {
+   "f": 883,
+   "name": "whoosh_short",
+   "gain": 0.0
+  },
+  {
+   "f": 901,
+   "name": "thud",
+   "gain": -8
+  },
+  {
+   "f": 902,
+   "name": "ding",
+   "gain": -8
+  },
+  {
+   "f": 906,
+   "name": "chime3",
+   "gain": -8
+  },
+  {
+   "f": 1007,
+   "name": "whoosh_air",
+   "gain": -6
+  },
+  {
+   "f": 1010,
+   "name": "money",
+   "gain": -6
+  },
+  {
+   "f": 1038,
+   "name": "transition",
+   "gain": -4
+  },
+  {
+   "f": 1042,
+   "name": "steps",
+   "gain": -8
+  },
+  {
+   "f": 1156,
+   "name": "whoosh_quick",
+   "gain": 0.0
+  },
+  {
+   "f": 1162,
+   "name": "whoosh_air",
+   "gain": -6
+  },
+  {
+   "f": 1180,
+   "name": "bell_pop",
+   "gain": -2
+  },
+  {
+   "f": 1196,
+   "name": "count_up",
+   "gain": -12
+  },
+  {
+   "f": 1220,
+   "name": "pop_soft",
+   "gain": 2
+  },
+  {
+   "f": 1222,
+   "name": "ding",
+   "gain": -6
+  },
+  {
+   "f": 1266,
+   "name": "boom_holy",
+   "gain": -12
+  },
+  {
+   "f": 1301,
+   "name": "steps_slow",
+   "gain": -6
+  },
+  {
+   "f": 1304,
+   "name": "money",
+   "gain": -6
+  },
+  {
+   "f": 1331,
+   "name": "steps_slow",
+   "gain": -8
+  },
+  {
+   "f": 1369,
+   "name": "transition",
+   "gain": -4
+  },
+  {
+   "f": 1373,
+   "name": "steps_slow",
+   "gain": -8
+  },
+  {
+   "f": 1471,
+   "name": "bell_pop",
+   "gain": -8
+  },
+  {
+   "f": 1546,
+   "name": "sting",
+   "gain": -12
+  },
+  {
+   "f": 1575,
+   "name": "money",
+   "gain": -6
+  },
+  {
+   "f": 1589,
+   "name": "whoosh_quick",
+   "gain": 0.0
+  },
+  {
+   "f": 1601,
+   "name": "whoosh_air",
+   "gain": 0
+  },
+  {
+   "f": 1621,
+   "name": "whoosh_quick",
+   "gain": -2
+  },
+  {
+   "f": 1641,
+   "name": "whoosh_air",
+   "gain": -2
+  },
+  {
+   "f": 1675,
+   "name": "whoosh_air",
+   "gain": 0
+  },
+  {
+   "f": 1679,
+   "name": "bonk",
+   "gain": -10
+  },
+  {
+   "f": 1705,
+   "name": "thud",
+   "gain": -2
+  },
+  {
+   "f": 1721,
+   "name": "crash",
+   "gain": -6
+  },
+  {
+   "f": 1725,
+   "name": "transition",
+   "gain": -4
+  },
+  {
+   "f": 1743,
+   "name": "record_scratch",
+   "gain": -8
+  },
+  {
+   "f": 1796,
+   "name": "thud",
+   "gain": -8
+  },
+  {
+   "f": 1840,
+   "name": "clock_tick",
+   "gain": -6
+  },
+  {
+   "f": 1887,
+   "name": "pop_soft",
+   "gain": 3
+  },
+  {
+   "f": 1891,
+   "name": "coo",
+   "gain": 0
+  },
+  {
+   "f": 1893,
+   "name": "wings",
+   "gain": -10
+  },
+  {
+   "f": 1917,
+   "name": "whoosh_air",
+   "gain": -2
+  },
+  {
+   "f": 1933,
+   "name": "sad_trombone",
+   "gain": -2
+  },
+  {
+   "f": 2007,
+   "name": "crowd_laugh",
+   "gain": -12
+  },
+  {
+   "f": 2077,
+   "name": "clock_tick",
+   "gain": -4
+  },
+  {
+   "f": 2105,
+   "name": "riser_fear",
+   "gain": -8
+  },
+  {
+   "f": 2149,
+   "name": "riser_burst",
+   "gain": -8
+  },
+  {
+   "f": 2176,
+   "name": "pop_soft",
+   "gain": 4
+  },
+  {
+   "f": 2179,
+   "name": "ding_big",
+   "gain": -2
+  },
+  {
+   "f": 2189,
+   "name": "boom_holy",
+   "gain": -4
+  },
+  {
+   "f": 2193,
+   "name": "choir",
+   "gain": -8
+  },
+  {
+   "f": 2207,
+   "name": "money",
+   "gain": -2
+  },
+  {
+   "f": 2249,
+   "name": "transition",
+   "gain": -4
+  },
+  {
+   "f": 2344,
+   "name": "whoosh_short",
+   "gain": -4
+  },
+  {
+   "f": 2347,
+   "name": "pop_soft",
+   "gain": -2
+  },
+  {
+   "f": 2372,
+   "name": "whoosh_short",
+   "gain": -4
+  },
+  {
+   "f": 2375,
+   "name": "pop_soft",
+   "gain": -2
+  },
+  {
+   "f": 2400,
+   "name": "whoosh_short",
+   "gain": -4
+  },
+  {
+   "f": 2403,
+   "name": "pop_soft",
+   "gain": -2
+  },
+  {
+   "f": 2430,
+   "name": "whoosh_short",
+   "gain": -4
+  },
+  {
+   "f": 2433,
+   "name": "pop_soft",
+   "gain": -2
+  },
+  {
+   "f": 2444,
+   "name": "sad_trombone_short",
+   "gain": -2
+  },
+  {
+   "f": 2482,
+   "name": "rumble",
+   "gain": -10
+  },
+  {
+   "f": 2522,
+   "name": "thud",
+   "gain": -6
+  },
+  {
+   "f": 2638,
+   "name": "choir",
+   "gain": -12
+  },
+  {
+   "f": 2666,
+   "name": "whoosh_quick",
+   "gain": 0.0
+  },
+  {
+   "f": 2684,
+   "name": "money",
+   "gain": 0
+  },
+  {
+   "f": 2686,
+   "name": "fanfare",
+   "gain": -4
+  },
+  {
+   "f": 2708,
+   "name": "transition",
+   "gain": 0.0
+  },
+  {
+   "f": 2714,
+   "name": "choir_big",
+   "gain": -6
+  },
+  {
+   "f": 2794,
+   "name": "sparkle",
+   "gain": -6
+  },
+  {
+   "f": 2832,
+   "name": "whoosh_air",
+   "gain": -4
+  },
+  {
+   "f": 2853,
+   "name": "gen_splash_dive",
+   "gain": 3
+  },
+  {
+   "f": 2872,
+   "name": "fanfare",
+   "gain": -10
+  },
+  {
+   "f": 2912,
+   "name": "bonk",
+   "gain": -6
+  },
+  {
+   "f": 2930,
+   "name": "bonk",
+   "gain": -6
+  },
+  {
+   "f": 2948,
+   "name": "bonk",
+   "gain": -8
+  },
+  {
+   "f": 2964,
+   "name": "transition",
+   "gain": 0.0
+  },
+  {
+   "f": 2974,
+   "name": "door_creak",
+   "gain": -4
+  },
+  {
+   "f": 2990,
+   "name": "sad_tune",
+   "gain": -8
+  },
+  {
+   "f": 2996,
+   "name": "rumble",
+   "gain": -4
+  },
+  {
+   "f": 3028,
+   "name": "steps",
+   "gain": -8
+  },
+  {
+   "f": 3042,
+   "name": "choir",
+   "gain": -10
+  },
+  {
+   "f": 3097,
+   "name": "sparkle",
+   "gain": -4
+  },
+  {
+   "f": 3145,
+   "name": "riser_fear",
+   "gain": -6
+  },
+  {
+   "f": 3173,
+   "name": "choir",
+   "gain": -6
+  },
+  {
+   "f": 3175,
+   "name": "gulp",
+   "gain": -4
+  },
+  {
+   "f": 3212,
+   "name": "whoosh_quick",
+   "gain": 0.0
+  },
+  {
+   "f": 3230,
+   "name": "pop_soft",
+   "gain": 2
+  },
+  {
+   "f": 3233,
+   "name": "sad_trombone_short",
+   "gain": -10
+  },
+  {
+   "f": 3249,
+   "name": "ding",
+   "gain": -12
+  },
+  {
+   "f": 3258,
+   "name": "gen_sushi_munch",
+   "gain": 0
+  },
+  {
+   "f": 3301,
+   "name": "door_creak",
+   "gain": -4
+  },
+  {
+   "f": 3315,
+   "name": "crash",
+   "gain": -10
+  },
+  {
+   "f": 3317,
+   "name": "thud",
+   "gain": 0
+  },
+  {
+   "f": 3337,
+   "name": "record_scratch",
+   "gain": -8
+  },
+  {
+   "f": 3356,
+   "name": "steps",
+   "gain": -4
+  },
+  {
+   "f": 3418,
+   "name": "bonk",
+   "gain": -8
+  },
+  {
+   "f": 3444,
+   "name": "chime1",
+   "gain": -10
+  }
+ ],
+ "beats": {
+  "open": [
+   0,
+   20
+  ],
+  "six": [
+   244,
+   260
+  ],
+  "rewind": [
+   260,
+   278
+  ],
+  "cookie": [
+   278,
+   328
+  ],
+  "stare": [
+   328,
+   356
+  ],
+  "shoeoff": [
+   481,
+   519
+  ],
+  "swap1": [
+   519,
+   553
+  ],
+  "pocket": [
+   679,
+   703
+  ],
+  "lake": [
+   703,
+   749
+  ],
+  "fish": [
+   749,
+   789
+  ],
+  "give": [
+   880,
+   904
+  ],
+  "shoeon": [
+   904,
+   930
+  ],
+  "rod": [
+   1006,
+   1038
+  ],
+  "bakery": [
+   1038,
+   1072
+  ],
+  "cast": [
+   1148,
+   1192
+  ],
+  "reel": [
+   1192,
+   1234
+  ],
+  "cake": [
+   1301,
+   1369
+  ],
+  "nana": [
+   1369,
+   1399
+  ],
+  "mount": [
+   1573,
+   1601
+  ],
+  "ride": [
+   1601,
+   1659
+  ],
+  "jump": [
+   1659,
+   1725
+  ],
+  "stop": [
+   1725,
+   1761
+  ],
+  "look": [
+   1838,
+   1858
+  ],
+  "reveal": [
+   1883,
+   1913
+  ],
+  "crash": [
+   1913,
+   1967
+  ],
+  "laugh": [
+   1967,
+   2077
+  ],
+  "stare2": [
+   2077,
+   2133
+  ],
+  "lay": [
+   2133,
+   2189
+  ],
+  "egg": [
+   2189,
+   2249
+  ],
+  "m1": [
+   2344,
+   2372
+  ],
+  "m2": [
+   2372,
+   2400
+  ],
+  "m3": [
+   2400,
+   2430
+  ],
+  "m4": [
+   2430,
+   2482
+  ],
+  "car": [
+   2482,
+   2536
+  ],
+  "key": [
+   2662,
+   2708
+  ],
+  "tourgate": [
+   2708,
+   2770
+  ],
+  "tourhall": [
+   2770,
+   2818
+  ],
+  "tourpool": [
+   2818,
+   2870
+  ],
+  "tourthrone": [
+   2870,
+   2912
+  ],
+  "tourbed": [
+   2912,
+   2964
+  ],
+  "fridge": [
+   2964,
+   3026
+  ],
+  "josh": [
+   3026,
+   3066
+  ],
+  "think": [
+   3145,
+   3209
+  ],
+  "keyfly": [
+   3209,
+   3245
+  ],
+  "bite": [
+   3245,
+   3293
+  ],
+  "close": [
+   3293,
+   3333
+  ],
+  "end": [
+   3414,
+   3470
+  ]
+ }
+}

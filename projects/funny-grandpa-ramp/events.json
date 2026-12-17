@@ -1,0 +1,57 @@
+{
+  "fps": 30.0,
+  "totalFrames": 528,
+  "totalSec": 17.6,
+  "shots": {
+    "s1_brian_try1": {
+      "f0": 0,
+      "t0": 0.0
+    },
+    "s2_brian_try2": {
+      "f0": 96,
+      "t0": 3.2
+    },
+    "s3_grandpa_step": {
+      "f0": 208,
+      "t0": 6.933
+    },
+    "s4_grandpa_walk": {
+      "f0": 240,
+      "t0": 8.0
+    },
+    "s5_brian_water_shock": {
+      "f0": 348,
+      "t0": 11.6
+    },
+    "s6_brian_copy_slip": {
+      "f0": 376,
+      "t0": 12.533
+    },
+    "s7_grandpa_wink": {
+      "f0": 474,
+      "t0": 15.8
+    }
+  },
+  "marks": {
+    "s1_start": 0,
+    "s1_watch_this": 2,
+    "s1_run_start": 16,
+    "s1_slip": 44,
+    "s1_splash": 83,
+    "s2_start": 96,
+    "s2_yell": 100,
+    "s2_slip": 134,
+    "s2_slide": 150,
+    "s2_splash": 184,
+    "s3_start": 208,
+    "s4_start": 240,
+    "s4_trophy_grab": 334,
+    "s5_shock_cut": 348,
+    "s6_start": 376,
+    "s6_smug_chuckle": 398,
+    "s6_slip": 426,
+    "s6_slam": 453,
+    "s7_wink_cut": 474,
+    "s7_wink_ping": 496
+  }
+}

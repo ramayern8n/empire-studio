@@ -20,3 +20,15 @@ projects/*/roblox_audio.wav
 public/*_audio.wav
 __pycache__/
 *.pyc
+
+# --- heavy media kept on the personal Google Drive ("Empire Studio Assets"), not on GitHub (added 2026-12-17)
+projects/**/*.wav
+projects/**/*.mp3
+projects/**/*.mp4
+projects/**/*.webm
+projects/**/*.mov
+projects/**/contact_sheet*.png
+public/map/*.gltf
+public/map/*.glb
+public/map/world.json
+*.blend1

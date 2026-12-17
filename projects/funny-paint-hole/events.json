@@ -1,0 +1,63 @@
+{
+  "fps": 30,
+  "shots": {
+    "s1_brian_mock": {
+      "start": 0,
+      "frames": 78,
+      "start_s": 0.0
+    },
+    "s2_fall_abyss": {
+      "start": 78,
+      "frames": 64,
+      "start_s": 2.6
+    },
+    "s3_respawn_pad": {
+      "start": 142,
+      "frames": 51,
+      "start_s": 4.7333
+    },
+    "s4_kyle_walk_bounce": {
+      "start": 193,
+      "frames": 84,
+      "start_s": 6.4333
+    },
+    "s5_brian_huh": {
+      "start": 277,
+      "frames": 42,
+      "start_s": 9.2333
+    },
+    "s6_cautious_test_fall": {
+      "start": 319,
+      "frames": 72,
+      "start_s": 10.6333
+    },
+    "s7_brian_bottom_punchline": {
+      "start": 391,
+      "frames": 66,
+      "start_s": 13.0333
+    }
+  },
+  "total_frames": 457,
+  "total_s": 15.2333,
+  "marks": {
+    "brian_walk_start": 1,
+    "brian_fake_laugh": 21,
+    "brian_leap": 65,
+    "fall_start": 78,
+    "fall_scream": 80,
+    "fall_oof_thud": 132,
+    "respawn_chime": 142,
+    "kyle_walk_start": 195,
+    "kyle_bounce_1": 232,
+    "kyle_land_1": 245,
+    "kyle_bounce_2": 256,
+    "kyle_land_2": 269,
+    "brian_huh": 282,
+    "cautious_tap": 341,
+    "brian_uh_oh": 363,
+    "brian_fall_2": 372,
+    "kyle_laugh": 374,
+    "pit_bottom_cut": 391,
+    "pit_slow_blink": 437
+  }
+}

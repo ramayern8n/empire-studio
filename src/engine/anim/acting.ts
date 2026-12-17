@@ -5,7 +5,7 @@ import type { Avatar } from "../avatar/build";
 import type { FaceOpts, Mouth } from "../avatar/faces";
 import { evalStep } from "../core/ease";
 import { hash01 } from "../core/rng";
-import { evalClip, type Pose } from "./clips";
+import { clips, evalClip, type Pose } from "./clips";
 
 export type Performance = {
   clips?: { clip: string; at: number }[];
@@ -40,9 +40,10 @@ const idle = (pose: Pose, f: number, seed: number, talking: boolean) => {
 
 export const perform = (av: Avatar, a: Performance, local: number, seed: number, index: number, timeOf: (c: { clip: string; at: number }) => number = (c) => local - c.at) => {
   const pose: Pose = {};
-  for (const c of [...(a.clips ?? [])].sort((p, q) => p.at - q.at)) if (local >= c.at) {
+  const over = (c: { clip: string }) => (clips.get(c.clip).over ? 1 : 0);
+  for (const c of [...(a.clips ?? [])].sort((p, q) => over(p) - over(q) || p.at - q.at)) if (local >= c.at) {
     const next = evalClip(c.clip, timeOf(c));
-    if (!av.detailed) Object.assign(pose, next);
+    if (!av.detailed || over(c)) Object.assign(pose, next);
     else { const t = Math.min(1, (local - c.at) / BLEND); takeOver(pose, next, t * t * (3 - 2 * t)); }
   }
   const k = Math.ceil(local); // faces change on whole frames

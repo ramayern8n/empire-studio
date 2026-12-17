@@ -1,0 +1,305 @@
+[
+ {
+  "n": 1,
+  "who": "kyle",
+  "text": "BRIAN! PULL ME DOWN!",
+  "seconds": 2.09,
+  "file": "01_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 2,
+  "who": "brian",
+  "text": "That's my bully. He's flying.",
+  "seconds": 2.27,
+  "file": "02_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 3,
+  "who": "brian",
+  "text": "It's my grandma's fault.",
+  "seconds": 1.38,
+  "file": "03_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 4,
+  "who": "brian",
+  "text": "Yesterday. Nana sells soup outside my school.",
+  "seconds": 3.22,
+  "file": "04_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 5,
+  "who": "josh",
+  "text": "Best. Soup. Ever.",
+  "seconds": 2.47,
+  "file": "05_josh.wav",
+  "edge": 0.041
+ },
+ {
+  "n": 6,
+  "who": "nana",
+  "text": "Cook it happy, and you float a little.",
+  "seconds": 2.45,
+  "file": "06_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 7,
+  "who": "brian",
+  "text": "And if you cook it angry?",
+  "seconds": 1.58,
+  "file": "07_brian.wav",
+  "edge": 0.055
+ },
+ {
+  "n": 8,
+  "who": "nana",
+  "text": "Don't.",
+  "seconds": 0.67,
+  "file": "08_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 9,
+  "who": "kyle",
+  "text": "Move it, soup lady. You're blocking my view.",
+  "seconds": 2.81,
+  "file": "09_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 10,
+  "who": "brian",
+  "text": "Hey! That's our recipe!",
+  "seconds": 1.74,
+  "file": "10_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 11,
+  "who": "kyle",
+  "text": "Finders keepers, soup boy.",
+  "seconds": 1.85,
+  "file": "11_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 12,
+  "who": "brian",
+  "text": "Nana didn't yell. She smiled.",
+  "seconds": 2.24,
+  "file": "12_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 13,
+  "who": "brian",
+  "text": "That's how you know it's bad.",
+  "seconds": 1.74,
+  "file": "13_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 14,
+  "who": "brian",
+  "text": "Nana, he stole your recipe!",
+  "seconds": 1.88,
+  "file": "14_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 15,
+  "who": "nana",
+  "text": "Only the front. He didn't read the back.",
+  "seconds": 3.04,
+  "file": "15_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 16,
+  "who": "judge",
+  "text": "The winner sells lunch at this school. All year.",
+  "seconds": 3.6,
+  "file": "16_judge.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 17,
+  "who": "kyle",
+  "text": "Try my secret family recipe!",
+  "seconds": 2.03,
+  "file": "17_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 18,
+  "who": "brian",
+  "text": "That's my grandma's!",
+  "seconds": 1.45,
+  "file": "18_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 19,
+  "who": "judge",
+  "text": "Can you prove it?",
+  "seconds": 0.85,
+  "file": "19_judge.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 20,
+  "who": "nana",
+  "text": "Let him cook.",
+  "seconds": 0.9,
+  "file": "20_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 21,
+  "who": "kyle",
+  "text": "Win. Win. I HAVE to WIN!",
+  "seconds": 3.21,
+  "file": "21_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 22,
+  "who": "judge",
+  "text": "It smells... angry.",
+  "seconds": 1.9,
+  "file": "22_judge.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 23,
+  "who": "kyle",
+  "text": "It's perfect! Watch!",
+  "seconds": 1.72,
+  "file": "23_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 24,
+  "who": "kyle",
+  "text": "BRIAN! PULL ME DOWN!",
+  "seconds": 2.09,
+  "file": "01_kyle.wav"
+ },
+ {
+  "n": 25,
+  "who": "brian",
+  "text": "Say sorry.",
+  "seconds": 0.94,
+  "file": "25_brian.wav",
+  "edge": 0.014
+ },
+ {
+  "n": 26,
+  "who": "kyle",
+  "text": "SORRY!",
+  "seconds": 0.77,
+  "file": "26_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 27,
+  "who": "nana",
+  "text": "He has to mean it.",
+  "seconds": 1.34,
+  "file": "27_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 28,
+  "who": "kyle",
+  "text": "I AM VERY SORRY, MA'AM!",
+  "seconds": 2.14,
+  "file": "28_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 29,
+  "who": "brian",
+  "text": "Why did you even kick it?",
+  "seconds": 1.34,
+  "file": "29_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 30,
+  "who": "kyle",
+  "text": "Because your lunch smells like somebody made it for you.",
+  "seconds": 2.63,
+  "file": "30_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 31,
+  "who": "kyle",
+  "text": "Mine comes out of a machine.",
+  "seconds": 1.39,
+  "file": "31_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 32,
+  "who": "kyle",
+  "text": "I'm sorry I kicked your soup.",
+  "seconds": 1.42,
+  "file": "32_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 33,
+  "who": "brian",
+  "text": "Ow.",
+  "seconds": 0.89,
+  "file": "33_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 34,
+  "who": "judge",
+  "text": "I've had this soup every day for a year. I know who made it.",
+  "seconds": 3.64,
+  "file": "34_judge.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 35,
+  "who": "judge",
+  "text": "First place: Grandma.",
+  "seconds": 1.75,
+  "file": "35_judge.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 36,
+  "who": "brian",
+  "text": "Nana, you're always happy. Why don't you float?",
+  "seconds": 3.06,
+  "file": "36_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 37,
+  "who": "nana",
+  "text": "Rocks, sweetie.",
+  "seconds": 1.08,
+  "file": "37_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 38,
+  "who": "nana",
+  "text": "Dinner's at six!",
+  "seconds": 1.31,
+  "file": "38_nana.wav",
+  "edge": 0.001
+ }
+]

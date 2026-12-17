@@ -1,0 +1,35 @@
+{
+  "fps": 30,
+  "total_frames": 375,
+  "total_s": 12.5,
+  "shot_starts": {
+    "s1_test_kiosk": 0,
+    "s2_backflip": 66,
+    "s3_brian_brag": 105,
+    "s4_skeleton_escapes": 141,
+    "s5_boneless_collapse": 225,
+    "s6_gate_b7_boarding": 276,
+    "s7_brian_pancake_cu": 324
+  },
+  "marks": {
+    "s1_start": 0,
+    "crouch_start": 48,
+    "backflip_launch": 70,
+    "backflip_land": 93,
+    "brag_start": 105,
+    "brag_line": 109,
+    "brag_hips": 123,
+    "portal_open": 153,
+    "spooky_start": 145,
+    "skel_grab_suitcase": 179,
+    "guitar_riff": 182,
+    "skel_bye": 191,
+    "brian_wait_line": 201,
+    "s5_start": 225,
+    "boneless_splat": 245,
+    "s6_gate_start": 276,
+    "gate_scan_beep": 290,
+    "s7_cu_start": 324,
+    "brian_flight_line": 344
+  }
+}

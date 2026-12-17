@@ -1,0 +1,10 @@
+[
+  {"name": "establishing", "pos": [-1.8, 2.5, 8.2], "target": [2.4, 2.1, 4.4], "fov": 48},
+  {"name": "wide corridor", "pos": [-2.2, 4.6, 15.0], "target": [0.8, 3.3, -4.0], "fov": 52},
+  {"name": "stall and gate", "pos": [-1.0, 3.2, 4.8], "target": [6.8, 2.5, 1.0], "fov": 45},
+  {"name": "wheelbarrow", "pos": [-0.8, 3.2, 10.2], "target": [4.1, 1.2, 6.2], "fov": 45},
+  {"name": "donkey head", "pos": [2.8, 4.6, 2.6], "target": [6.3, 4.2, 0.9], "fov": 38},
+  {"name": "donkey full", "pos": [11.2, 3.6, 5.2], "target": [8.4, 2.4, 0.8], "fov": 48},
+  {"name": "carrot in hand", "pos": [1.8, 2.5, 7.6], "target": [1.8, 2.1, 4.6], "fov": 42},
+  {"name": "hay and exit", "pos": [2.2, 3.8, 10.0], "target": [-4.5, 2.5, -16.0], "fov": 52}
+]

@@ -9,7 +9,8 @@ export type V3 = [number, number, number];
 export type CamKey = { f: number; pos: V3; target: V3; ease?: string };
 /** alt = sign flips every frame (15 Hz, as measured); random = redrawn every frame from a hash */
 export type Shake = { f0: number; f1: number; ampDeg: [number, number]; mode?: "alt" | "random"; decay?: number; bursts?: number };
-export type CameraSpec = { fov?: number; keys: CamKey[]; shake?: Shake[]; roll?: number };
+/** attach: name of an effect anchor; the keys are then in that anchor's frame (a camera riding a ride) */
+export type CameraSpec = { fov?: number; keys: CamKey[]; shake?: Shake[]; roll?: number; attach?: string };
 
 const d2r = Math.PI / 180;
 const va = new THREE.Vector3(), vb = new THREE.Vector3(), tgt = new THREE.Vector3();

@@ -1,0 +1,63 @@
+{
+ "brian": {
+  "skin": "#ffa966",
+  "hair": {
+   "style": "backwardsCap",
+   "color": "#85482a",
+   "hat": "#521179",
+   "logo": {
+    "text": "ES",
+    "color": "#fcaa00",
+    "outline": "#764803"
+   }
+  },
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#26252c",
+    "cord": "#f4f2ee"
+   },
+   "sleeves": {
+    "color": "#26252c"
+   },
+   "legs": {
+    "color": "#63666f",
+    "shoes": "#c8862e",
+    "boots": true
+   }
+  },
+  "model": "detailed"
+ },
+ "brianLump": {
+  "skin": "#ffa966",
+  "hair": {
+   "style": "backwardsCap",
+   "color": "#85482a",
+   "hat": "#521179",
+   "logo": {
+    "text": "ES",
+    "color": "#fcaa00",
+    "outline": "#764803"
+   }
+  },
+  "outfit": {
+   "torso": {
+    "kind": "hoodie",
+    "color": "#26252c",
+    "cord": "#f4f2ee"
+   },
+   "sleeves": {
+    "color": "#26252c"
+   },
+   "legs": {
+    "color": "#63666f",
+    "shoes": "#c8862e",
+    "boots": true
+   }
+  },
+  "model": "detailed",
+  "accessories": {
+   "bump": "#ff5a62"
+  }
+ }
+}

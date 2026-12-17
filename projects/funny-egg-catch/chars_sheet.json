@@ -1,0 +1,480 @@
+{
+  "shots": {
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "shots": [
+      {
+        "id": "m_front",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -2.0,
+            2.5,
+            2.0
+          ],
+          "extent": 14
+        },
+        "actors": [
+          {
+            "character": "marcus",
+            "pos": [
+              -2.0,
+              2.0
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "f": 0,
+                "v": "confident"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -2.0,
+                3.2,
+                10.6
+              ],
+              "target": [
+                -2.0,
+                2.75,
+                2.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "m_3q",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -2.0,
+            2.5,
+            2.0
+          ],
+          "extent": 14
+        },
+        "actors": [
+          {
+            "character": "marcus",
+            "pos": [
+              -2.0,
+              2.0
+            ],
+            "yaw": 38,
+            "faces": [
+              {
+                "f": 0,
+                "v": "smug"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -2.0,
+                3.2,
+                10.6
+              ],
+              "target": [
+                -2.0,
+                2.75,
+                2.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "m_back",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -2.0,
+            2.5,
+            2.0
+          ],
+          "extent": 14
+        },
+        "actors": [
+          {
+            "character": "marcus",
+            "pos": [
+              -2.0,
+              2.0
+            ],
+            "yaw": 165,
+            "faces": [
+              {
+                "f": 0,
+                "v": "calm"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -2.0,
+                3.2,
+                10.6
+              ],
+              "target": [
+                -2.0,
+                2.75,
+                2.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "m_face",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -2.0,
+            4.0,
+            2.0
+          ],
+          "extent": 10
+        },
+        "actors": [
+          {
+            "character": "marcus",
+            "pos": [
+              -2.0,
+              2.0
+            ],
+            "yaw": 12,
+            "faces": [
+              {
+                "f": 0,
+                "v": "smug"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 36,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -1.8,
+                4.55,
+                6.2
+              ],
+              "target": [
+                -2.0,
+                4.38,
+                2.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "e_front",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -2.0,
+            2.5,
+            2.0
+          ],
+          "extent": 14
+        },
+        "actors": [
+          {
+            "character": "erik",
+            "pos": [
+              -2.0,
+              2.0
+            ],
+            "yaw": 0,
+            "faces": [
+              {
+                "f": 0,
+                "v": "determined"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -2.0,
+                3.2,
+                10.6
+              ],
+              "target": [
+                -2.0,
+                2.75,
+                2.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "e_3q",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -2.0,
+            2.5,
+            2.0
+          ],
+          "extent": 14
+        },
+        "actors": [
+          {
+            "character": "erik",
+            "pos": [
+              -2.0,
+              2.0
+            ],
+            "yaw": 48,
+            "faces": [
+              {
+                "f": 0,
+                "v": "surprised"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -2.0,
+                3.2,
+                10.6
+              ],
+              "target": [
+                -2.0,
+                2.75,
+                2.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "e_back",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -2.0,
+            2.5,
+            2.0
+          ],
+          "extent": 14
+        },
+        "actors": [
+          {
+            "character": "erik",
+            "pos": [
+              -2.0,
+              2.0
+            ],
+            "yaw": 152,
+            "faces": [
+              {
+                "f": 0,
+                "v": "calm"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 42,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -2.0,
+                3.2,
+                10.6
+              ],
+              "target": [
+                -2.0,
+                2.75,
+                2.0
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "e_face",
+        "frames": 1,
+        "set": "eggKitchen",
+        "look": "CINEMA_LIVING",
+        "shadow": {
+          "focus": [
+            -2.0,
+            4.0,
+            2.0
+          ],
+          "extent": 10
+        },
+        "actors": [
+          {
+            "character": "erik",
+            "pos": [
+              -2.0,
+              2.0
+            ],
+            "yaw": 16,
+            "faces": [
+              {
+                "f": 0,
+                "v": "surprised"
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "fov": 36,
+          "keys": [
+            {
+              "f": 0,
+              "pos": [
+                -1.8,
+                4.55,
+                6.2
+              ],
+              "target": [
+                -2.0,
+                4.38,
+                2.0
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "cast": {
+      "marcus": {
+        "model": "detailed",
+        "skin": "#945732",
+        "hair": {
+          "style": "fade",
+          "color": "#181618"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "soccer",
+            "color": "#1648c4",
+            "trim": "#f6f8fc",
+            "accent": "#e8b42c",
+            "number": "10",
+            "numberColor": "#ffffff",
+            "numberOutline": "#0d2468",
+            "crest": "#0e2b7a"
+          },
+          "sleeves": {
+            "color": "#1648c4",
+            "length": 0.42
+          },
+          "legs": {
+            "color": "#12328c",
+            "length": 0.56,
+            "stripe": "#f6f8fc",
+            "socks": "#f5f7fc",
+            "sockStripe": "#1648c4",
+            "shoes": "#f6f7fa",
+            "shoeStripes": [
+              "#1648c4",
+              "#e8b42c"
+            ]
+          }
+        },
+        "face": {
+          "brow": "#171414",
+          "browWeight": 1.08,
+          "eyeScale": 1.04,
+          "friendly": true
+        }
+      },
+      "erik": {
+        "model": "detailed",
+        "skin": "#f5cfa8",
+        "hair": {
+          "style": "manBun",
+          "color": "#e6c366",
+          "hat": "#1b1e24"
+        },
+        "outfit": {
+          "torso": {
+            "kind": "soccer",
+            "color": "#6ac2ea",
+            "trim": "#ffffff",
+            "accent": "#1b3a6e",
+            "number": "9",
+            "numberColor": "#17325c",
+            "numberOutline": "#ffffff",
+            "crest": "#1c4a8a"
+          },
+          "sleeves": {
+            "color": "#6ac2ea",
+            "length": 0.42
+          },
+          "legs": {
+            "color": "#f4f6fa",
+            "length": 0.56,
+            "stripe": "#6ac2ea",
+            "socks": "#6ac2ea",
+            "sockStripe": "#ffffff",
+            "shoes": "#f7f8fa",
+            "shoeStripes": [
+              "#6ac2ea",
+              "#1b3a6e"
+            ]
+          }
+        },
+        "face": {
+          "brow": "#b59246",
+          "browWeight": 1.15,
+          "eyeScale": 1.04
+        }
+      }
+    }
+  },
+  "captions": []
+}

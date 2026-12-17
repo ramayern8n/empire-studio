@@ -1,0 +1,89 @@
+{
+  "brian": {
+    "skin": "#ffa966",
+    "hair": {
+      "style": "backwardsCap",
+      "color": "#85482a",
+      "hat": "#521179",
+      "logo": {
+        "text": "ES",
+        "color": "#fcaa00",
+        "outline": "#764803"
+      }
+    },
+    "outfit": {
+      "torso": {
+        "kind": "varsity",
+        "color": "#521179",
+        "strip": "#fff7ec",
+        "trim": "#fdf4e8",
+        "buttons": "#fcaa00",
+        "ribbing": true,
+        "letters": {
+          "text": "ES",
+          "color": "#fcaa00",
+          "outline": "#764803"
+        },
+        "backLetters": {
+          "text": "ES",
+          "color": "#fcaa00",
+          "outline": "#764803"
+        }
+      },
+      "sleeves": {
+        "color": "#521179",
+        "length": 0.8,
+        "cuff": "#fdf4e8"
+      },
+      "legs": {
+        "color": "#343337",
+        "shoes": "#fbf3e6",
+        "shoeStripes": [
+          "#521179",
+          "#fcaa00"
+        ]
+      }
+    },
+    "model": "detailed"
+  },
+  "gateAgent": {
+    "model": "detailed",
+    "skin": "#f2c8a2",
+    "hair": {
+      "style": "bun",
+      "color": "#4c2c1a",
+      "hat": "#fcaa00"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "varsity",
+        "color": "#1c3f7a",
+        "strip": "#f7f6f2",
+        "trim": "#fcaa00",
+        "buttons": "#fcaa00",
+        "letters": {
+          "text": "ES",
+          "color": "#fcaa00",
+          "outline": "#10244a"
+        }
+      },
+      "sleeves": {
+        "color": "#1c3f7a",
+        "length": 0.82,
+        "cuff": "#fcaa00"
+      },
+      "legs": {
+        "color": "#1b2436",
+        "shoes": "#16181e"
+      }
+    },
+    "face": {
+      "brow": "#3b2012",
+      "browWeight": 0.8,
+      "eyeScale": 1.08,
+      "lashes": true,
+      "lips": "#d86478",
+      "friendly": true
+    }
+  }
+}

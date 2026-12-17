@@ -1,0 +1,64 @@
+{
+  "fps": 30.0,
+  "totalFrames": 380,
+  "totalSec": 12.667,
+  "shots": {
+    "s1_alley_skid": {
+      "f0": 0,
+      "t0": 0.0
+    },
+    "s2_brian_smirk": {
+      "f0": 48,
+      "t0": 1.6
+    },
+    "s3_kyle_whistle": {
+      "f0": 69,
+      "t0": 2.3
+    },
+    "s4_wall_launch": {
+      "f0": 87,
+      "t0": 2.9
+    },
+    "s5_tower_climb": {
+      "f0": 132,
+      "t0": 4.4
+    },
+    "s6_guard_wow": {
+      "f0": 180,
+      "t0": 6.0
+    },
+    "s7_facade_sprint": {
+      "f0": 198,
+      "t0": 6.6
+    },
+    "s8_josh_window": {
+      "f0": 243,
+      "t0": 8.1
+    },
+    "s9_hand_order": {
+      "f0": 266,
+      "t0": 8.867
+    },
+    "s10_vertigo_finale": {
+      "f0": 314,
+      "t0": 10.467
+    }
+  },
+  "cues": {
+    "run_start": 0.0,
+    "skid_start": 0.9,
+    "smirk_pop": 1.9,
+    "whistle_start": 2.333,
+    "parkour_shout": 2.967,
+    "chase_beat_start": 3.4,
+    "chase_beat_end": 5.967,
+    "guard_wow": 6.067,
+    "facade_beat_start": 6.6,
+    "facade_brake": 7.333,
+    "window_knock": 7.7,
+    "window_slide": 8.133,
+    "your_order": 8.967,
+    "bag_rustle": 9.7,
+    "cool_beat_drop": 10.467
+  }
+}

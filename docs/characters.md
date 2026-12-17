@@ -4,6 +4,11 @@ The studio's own cast. Their definitions live in the studio's `data/cast.json`; 
 `cast.json` unchanged. Brian is the star and the narrator of every story unless the user says otherwise.
 
 ## The cast
+
+Para filhote caramelo ou cachorrinho, reutilizar [Caramel Pup](../library/caramelPup/README.md), aprovado em 12/12/2026.
+
+Para o Brian bebê ou criança, reutilizar [Mini Brian](../library/miniBrian/README.md), aprovado em 12/12/2026. Modelo 3D e poses em `library/miniBrian`.
+
 | Key | Name | Role | Signature | Reference |
 |---|---|---|---|---|
 | `brian` | Brian | narrator and main character of every story | purple backwards cap and purple varsity jacket with gold "ES", cream tee, charcoal trousers, cream sneakers | `characters/brian_reference_front.webp` and `brian_reference_turn.webp`, approved turnaround `characters/brian_turnaround.png` |

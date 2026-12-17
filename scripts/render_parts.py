@@ -1,5 +1,6 @@
 """Renders a long video in parts so that a shutdown only costs the part in progress. Run it again to carry on.
 usage (from the studio folder): .venv/Scripts/python scripts/render_parts.py projects/<name> out/<name>.mp4 [--size 500] [--concurrency 2]
+A props file may be given instead of the project folder (projects/<name>/short1.json) to render that one.
 
 Parts go to out/<name>_parts/ without sound; finished parts are skipped on the next run. When all are there they are
 joined without re-encoding and the mixed audio is laid under them. If final.json changed since the parts were made,
@@ -12,7 +13,7 @@ if "--size" in args: i = args.index("--size"); size = int(args[i + 1]); del args
 if "--concurrency" in args: i = args.index("--concurrency"); conc = int(args[i + 1]); del args[i:i + 2]   # 1 when Chrome runs out of memory on heavy fire shots
 if len(args) != 2: sys.exit(__doc__)
 proj, out = args
-final = os.path.join(proj, "final.json").replace("\\", "/")
+final = (proj if proj.endswith(".json") else os.path.join(proj, "final.json")).replace("\\", "/")
 fin = json.load(open(final, encoding="utf-8"))
 total = sum(s["frames"] for s in fin["shots"]["shots"])
 audio = os.path.join("public", fin["audio"])

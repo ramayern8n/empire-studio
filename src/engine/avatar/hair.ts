@@ -1,7 +1,7 @@
 // Hair and hats: separate faceted low-poly meshes sitting on the head (head: radius 0.6, height 1.2, origin at the chin).
 import * as THREE from "three";
 
-export type HairStyle = "sidePart" | "bob" | "long" | "ponytail" | "tufts" | "bun" | "curly" | "spikyTop" | "bald" | "beanie" | "rainHat" | "bakerHat" | "messy" | "backwardsCap";
+export type HairStyle = "sidePart" | "bob" | "long" | "ponytail" | "tufts" | "bun" | "curly" | "spikyTop" | "bald" | "beanie" | "rainHat" | "bakerHat" | "messy" | "backwardsCap" | "crop" | "swoop" | "quiff" | "updo" | "short" | "brimHat" | "policeCap" | "fade" | "manBun" | "dreads" | "baconHair" | "forwardCap" | "hardHat";
 
 /** extras for hat styles: hat colour and an optional printed monogram (backwardsCap: on the front panel, which faces back, and small above the snapback) */
 export type HatOpts = { hat?: string; logo?: { text: string; color: string; outline?: string } };

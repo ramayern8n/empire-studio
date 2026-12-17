@@ -48,7 +48,7 @@ const logoPatch = (grp: THREE.Group, opts: HatOpts, side: 1 | -1, width: number,
   }
 };
 
-const capParts = (grp: THREE.Group, opts: HatOpts) => {
+export const capParts = (grp: THREE.Group, opts: HatOpts) => {
   const color = opts.hat ?? "#5a1d96";
   const fabric = cloth(color, "cap"); fabric.side = THREE.DoubleSide;
   const dark = matte({ color: shade(color, -0.07), roughness: 0.85 });
@@ -157,5 +157,52 @@ export const buildDetailedCapHair = (color: string, opts: HatOpts = {}) => {
   capParts(grp, opts);
   // hair and cap throw no shadow: bangs shadows cut across the eyes and made the face hard to read
   grp.traverse((o) => { o.castShadow = false; });
+  return grp;
+};
+
+/** Brian-grade 6-panel stitched baseball cap worn FORWARDS (curved peak + embroidered logo in front, snapback arch in back)
+ *  with sleek sculpted chestnut bangs, side locks & nape locks peeking cleanly underneath — built for KreekCraft! */
+export const buildForwardCapHair = (color: string, opts: HatOpts = {}) => {
+  const grp = new THREE.Group();
+  const hair = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.58, metalness: 0, side: THREE.DoubleSide });
+  const solid = matte({ color: shade(color, -0.05), roughness: 0.72 });
+
+  // Clean dark-brown hair mass underneath sides & back (tucked cleanly inside crown, zero top poke!)
+  mesh(grp, rblock(1.42, 0.72, 0.80, 0.30, 6), solid, [0, 0.74, -0.22]);
+
+  const rnd = seeded(17);
+  const put = ([root, ctrl, tip, w]: L, tone: number) => mesh(grp, lock(root, ctrl, tip, w, color, tone), hair);
+
+  // Subtle swept bangs peeking right under the front curved visor (strictly above brows & eyes!)
+  const FWD_BANGS: L[] = [
+    [[0.18, 1.06, 0.52], [-0.14, 1.01, 0.69], [-0.36, 0.92, 0.64], 0.12],
+    [[0.04, 1.06, 0.54], [0.02, 1.00, 0.68], [-0.10, 0.93, 0.64], 0.10],
+    [[-0.08, 1.06, 0.54], [0.16, 1.00, 0.68], [0.24, 0.92, 0.64], 0.11],
+    [[-0.24, 1.04, 0.50], [-0.52, 0.94, 0.64], [-0.58, 0.78, 0.58], 0.12],
+    [[0.26, 1.04, 0.50], [0.54, 0.94, 0.64], [0.58, 0.78, 0.58], 0.12],
+  ];
+  FWD_BANGS.forEach((l, i) => put(l, [0.015, -0.01, 0.01, 0.025, 0.02][i % 5]));
+
+  // Neat side tufts below the cap band (left & right)
+  for (const s of [-1, 1]) {
+    put([[s * 0.64, 1.00, 0.28], [s * 0.78, 0.76, 0.32], [s * 0.74, 0.58, 0.36], 0.13], 0.01);
+    put([[s * 0.66, 0.98, 0.04], [s * 0.80, 0.72, 0.06], [s * 0.76, 0.54, 0.10], 0.14], -0.015);
+    put([[s * 0.62, 0.96, -0.22], [s * 0.78, 0.70, -0.24], [s * 0.74, 0.52, -0.20], 0.14], 0.02);
+  }
+  // Tidy layered nape locks across the back under the snapback arch
+  for (let i = 0; i < 7; i++) {
+    const phi = Math.PI + ((i / 6) - 0.5) * 2.1;
+    const at = (a: number, k: number, y: number): V3 => [Math.sin(a) * 0.72 * k, y, -0.06 + Math.cos(a) * 0.60 * k];
+    put([at(phi, 0.96, 1.02), at(phi, 1.12, 0.76), at(phi, 1.08, 0.52 + (i % 2) * 0.05), 0.18], (i % 3 - 1) * 0.015);
+  }
+
+  // Exact Brian 6-panel stitched cap rotated 180 deg around Y -> curved peak & big embroidered front logo face +Z!
+  const capGrp = new THREE.Group();
+  capParts(capGrp, opts);
+  capGrp.rotation.y = Math.PI;
+  capGrp.position.set(0, 0.02, -0.03);
+  grp.add(capGrp);
+
+  grp.traverse((o) => { o.castShadow = false; o.receiveShadow = false; });
   return grp;
 };

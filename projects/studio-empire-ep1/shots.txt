@@ -1,0 +1,230 @@
+000 0:00.0 [brian] a01 brian: [screaming] No! Not the studio!
+001 0:02.6 [brian] 
+002 0:03.4 [brian] 
+003 0:05.2 [brian] a02 brian: Okay. Pause. That wrecking ball? That's about to be my fault.
+004 0:07.8 [brian] 
+005 0:09.9 [brian] a03 brian: Let's go back twenty-four hours.
+006 0:12.3 [] 
+007 0:14.4 [brian,josh,nana] a04 brian: This is my studio. Please don't laugh.
+008 0:17.4 [brian,josh,nana] a05 josh: Is that a door, or a piece of one?
+009 0:20.7 [brian] a06 brian: It's a door. Mostly.
+010 0:22.6 [brian,josh,nana] a07 brian: And this is my nana. She's my whole crew.
+011 0:25.6 [brian,josh,nana] a08 nana: I brought snacks and my telephone. I think it has a camera.
+012 0:30.1 [] a09 brian: Across the street is Kyle. Kyle has everything.
+013 0:34.0 [kyle] 
+014 0:35.8 [brian,josh,nana,kyle] a10 kyle: Morning, neighbor! Nice trash can.
+015 0:38.4 [brian,josh,nana,kyle] a11 brian: [shouting] It's a studio!
+016 0:39.8 [brian,josh,nana,kyle] a12 kyle: Is it? I almost threw a banana peel in it.
+017 0:42.7 [brian,josh,nana,kyle] a13 kyle: I've got a deal for you. Seven days.
+018 0:45.5 [brian,josh,nana,kyle] a14 kyle: Get more fans than me, and my golden camera is yours.
+019 0:49.8 [] 
+020 0:51.6 [brian,josh,nana,kyle] a15 kyle: Lose, and your trash can becomes my parking lot.
+021 0:55.0 [brian,josh,nana,kyle] a16 brian: [excited] Deal!
+022 0:55.9 [] 
+023 0:58.1 [] 
+024 0:59.9 [brian] 
+025 1:01.2 [brian,josh,nana,kyle] a17 nana: Brian... there's small print.
+026 1:04.3 [brian,josh,nana,kyle] a18 brian: Nobody reads the small print!
+027 1:06.2 [nana] a19 nana: It says... and you become his butler.
+028 1:09.5 [brian,josh,nana,kyle] a20 brian: [shouting] His what?!
+029 1:10.8 [brian,josh,nana,kyle] a21 kyle: Bring white gloves.
+030 1:12.9 [] 
+031 1:14.1 [] 
+032 1:15.2 [] 
+033 1:16.3 [] 
+034 1:17.5 [brian,kyle] a22 brian: Fans: me, zero. Kyle, one million. Easy, right?
+035 1:23.3 [brian] b01 brian: Step one. Make a movie.
+036 1:25.3 [brian] b02 brian: I had no money, no actors, and one box.
+037 1:28.5 [brian,josh] b03 brian: Josh! Get in the box.
+038 1:30.8 [brian,josh,nana] b04 josh: Why is the box a dragon?
+039 1:33.4 [brian,josh] b05 brian: Because I drew teeth on it!
+040 1:35.4 [josh] b06 josh: Fair.
+041 1:36.8 [brian,nana] b07 brian: Nana, point the phone at the dragon.
+042 1:39.0 [nana] b08 nana: Which end is the front?
+043 1:40.9 [brian] b09 brian: [shouting] Action!
+044 1:41.9 [josh] b10 josh: [roaring] Rawr! ... I can't see anything.
+045 1:43.3 [josh] 
+046 1:44.7 [brian,josh] b11 brian: Great! Dragons don't need eyes!
+047 1:47.1 [nana] b12 nana: It's so hot in here. I'll turn on the fan.
+048 1:50.8 [brian,josh] 
+049 1:52.1 [josh] 
+050 1:53.5 [josh] 
+051 1:54.6 [brian] 
+052 1:55.9 [brian] b13 brian: [shouting] Not that fan, Nana! Not that one!
+053 1:58.6 [brian,josh,nana] b14 josh: [screaming] Briaaaan!
+054 2:00.1 [brian] b15 brian: [shouting] Hold the city! Hold the city!
+055 2:02.3 [josh] b16 josh: Is the dragon supposed to be on fire?!
+056 2:05.9 [brian] b17 brian: [shouting] What fire?!
+057 2:07.1 [brian,josh,nana] b18 brian: [screaming] Cut! Cut! Cut!
+058 2:09.1 [nana] b19 nana: Oh, the little red light is still on. How cute.
+059 2:13.6 [brian,josh,nana] c01 brian: That was the worst movie in history.
+060 2:15.7 [brian,nana] c02 brian: Delete it. Delete it forever.
+061 2:17.7 [] c03 nana: Which button is delete?
+062 2:19.6 [] c04 brian: The red one. Not the green one.
+063 2:21.6 [nana] c05 nana: The green one is friendlier.
+064 2:23.5 [] 
+065 2:24.4 [brian] c06 brian: [screaming] Nana, no!
+066 2:26.1 [brian,josh,nana] c07 brian: She published it.
+067 2:28.0 [josh] 
+068 2:29.4 [josh] 
+069 2:30.9 [josh] 
+070 2:32.2 [] c08 josh: Three views. Ouch.
+071 2:34.4 [brian,josh] c09 josh: Three hundred. ... Brian?
+072 2:36.7 [josh] c10 josh: [shouting] Thirty thousand!
+073 2:38.7 [brian,josh,nana] c11 brian: [excited] They love the fire! They love the fire!
+074 2:41.6 [] 
+075 2:42.6 [] 
+076 2:43.6 [] 
+077 2:44.6 [brian] 
+078 2:45.6 [] 
+079 2:46.8 [kyle] 
+080 2:48.1 [brian] c12 brian: We made five hundred dollars. I knew exactly what to do.
+081 2:50.4 [brian] 
+082 2:52.0 [brian] c13 brian: I spent five hundred dollars.
+083 2:54.0 [brian] 
+084 2:55.3 [brian,josh] 
+085 2:56.7 [brian,nana] 
+086 2:58.0 [] c14 brian: Inside a pack is a star. Grey is bad. Gold is everything.
+087 3:03.1 [brian] c15 brian: Gold, gold, gold, gold...
+088 3:05.7 [] c16 josh: Grey.
+089 3:07.0 [] c17 brian: Green... blue... come on!
+090 3:09.7 [brian,josh] c18 josh: It stopped. Is it broken?
+091 3:12.7 [] c19 brian: Why is it shaking?!
+092 3:14.8 [] d01 brian: [excited] It's cracking! It's a legend!
+093 3:17.2 [] d02 brian: The sky went dark. The music went epic.
+094 3:20.4 [bert] d03 brian: [deflated] Common.
+095 3:22.1 [brian,josh] d04 josh: That is very common.
+096 3:24.4 [bert] d05 bert: Is this your sandwich?
+097 3:26.2 [josh] d06 josh: It was.
+098 3:27.6 [brian,josh,bert] d07 brian: Can you act?
+099 3:28.9 [bert] d08 bert: Nope.
+100 3:29.9 [brian] d09 brian: Dance? Sing? Anything?
+101 3:32.2 [bert] d10 bert: I can eat.
+102 3:33.6 [kyle,brian] d11 kyle: [laughs] Aww. You got a janitor!
+103 3:36.2 [kyle] d12 kyle: Watch a real pack. Legendary!
+104 3:39.8 [kyle] 
+105 3:41.0 [kyle] 
+106 3:42.2 [kyle] 
+107 3:43.4 [bert] 
+108 3:45.2 [brian,bert] d13 brian: By midnight, Kyle had a superstar. I had a man asleep in my chair.
+109 3:50.0 [brian] d14 brian: [sad] Maybe Kyle's right. Maybe I'm just a kid with a box.
+110 3:53.8 [brian,nana] d15 nana: A kid with a box made thirty thousand people smile.
+111 3:58.0 [brian] d16 brian: Yeah... one more try.
+112 4:00.3 [josh] d17 josh: [shouting] Brian! Look up!
+113 4:02.2 [brian] 
+114 4:03.3 [brian,bert] d18 bert: Kid.
+115 4:04.6 [bert] d19 bert: Roll the camera.
+116 4:06.4 [brian] d20 brian: [whispering] Who are you?
+117 4:08.0 [bert] e01 brian: Turns out, Bert was a stuntman. A really, really good one.
+118 4:10.1 [bert] 
+119 4:12.2 [brian,josh] e02 brian: Bert, jump over the avenue.
+120 4:14.2 [bert] e03 bert: Before or after lunch?
+121 4:16.5 [brian,bert,josh] 
+122 4:18.5 [brian] e04 brian: [shouting] Where did you learn that?!
+123 4:20.0 [bert] e05 bert: Don't ask about nineteen eighty-seven.
+124 4:22.7 [brian] e06 brian: Now over Kyle's limo!
+125 4:24.6 [bert] 
+126 4:26.4 [kyle] e07 kyle: [shouting] My limo!
+127 4:27.8 [bert] e08 josh: He's eating while he does it!
+128 4:31.1 [bert] e09 brian: Every stunt, more fans. Ten thousand. Fifty. A hundred and fifty thousand!
+129 4:37.0 [bert,brian,josh] 
+130 4:38.2 [bert,brian,josh] 
+131 4:39.7 [bert,brian,josh] 
+132 4:41.2 [josh] 
+133 4:42.2 [bert,brian,josh] 
+134 4:43.7 [bert] 
+135 4:45.6 [brian,josh] 
+136 4:46.6 [bert] 
+137 4:48.8 [bert] 
+138 4:50.8 [bert] 
+139 4:53.0 [bert] 
+140 4:54.2 [brian,bert,nana] e10 brian: So we went shopping. New camera. New lights. New roof.
+141 4:58.4 [brian,bert] 
+142 4:59.3 [brian,bert] 
+143 5:00.1 [brian,bert] 
+144 5:01.1 [nana] e11 nana: I picked the curtains.
+145 5:02.7 [brian,josh,bert] e12 brian: [excited] Level one! It has a door now!
+146 5:05.4 [kyle] e13 kyle: Cute door. It'd be a shame if someone borrowed your camera.
+147 5:09.6 [intern] 
+148 5:11.4 [brian,intern,bert] f01 intern: Yoink!
+149 5:12.6 [brian] f02 brian: [shouting] My camera!
+150 5:13.7 [intern] f03 intern: I am the Shadow Intern! Silent! Deadly! Unpaid!
+151 5:16.6 [intern] 
+152 5:19.1 [intern,brian,josh] f04 brian: Give it back!
+153 5:20.3 [intern] f05 intern: Mister Kyle pays me in exposure!
+154 5:23.0 [brian] f06 brian: That's not money!
+155 5:24.3 [intern] f07 intern: [crying] I know!
+156 5:26.7 [intern,brian,bert] 
+157 5:28.7 [bert] 
+158 5:30.1 [intern,brian] 
+159 5:31.9 [intern,brian] 
+160 5:33.7 [brian] 
+161 5:35.2 [intern,brian,josh,bert] f08 brian: We chased him through the backlot. And every set changes your clothes.
+162 5:39.2 [brian] f09 brian: Yee-haw?
+163 5:40.4 [brian,bert] f10 bert: Nice hat.
+164 5:41.8 [intern] f11 intern: You'll never catch me, cowboys!
+165 5:44.4 [brian,josh] 
+166 5:45.6 [brian,josh,intern] 
+167 5:47.2 [brian,josh,bert] 
+168 5:48.6 [intern] 
+169 5:49.6 [bert] 
+170 5:50.8 [brian,josh] f12 brian: Why am I in armor?!
+171 5:52.5 [josh] f13 josh: Why am I the princess?!
+172 5:55.0 [intern] f14 intern: To the castle!
+173 5:56.5 [bert] f15 bert: Kid. That castle is cardboard.
+174 5:59.4 [brian] f16 brian: What do you mean, cardboard?!
+175 6:01.4 [brian,josh] 
+176 6:03.8 [brian,bert] g01 brian: So here's the situation.
+177 6:05.5 [bert] g02 brian: On this side: Bert, hanging by two fingers.
+178 6:08.5 [] g03 brian: On that side: the camera. With every single stunt inside.
+179 6:12.2 [bert] 
+180 6:13.2 [bert] 
+181 6:14.2 [brian,josh] 
+182 6:15.2 [bert] 
+183 6:16.2 [brian] 
+184 6:17.2 [bert] 
+185 6:18.2 [bert] g04 bert: Get the camera, kid.
+186 6:19.8 [brian] g05 brian: What?!
+187 6:20.9 [bert] g06 bert: It's your dream. I'm just a common.
+188 6:23.9 [brian,bert] g07 brian: Seven days. The bet. The studio. All of it was in that camera.
+189 6:26.7 [brian,bert] 
+190 6:29.0 [brian] g08 brian: [serious] Nobody in my studio is common.
+191 6:31.5 [brian,bert] 
+192 6:33.9 [brian,bert] 
+193 6:36.5 [brian,bert] g09 brian: [sad] It's gone. All of it.
+194 6:39.0 [brian,josh] g10 josh: I'm really sorry, man.
+195 6:41.5 [nana] g11 nana: Sweetie? Is it bad if I was live?
+196 6:44.8 [brian] g12 brian: You were what?
+197 6:46.0 [nana] g13 nana: My finger was on the little button. The whole time.
+198 6:49.8 [brian,josh] g14 josh: Brian... two million people are watching.
+199 6:54.2 [intern] g15 intern: Can I still get paid in this?
+200 6:56.6 [brian,bert,nana,josh] h01 brian: That night, we had our first premiere. Red carpet by Nana.
+201 7:00.7 [brian] 
+202 7:01.8 [bert] 
+203 7:03.0 [brian] 
+204 7:04.1 [kyle] 
+205 7:05.2 [bert] 
+206 7:06.4 [bert] 
+207 7:07.5 [intern,brian,josh,bert] 
+208 7:08.4 [brian] 
+209 7:09.2 [brian,bert] 
+210 7:10.1 [intern] 
+211 7:11.0 [brian,josh] 
+212 7:11.8 [josh] 
+213 7:12.7 [nana] h02 nana: It's my living room rug.
+214 7:14.6 [brian,bert,nana,josh] h03 brian: Fans: me, four hundred thousand. Kyle, one million. Six days left.
+215 7:17.6 [brian,bert,nana,josh] 
+216 7:20.7 [brian,bert,kyle] h04 kyle: You saved the janitor. How sweet.
+217 7:23.7 [bert] h05 bert: Stuntman.
+218 7:25.1 [kyle] h06 kyle: Cute. Now watch this.
+219 7:27.7 [] h07 brian: What is that?
+220 7:29.2 [bert] h08 bert: [serious] Where did you get that?
+221 7:31.2 [brian,bert] h09 brian: I had never seen Bert scared. Not until that second.
+222 7:34.9 [kyle] h10 kyle: [whispering] Say hello to my new friend.
+223 7:37.3 [kyle] 
+224 7:39.2 [bert] h11 bert: Kid. Run.
+225 7:41.1 [brian] h12 brian: Day two is going to be a problem.
+226 7:44.2 [brian,bert] 
+227 7:45.5 [kyle] 
+228 7:46.7 [brian] 
+229 7:47.9 [] h13 brian: Build your own studio. Studio Empire. Coming soon, on Roblox.

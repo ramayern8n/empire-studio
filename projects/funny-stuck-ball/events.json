@@ -1,0 +1,151 @@
+{
+  "fps": 30,
+  "total_frames": 444,
+  "total_sec": 14.8,
+  "events": {
+    "josh_jump": {
+      "shot": "s1_jump_miss",
+      "local": 19,
+      "global": 19,
+      "sec": 0.6333
+    },
+    "josh_land": {
+      "shot": "s1_jump_miss",
+      "local": 43,
+      "global": 43,
+      "sec": 1.4333
+    },
+    "brian_watch_this": {
+      "shot": "s2_slipper_kick",
+      "local": 2,
+      "global": 62,
+      "sec": 2.0667
+    },
+    "slipper_kick": {
+      "shot": "s2_slipper_kick",
+      "local": 21,
+      "global": 81,
+      "sec": 2.7
+    },
+    "slipper_catch": {
+      "shot": "s2_slipper_kick",
+      "local": 35,
+      "global": 95,
+      "sec": 3.1667
+    },
+    "windup": {
+      "shot": "s2_slipper_kick",
+      "local": 48,
+      "global": 108,
+      "sec": 3.6
+    },
+    "throw1": {
+      "shot": "s3_smack_and_stick",
+      "local": 6,
+      "global": 135,
+      "sec": 4.5
+    },
+    "smack_kyle": {
+      "shot": "s3_smack_and_stick",
+      "local": 18,
+      "global": 147,
+      "sec": 4.9
+    },
+    "kyle_ow": {
+      "shot": "s3_smack_and_stick",
+      "local": 19,
+      "global": 148,
+      "sec": 4.9333
+    },
+    "slide1_stick": {
+      "shot": "s3_smack_and_stick",
+      "local": 38,
+      "global": 167,
+      "sec": 5.5667
+    },
+    "throw_slide2": {
+      "shot": "s4_pile_grows",
+      "local": 6,
+      "global": 195,
+      "sec": 6.5
+    },
+    "stick_slide2": {
+      "shot": "s4_pile_grows",
+      "local": 18,
+      "global": 207,
+      "sec": 6.9
+    },
+    "throw_bag": {
+      "shot": "s4_pile_grows",
+      "local": 33,
+      "global": 222,
+      "sec": 7.4
+    },
+    "stick_bag": {
+      "shot": "s4_pile_grows",
+      "local": 45,
+      "global": 234,
+      "sec": 7.8
+    },
+    "throw_bench": {
+      "shot": "s4_pile_grows",
+      "local": 58,
+      "global": 247,
+      "sec": 8.2333
+    },
+    "stick_bench": {
+      "shot": "s4_pile_grows",
+      "local": 69,
+      "global": 258,
+      "sec": 8.6
+    },
+    "kyle_wait_no": {
+      "shot": "s5_throw_kyle",
+      "local": 18,
+      "global": 282,
+      "sec": 9.4
+    },
+    "throw_kyle": {
+      "shot": "s5_throw_kyle",
+      "local": 36,
+      "global": 300,
+      "sec": 10.0
+    },
+    "kyle_stuck": {
+      "shot": "s5_throw_kyle",
+      "local": 54,
+      "global": 318,
+      "sec": 10.6
+    },
+    "rim_creak": {
+      "shot": "s6_ball_drops",
+      "local": 9,
+      "global": 345,
+      "sec": 11.5
+    },
+    "ball_pop": {
+      "shot": "s6_ball_drops",
+      "local": 13,
+      "global": 349,
+      "sec": 11.6333
+    },
+    "bounce1": {
+      "shot": "s6_ball_drops",
+      "local": 28,
+      "global": 364,
+      "sec": 12.1333
+    },
+    "bounce2": {
+      "shot": "s6_ball_drops",
+      "local": 40,
+      "global": 376,
+      "sec": 12.5333
+    },
+    "shock_sting": {
+      "shot": "s7_final_reaction",
+      "local": 16,
+      "global": 400,
+      "sec": 13.3333
+    }
+  }
+}

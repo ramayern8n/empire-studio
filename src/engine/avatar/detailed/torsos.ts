@@ -2,7 +2,7 @@
 // Fabric is painted at a fixed pixel density, so stripes and plaid squares keep their size on the front, sides and back.
 import * as THREE from "three";
 import type { CharacterDef } from "../../../schema/cast";
-import { cloth, matte, mesh, rblock, ribbon, shade, type V3 } from "./shapes";
+import { cloth, matte, mesh, paintInitials, rblock, ribbon, shade, type V3 } from "./shapes";
 
 type Torso = CharacterDef["outfit"]["torso"];
 type Face = "front" | "back" | "side";
@@ -64,11 +64,249 @@ const paint = (p: Torso, face: Face, off = 0, full = 0) => (g: Ctx, w: number, h
     knit(g, w, h, 0.025); folds(g, w, h, face === "side" ? 2 : 4, 0.08);
     if (face === "front") { const tw = 0.34 * w; g.fillStyle = p.strip; g.beginPath(); g.moveTo(w / 2 - tw / 2, 0); g.lineTo(w / 2 + tw / 2, 0); g.lineTo(w / 2 + tw / 2, h); g.lineTo(w / 2 - tw / 2, h); g.closePath(); g.fill(); knit(g, w, h, 0.02); g.fillStyle = "rgba(0,0,0,0.1)"; g.fillRect(w / 2 - tw / 2, 0, tw, 0.05 * h); }
     if (face === "back") { g.strokeStyle = "rgba(0,0,0,0.18)"; g.lineWidth = 2.5; g.beginPath(); g.moveTo(0, 0.17 * h); g.lineTo(w / 2, 0.27 * h); g.lineTo(w, 0.17 * h); g.stroke(); }
+  } else if (p.kind === "jersey") {
+    knit(g, w, h, 0.03); folds(g, w, h, face === "side" ? 2 : 4, 0.07);
+    const stripe = (x: number, sw: number, c: string) => { g.fillStyle = c; g.fillRect(x, 0, sw, h); };
+    if (face === "side") { stripe(w * 0.3, w * 0.14, p.trim); stripe(w * 0.5, w * 0.07, "#ffffff"); stripe(w * 0.62, w * 0.07, p.trim); }
+    else {
+      const l = p.letters, size = w * 0.46, y = h * (face === "front" ? 0.56 : 0.5);
+      paintInitials(g, l.text, w / 2 + 6, y + 9, size, l.outline ?? "#3a1060", l.outline ?? "#3a1060");
+      paintInitials(g, l.text, w / 2, y, size, l.color, "#ffffff");
+      for (const [dy, c] of [[0.82, p.trim], [0.875, "#ffffff"]] as const) { g.fillStyle = c; g.fillRect(0, h * dy, w, h * 0.035); }
+      if (face === "front") { // V neck
+        g.lineJoin = "miter"; for (const [lw, c] of [[w * 0.085, p.trim], [w * 0.03, "#ffffff"]] as const) { g.strokeStyle = c; g.lineWidth = lw; g.beginPath(); g.moveTo(w * 0.32, -4); g.lineTo(w / 2, h * 0.2); g.lineTo(w * 0.68, -4); g.stroke(); }
+      }
+    }
   } else if (p.kind === "coat") {
     knit(g, w, h, 0.025); folds(g, w, h, face === "side" ? 2 : 4, 0.08);
     g.fillStyle = "rgba(0,0,0,0.3)"; if (face === "front") g.fillRect(w / 2 - 1.5, 0, 3, h); // front seam
-  } else { // plain
+  } else if (p.kind === "police") {
+    twill(g, w, h); folds(g, w, h, face === "side" ? 2 : 4, 0.08);
+    if (face === "front") {
+      // Crisp button placket down center
+      g.fillStyle = "rgba(0,0,0,0.22)"; g.fillRect(w * 0.46, 0, w * 0.08, h);
+      g.strokeStyle = "rgba(255,255,255,0.08)"; g.lineWidth = 2;
+      g.strokeRect(w * 0.46, 0, w * 0.08, h);
+      // Twin buttoned chest pockets
+      for (const px of [w * 0.11, w * 0.61]) {
+        g.fillStyle = "rgba(0,0,0,0.16)"; g.fillRect(px, h * 0.34, w * 0.28, h * 0.28);
+        g.strokeStyle = "rgba(255,255,255,0.12)"; g.lineWidth = 2; g.strokeRect(px, h * 0.34, w * 0.28, h * 0.28);
+        // Pointed pocket flap
+        g.fillStyle = "rgba(255,255,255,0.06)";
+        g.beginPath(); g.moveTo(px, h * 0.34); g.lineTo(px + w * 0.28, h * 0.34);
+        g.lineTo(px + w * 0.28, h * 0.41); g.lineTo(px + w * 0.14, h * 0.45); g.lineTo(px, h * 0.41); g.closePath(); g.fill();
+        g.strokeStyle = "rgba(0,0,0,0.28)"; g.stroke();
+      }
+      // Brass nametag above viewer's left / wearer's right pocket
+      const tag = p.tag ?? "OFFICER";
+      g.fillStyle = "#14161c"; g.fillRect(w * 0.105, h * 0.23, w * 0.30, h * 0.082);
+      g.strokeStyle = p.badge ?? "#f2c23a"; g.lineWidth = 3; g.strokeRect(w * 0.105, h * 0.23, w * 0.30, h * 0.082);
+      g.fillStyle = p.badge ?? "#f8d45c"; g.font = `900 ${Math.round(h * 0.046)}px Arial`;
+      g.textAlign = "center"; g.textBaseline = "middle";
+      g.fillText(tag, w * 0.255, h * 0.273);
+    } else if (face === "back") {
+      // Crisp "POLICE" stencil across upper back
+      g.fillStyle = "rgba(244,246,252,0.88)"; g.font = `900 ${Math.round(w * 0.17)}px Arial`;
+      g.textAlign = "center"; g.textBaseline = "middle";
+      g.fillText("POLICE", w / 2, h * 0.30);
+    }
+  } else if (p.kind === "soccer") {
+    // Optional iconic vertical stripes (e.g. Argentina #10 Messi sky-blue & white!)
+    if (p.stripe2 && face !== "side") {
+      g.fillStyle = p.stripe2;
+      const bw = w / 5;
+      g.fillRect(bw * 0.5, 0, bw, h);
+      g.fillRect(bw * 2.0, 0, bw, h);
+      g.fillRect(bw * 3.5, 0, bw, h);
+    }
+    // Sleek athletic micro-mesh polyester knit + subtle vertical folds
+    knit(g, w, h, 0.022);
+    folds(g, w, h, face === "side" ? 2 : 4, 0.055);
+    const accent = p.accent ?? p.trim;
+    const numCol = p.numberColor ?? "#ffffff";
+    const numOut = p.numberOutline ?? shade(p.color, -0.35);
+    if (face === "side") {
+      // Sleek tapered athletic side-panel stripes
+      g.fillStyle = p.trim; g.fillRect(w * 0.38, 0, w * 0.12, h);
+      g.fillStyle = accent; g.fillRect(w * 0.54, 0, w * 0.06, h);
+    } else if (face === "front") {
+      // Subtle tonal diagonal chest sheen stripes (modern pro jersey weave)
+      g.fillStyle = "rgba(255,255,255,0.045)";
+      for (let sx = -h; sx < w; sx += w * 0.14) {
+        g.beginPath(); g.moveTo(sx, h); g.lineTo(sx + w * 0.06, h); g.lineTo(sx + h * 0.32 + w * 0.06, 0); g.lineTo(sx + h * 0.32, 0); g.closePath(); g.fill();
+      }
+      // Crisp V-neck athletic collar print
+      g.lineJoin = "round";
+      g.strokeStyle = p.trim; g.lineWidth = w * 0.075;
+      g.beginPath(); g.moveTo(w * 0.30, -4); g.lineTo(w * 0.5, h * 0.16); g.lineTo(w * 0.70, -4); g.stroke();
+      g.strokeStyle = accent; g.lineWidth = w * 0.024;
+      g.beginPath(); g.moveTo(w * 0.33, -4); g.lineTo(w * 0.5, h * 0.13); g.lineTo(w * 0.67, -4); g.stroke();
+      // Embroidered team shield crest on wearer's left chest (viewer right)
+      const cx = w * 0.75, cy = h * 0.255, cr = w * 0.095;
+      g.save();
+      g.fillStyle = p.crest ?? accent;
+      g.beginPath();
+      g.moveTo(cx, cy - cr); g.lineTo(cx + cr * 0.85, cy - cr * 0.62);
+      g.quadraticCurveTo(cx + cr * 0.85, cy + cr * 0.55, cx, cy + cr * 1.05);
+      g.quadraticCurveTo(cx - cr * 0.85, cy + cr * 0.55, cx - cr * 0.85, cy - cr * 0.62);
+      g.closePath(); g.fill();
+      g.strokeStyle = p.trim; g.lineWidth = Math.max(2, w * 0.014); g.stroke();
+      // Mini stylized gold star above crest + diagonal sash inside shield
+      g.fillStyle = "#f8ca36";
+      g.beginPath(); g.arc(cx, cy - cr * 1.24, cr * 0.22, 0, Math.PI * 2); g.fill();
+      g.fillStyle = p.trim; g.fillRect(cx - cr * 0.42, cy - cr * 0.16, cr * 0.84, cr * 0.26);
+      g.restore();
+      // Subtle athletic sponsor/kit mark on wearer's right chest (viewer left)
+      g.fillStyle = p.trim;
+      g.beginPath();
+      g.moveTo(w * 0.17, h * 0.265); g.quadraticCurveTo(w * 0.25, h * 0.225, w * 0.34, h * 0.245);
+      g.quadraticCurveTo(w * 0.25, h * 0.265, w * 0.17, h * 0.285); g.closePath(); g.fill();
+      // Bold, crisp straight athletic chest number ("10" / "9") aligned on a clean pro sports baseline!
+      const numSize = Math.round(p.number.length >= 2 ? w * 0.36 : w * 0.40);
+      const ny = h * 0.61;
+      g.save();
+      g.font = `900 ${numSize}px Impact, 'Arial Black', sans-serif`;
+      g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
+      g.fillStyle = "rgba(0,0,0,0.22)"; g.fillText(p.number, w / 2 + 5, ny + 6);
+      g.lineWidth = Math.max(8, numSize * 0.085); g.strokeStyle = numOut; g.strokeText(p.number, w / 2, ny);
+      g.fillStyle = numCol; g.fillText(p.number, w / 2, ny);
+      g.restore();
+      // Thin lower athletic hem trim
+      g.fillStyle = p.trim; g.fillRect(0, h * 0.90, w, h * 0.025);
+    } else { // back: giant straight pro jersey number + collar stripe
+      g.fillStyle = p.trim; g.fillRect(w * 0.30, 0, w * 0.40, h * 0.055);
+      const numSize = Math.round(p.number.length >= 2 ? w * 0.46 : w * 0.52);
+      const ny = h * 0.54;
+      g.save();
+      g.font = `900 ${numSize}px Impact, 'Arial Black', sans-serif`;
+      g.textAlign = "center"; g.textBaseline = "middle"; g.lineJoin = "round";
+      g.fillStyle = "rgba(0,0,0,0.22)"; g.fillText(p.number, w / 2 + 6, ny + 7);
+      g.lineWidth = Math.max(9, numSize * 0.085); g.strokeStyle = numOut; g.strokeText(p.number, w / 2, ny);
+      g.fillStyle = numCol; g.fillText(p.number, w / 2, ny);
+      g.restore();
+      g.fillStyle = p.trim; g.fillRect(0, h * 0.90, w, h * 0.025);
+    }
+  } else if (p.kind === "kimono") {
+    // Traditional heavyweight woven sashiko karate/kung-fu gi fabric!
+    twill(g, w, h); folds(g, w, h, face === "side" ? 2 : 5, 0.13);
+    // Subtle diamond quilted gi weave texture across upper chest & back
+    g.strokeStyle = "rgba(255,255,255,0.055)";
+    g.lineWidth = 1.5;
+    for (let k = -h; k < w + h; k += 18) {
+      g.beginPath(); g.moveTo(k, 0); g.lineTo(k + h * 0.55, h * 0.55); g.stroke();
+      g.beginPath(); g.moveTo(k, h * 0.55); g.lineTo(k + h * 0.55, 0); g.stroke();
+    }
+    const trim = p.trim ?? "#f5f1e6";
+    const acc = p.accent ?? "#f2ba2c";
+    if (face === "front") {
+      // Crisp traditional ivory-white inner juban collar V-opening
+      g.fillStyle = trim;
+      g.beginPath();
+      g.moveTo(w * 0.30, 0);
+      g.lineTo(w * 0.70, 0);
+      g.lineTo(w * 0.50, h * 0.42);
+      g.closePath();
+      g.fill();
+      // Asymmetrical traditional kimono wrap (wearer's left lapel crossing cleanly over right down to waist!)
+      g.strokeStyle = trim;
+      g.lineWidth = Math.max(8, w * 0.042);
+      g.beginPath();
+      g.moveTo(w * 0.28, 0); g.lineTo(w * 0.56, h * 0.52);
+      g.moveTo(w * 0.72, 0); g.lineTo(w * 0.34, h * 0.76);
+      g.stroke();
+      // Crisp golden master trim stripe bordering the white kimono collar!
+      g.strokeStyle = acc;
+      g.lineWidth = Math.max(3, w * 0.015);
+      g.beginPath();
+      g.moveTo(w * 0.24, 0); g.lineTo(w * 0.53, h * 0.54);
+      g.moveTo(w * 0.76, 0); g.lineTo(w * 0.37, h * 0.79);
+      g.stroke();
+      // Embroidered golden martial-arts dojo crest (sun-ring & kanji-style emblem) on chest
+      const cx = w * 0.78, cy = h * 0.36, cr = w * 0.088;
+      g.strokeStyle = acc; g.lineWidth = 4;
+      g.beginPath(); g.arc(cx, cy, cr, 0, Math.PI * 2); g.stroke();
+      g.fillStyle = acc;
+      g.beginPath(); g.arc(cx, cy, cr * 0.34, 0, Math.PI * 2); g.fill();
+    } else if (face === "back") {
+      // Crisp embroidered golden dojo master emblem centered on upper back!
+      const cx = w * 0.5, cy = h * 0.34, cr = w * 0.16;
+      g.strokeStyle = acc; g.lineWidth = 5;
+      g.beginPath(); g.arc(cx, cy, cr, 0, Math.PI * 2); g.stroke();
+      g.strokeStyle = trim; g.lineWidth = 2.5;
+      g.beginPath(); g.arc(cx, cy, cr * 0.72, 0, Math.PI * 2); g.stroke();
+      g.fillStyle = acc;
+      g.beginPath(); g.arc(cx, cy, cr * 0.28, 0, Math.PI * 2); g.fill();
+    }
+  } else if (p.kind === "hoodie") {
+    knit(g, w, h, 0.025); folds(g, w, h, face === "side" ? 2 : 4, 0.08);
+    if (face === "front" && p.letters) {
+      // Subtle embroidered mini-crest on wearer's left chest (small & chic, clears drawstrings cleanly)
+      const cx = w * 0.77, cy = h * 0.29, r = w * 0.105;
+      const outline = p.letters.outline ?? "#521179";
+      g.save();
+      g.fillStyle = outline;
+      g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill();
+      g.strokeStyle = p.letters.color;
+      g.lineWidth = Math.max(2, w * 0.011);
+      g.beginPath(); g.arc(cx, cy, r * 0.87, 0, Math.PI * 2); g.stroke();
+      paintInitials(g, p.letters.text, cx, cy + r * 0.05, r * 0.96, p.letters.color, outline);
+      // Tiny cute 4-point sparkle accent beside the crest
+      const sx = cx + r * 0.92, sy = cy - r * 0.82, sr = r * 0.28;
+      g.fillStyle = p.letters.color;
+      g.beginPath();
+      g.moveTo(sx, sy - sr); g.quadraticCurveTo(sx, sy, sx + sr, sy);
+      g.quadraticCurveTo(sx, sy, sx, sy + sr); g.quadraticCurveTo(sx, sy, sx - sr, sy);
+      g.quadraticCurveTo(sx, sy, sx, sy - sr); g.fill();
+      g.restore();
+    }
+  } else { // plain (with optional iconic prints: MrBeast cyan panther tee, c00lkidd classic red text!)
     knit(g, w, h, 0.02); folds(g, w, h, face === "side" ? 2 : 4, 0.09);
+    if (p.kind === "plain" && p.print === "mrbeast" && face === "front") {
+      // Iconic MrBeast cyan roaring panther silhouette + hot-pink lightning eye bolt!
+      const cx = w * 0.50, cy = h * 0.50, r = w * 0.25;
+      g.save();
+      // Cyan panther head polygon
+      g.fillStyle = "#32d4f5";
+      g.beginPath();
+      g.moveTo(cx - r * 0.92, cy - r * 0.65); // back ear
+      g.lineTo(cx - r * 0.22, cy - r * 0.85); // crown
+      g.lineTo(cx + r * 0.42, cy - r * 0.58); // brow
+      g.lineTo(cx + r * 0.98, cy - r * 0.10); // snout tip
+      g.lineTo(cx + r * 0.78, cy + r * 0.16); // upper lip
+      g.lineTo(cx + r * 0.28, cy + r * 0.12); // mouth roof
+      g.lineTo(cx + r * 0.72, cy + r * 0.52); // lower jaw
+      g.lineTo(cx + r * 0.22, cy + r * 0.85); // chin
+      g.lineTo(cx - r * 0.42, cy + r * 0.62); // cheek
+      g.lineTo(cx - r * 0.72, cy + r * 0.05);
+      g.closePath();
+      g.fill();
+      g.strokeStyle = "#082032"; g.lineWidth = Math.max(4, w * 0.014); g.stroke();
+      // White fangs in open roaring mouth
+      g.fillStyle = "#ffffff";
+      g.beginPath(); g.moveTo(cx + r * 0.52, cy + r * 0.14); g.lineTo(cx + r * 0.60, cy + r * 0.34); g.lineTo(cx + r * 0.68, cy + r * 0.14); g.closePath(); g.fill();
+      g.beginPath(); g.moveTo(cx + r * 0.36, cy + r * 0.48); g.lineTo(cx + r * 0.46, cy + r * 0.30); g.lineTo(cx + r * 0.54, cy + r * 0.50); g.closePath(); g.fill();
+      // Iconic hot-pink lightning bolt streaking across panther eye!
+      g.fillStyle = "#ff2e82";
+      g.beginPath();
+      g.moveTo(cx - r * 1.05, cy - r * 0.12);
+      g.lineTo(cx + r * 0.15, cy - r * 0.42);
+      g.lineTo(cx + r * 0.02, cy - r * 0.22);
+      g.lineTo(cx + r * 0.58, cy - r * 0.28);
+      g.lineTo(cx - r * 0.18, cy + r * 0.04);
+      g.lineTo(cx - r * 0.05, cy - r * 0.14);
+      g.closePath();
+      g.fill();
+      g.restore();
+    } else if (p.kind === "plain" && p.print === "c00lkidd" && face === "front") {
+      // Classic creepy c00lkidd chest graffiti: "team c00lkidd / join today!"
+      g.save();
+      g.fillStyle = "rgba(18, 4, 4, 0.88)";
+      g.textAlign = "center"; g.textBaseline = "middle";
+      g.font = `700 ${Math.round(w * 0.135)}px 'Comic Sans MS', 'Trebuchet MS', sans-serif`;
+      g.fillText("team c00lkidd", w * 0.50, h * 0.40);
+      g.fillText("join today!", w * 0.50, h * 0.60);
+      g.restore();
+    }
   }
 };
 
@@ -114,8 +352,19 @@ export const sleeveCloth = (def: CharacterDef, w: number, h: number, topY: numbe
 export const buildOtherTorso = (def: CharacterDef, f: Frame) => {
   const grp = new THREE.Group(), p = def.outfit.torso, color = p.color;
   const { hipY, top, w, d } = f, h = top - hipY, midY = hipY + h / 2, front = d / 2;
-  const fabric = (face: Face) => cloth(color, `${JSON.stringify(p)}|${face}`, Math.round((face === "side" ? d : w) * PX), Math.round(h * PX), paint(p, face));
-  const topM = matte({ color });
+  const fabric = (face: Face) => {
+    const m = cloth(color, `${JSON.stringify(p)}|${face}`, Math.round((face === "side" ? d : w) * PX), Math.round(h * PX), paint(p, face));
+    if (p.kind === "soccer" || p.kind === "kimono") {
+      return new THREE.MeshPhysicalMaterial({
+        map: m.map, bumpMap: m.map, bumpScale: 0.015,
+        roughness: p.kind === "kimono" ? 0.62 : 0.56, metalness: 0.02,
+        sheen: 0.16, sheenRoughness: 0.68,
+        sheenColor: new THREE.Color(color).offsetHSL(0, 0.02, 0.16),
+      });
+    }
+    return m;
+  };
+  const topM = p.kind === "soccer" || p.kind === "kimono" ? new THREE.MeshPhysicalMaterial({ color, roughness: 0.60, metalness: 0.02 }) : matte({ color });
   mesh(grp, rblock(w, h, d, 0.075), [fabric("side"), fabric("side"), topM, topM, fabric("front"), fabric("back")], [0, midY, 0]);
 
   const ribs = (c: string, key: string) => cloth(c, key, 256, 64, (g, tw, th) => knit(g, tw, th, 0.12));
@@ -129,11 +378,45 @@ export const buildOtherTorso = (def: CharacterDef, f: Frame) => {
     mesh(grp, ribbon(path, out, 0.19, 0.08, 96), cloth(c, "collar", 128, 128, (g, tw, th) => twill(g, tw, th)));
   };
 
-  if (p.kind === "plain") {
+  if (p.kind === "hoodie") {
+    const rib = shade(color, -0.015), edge = matte({ color: shade(color, 0.07), roughness: 0.9 });
+    hemBand(rib, 0.24, 0.045);
+    // kangaroo pocket: a panel that narrows upward, with a lit seam so it reads on black cloth
+    const shape = new THREE.Shape([[-0.62, 0], [0.62, 0], [0.62, 0.2], [0.4, 0.55], [-0.4, 0.55], [-0.62, 0.2]].map(([x, y]) => new THREE.Vector2(x, y)));
+    mesh(grp, new THREE.ExtrudeGeometry(shape, { depth: 0.05, bevelEnabled: false }), cloth(shade(color, 0.018), "kanga", 64, 64, (g, tw, th) => knit(g, tw, th, 0.03)), [0, hipY + 0.25, front - 0.012]);
+    for (const s of [-1, 1]) mesh(grp, rblock(0.02, 0.43, 0.02, 0.008), edge, [s * 0.51, hipY + 0.62, front + 0.04], [0, 0, s * 0.56]);
+    mesh(grp, rblock(0.8, 0.02, 0.02, 0.008), edge, [0, hipY + 0.8, front + 0.04]);
+    // the hood lying down the back, and its thick rolled edge round the neck
+    mesh(grp, rblock(1.12, 0.62, 0.34, 0.16), cloth(shade(color, 0.085), "hood", 256, 128, (g, tw, th) => { knit(g, tw, th, 0.03); g.fillStyle = "rgba(0,0,0,0.25)"; g.fillRect(tw / 2 - 2, 0, 4, th); }), [0, top - 0.24, -front - 0.1]);
+    const path: V3[] = [[-0.13, 3.72, front + 0.04], [-0.36, 3.9, front + 0.06], [-0.56, 4.0, 0.24], [-0.6, 4.03, -0.2], [-0.38, 4.05, -0.52], [0, 4.05, -0.6], [0.38, 4.05, -0.52], [0.6, 4.03, -0.2], [0.56, 4.0, 0.24], [0.36, 3.9, front + 0.06], [0.13, 3.72, front + 0.04]];
+    const out: V3[] = [[0, 0.15, 1], [-0.1, 0.45, 1], [-0.45, 1, 0.5], [-0.55, 1, -0.2], [-0.25, 0.8, -0.75], [0, 0.55, -1], [0.25, 0.8, -0.75], [0.55, 1, -0.2], [0.45, 1, 0.5], [0.1, 0.45, 1], [0, 0.15, 1]];
+    mesh(grp, ribbon(path, out, 0.24, 0.15, 96), cloth(shade(color, 0.075), "hoodrim", 256, 64, (g, tw, th) => knit(g, tw, th, 0.05)));
+    // drawstrings with metal tips
+    const cord = matte({ color: p.cord, roughness: 0.7, emissive: new THREE.Color(p.cord), emissiveIntensity: 0.12 }), tip = matte({ color: "#c9ced6", roughness: 0.3, metalness: 0.7 });
+    for (const [s, low] of [[-1, 2.98], [1, 3.14]] as const) {
+      const pts = [[s * 0.14, 3.74, front + 0.12], [s * 0.19, 3.55, front + 0.085], [s * 0.21, (3.55 + low) / 2, front + 0.06], [s * 0.19, low, front + 0.065]].map((q) => new THREE.Vector3(...(q as V3)));
+      mesh(grp, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 24, 0.028, 8), cord);
+      mesh(grp, new THREE.CylinderGeometry(0.038, 0.038, 0.15, 10), tip, [s * 0.19, low - 0.07, front + 0.065]);
+    }
+  } else if (p.kind === "plain") {
     hemBand(shade(color, -0.03));
     crew(shade(color, -0.04));
     // stitched seam along the hem and a seam down each side of the chest
     mesh(grp, rblock(w + 0.005, 0.012, d + 0.005, 0.005), matte({ color: shade(color, -0.12) }), [0, hipY + 0.17, 0]);
+  } else if (p.kind === "jersey") {
+    hemBand(shade(color, -0.03));
+  } else if (p.kind === "soccer") {
+    const trimM = new THREE.MeshPhysicalMaterial({ color: p.trim, roughness: 0.54, metalness: 0.02 });
+    const hemM = new THREE.MeshPhysicalMaterial({ color: shade(color, -0.02), roughness: 0.56 });
+    mesh(grp, rblock(w + 0.03, 0.12, d + 0.03, 0.04), hemM, [0, hipY + 0.06, 0]);
+    // Sleek raised athletic crew/V collar rim
+    mesh(grp, new THREE.TorusGeometry(1, 0.085, 10, 40), trimM, [0, top + 0.012, 0], [Math.PI / 2, 0, 0], [0.54, 0.41, 1]);
+    // Crisp shoulder accent stripes along top of shoulders
+    for (const sx of [-1, 1]) {
+      for (const dz of [-0.12, 0.12]) {
+        mesh(grp, rblock(0.38, 0.025, 0.055, 0.01), trimM, [sx * 0.58, top + 0.008, dz]);
+      }
+    }
   } else if (p.kind === "stripes") {
     hemBand(color);
     crew(color);
@@ -226,6 +509,77 @@ export const buildOtherTorso = (def: CharacterDef, f: Frame) => {
       mesh(grp, rblock(0.34, 0.22, 0.026, 0.01), cloth(shade(color, -0.03), "pocket", 128, 128, (g, tw, th) => knit(g, tw, th, 0.03)), [s * 0.5, hipY + 0.28, z + 0.005]);
     }
     mesh(grp, rblock(w + 0.07, 0.2, d + 0.07, 0.06), cloth(color, "skirt", 256, 64, (g, tw, th) => knit(g, tw, th, 0.03)), [0, hipY + 0.1, 0]);
+  } else if (p.kind === "police") {
+    const badgeHex = p.badge ?? "#f2be32", beltHex = p.belt ?? "#16181e", z = front + 0.015;
+    const goldMat = new THREE.MeshPhysicalMaterial({ color: badgeHex, roughness: 0.22, metalness: 0.85 });
+    const leatherMat = new THREE.MeshPhysicalMaterial({ color: beltHex, roughness: 0.42, clearcoat: 0.22 });
+    const silverMat = new THREE.MeshPhysicalMaterial({ color: "#cfd6e0", roughness: 0.2, metalness: 0.88 });
+    standCollar(shade(color, 0.03));
+    // Crisp dark navy uniform tie hanging from collar
+    const tieMat = matte({ color: "#0c1220", roughness: 0.62 });
+    mesh(grp, rblock(0.14, 0.14, 0.045, 0.02), tieMat, [0, top - 0.14, z + 0.015]);
+    mesh(grp, rblock(0.11, 0.82, 0.03, 0.012), tieMat, [0, top - 0.58, z + 0.008]);
+    // Metallic shirt placket buttons & pocket buttons
+    for (const y of [top - 0.42, top - 0.72, top - 1.02]) ball(0, y, z + 0.025, 0.028, badgeHex);
+    for (const sx of [-1, 1]) ball(sx * 0.4, top - 0.62, z + 0.015, 0.026, badgeHex);
+    // Shoulder epaulets with gold snap buttons
+    for (const sx of [-1, 1]) {
+      mesh(grp, rblock(0.46, 0.04, 0.24, 0.012), cloth(shade(color, -0.06), "epaulet"), [sx * 0.52, top + 0.02, 0]);
+      mesh(grp, new THREE.SphereGeometry(0.035, 10, 8), goldMat, [sx * 0.36, top + 0.045, 0]);
+    }
+    // 3D Metallic Gold 6-point Officer Badge on wearer's left chest (+x)
+    const star = new THREE.Shape();
+    for (let i = 0; i < 12; i++) {
+      const a = (i / 12) * Math.PI * 2 - Math.PI / 2;
+      const r = i % 2 === 0 ? 0.19 : 0.105;
+      if (i === 0) star.moveTo(Math.cos(a) * r, Math.sin(a) * r);
+      else star.lineTo(Math.cos(a) * r, Math.sin(a) * r);
+    }
+    star.closePath();
+    mesh(grp, new THREE.ExtrudeGeometry(star, { depth: 0.036, bevelEnabled: true, bevelThickness: 0.012, bevelSize: 0.01, bevelSegments: 2 }), goldMat, [0.43, top - 0.41, z + 0.005]);
+    mesh(grp, new THREE.CylinderGeometry(0.075, 0.075, 0.055, 16), new THREE.MeshPhysicalMaterial({ color: "#1c4a8a", roughness: 0.25, metalness: 0.4 }), [0.43, top - 0.41, z + 0.032], [Math.PI / 2, 0, 0]);
+    // Tactical black leather utility belt + silver buckle + side pouches
+    const by = hipY + 0.13;
+    mesh(grp, rblock(w + 0.08, 0.22, d + 0.08, 0.05), leatherMat, [0, by, 0]);
+    mesh(grp, rblock(0.28, 0.24, 0.06, 0.02), silverMat, [0, by, front + 0.055]);
+    mesh(grp, rblock(0.14, 0.13, 0.068, 0.01), leatherMat, [0, by, front + 0.062]);
+    for (const sx of [-1, 1]) {
+      mesh(grp, rblock(0.24, 0.28, 0.16, 0.035), leatherMat, [sx * 0.56, by - 0.02, front + 0.06]);
+      mesh(grp, rblock(0.14, 0.30, 0.24, 0.035), leatherMat, [sx * (w / 2 + 0.08), by - 0.02, -0.05]);
+    }
+  } else if (p.kind === "kimono") {
+    const beltHex = p.belt ?? "#14151a", trimHex = p.trim ?? "#f5f1e6", accHex = p.accent ?? "#f2ba2c", z = front + 0.018;
+    const giMat = new THREE.MeshPhysicalMaterial({ color: shade(color, 0.05), roughness: 0.58, metalness: 0.02 });
+    const collarWhite = new THREE.MeshPhysicalMaterial({ color: trimHex, roughness: 0.54, metalness: 0.02 });
+    const obiMat = new THREE.MeshPhysicalMaterial({ color: beltHex, roughness: 0.52, metalness: 0.04 });
+    const goldMat = new THREE.MeshPhysicalMaterial({ color: accHex, roughness: 0.24, metalness: 0.80, clearcoat: 0.35 });
+
+    // Standing traditional kimono neckband wrapping cleanly around back of neck!
+    standCollar(shade(color, 0.04));
+
+    // Thick sculpted 3D asymmetrical cross-over kimono lapels (ivory-white band + gold master trim!)
+    // Right-under-left wrap down to the obi waist sash — unmistakably a traditional martial arts kimono!
+    mesh(grp, rblock(0.22, 1.12, 0.055, 0.02), collarWhite, [-0.16, top - 0.50, z + 0.012], [0, 0, 0.36]);
+    mesh(grp, rblock(0.24, 1.48, 0.068, 0.022), collarWhite, [0.12, top - 0.66, z + 0.028], [0, 0, -0.35]);
+    // Thin gleaming gold master trim strip along the outer front edge of the cross-over lapel
+    mesh(grp, rblock(0.055, 1.46, 0.074, 0.012), goldMat, [0.22, top - 0.69, z + 0.032], [0, 0, -0.35]);
+    mesh(grp, rblock(0.055, 1.06, 0.062, 0.012), goldMat, [-0.25, top - 0.50, z + 0.016], [0, 0, 0.36]);
+
+    // Wide woven martial-arts obi waist sash + gold center piping + sculptural central knot & hanging gold-striped ties!
+    const by = hipY + 0.28;
+    mesh(grp, rblock(w + 0.11, 0.30, d + 0.11, 0.055), obiMat, [0, by, 0]);
+    mesh(grp, rblock(w + 0.125, 0.055, d + 0.125, 0.015), goldMat, [0, by, 0]);
+    mesh(grp, rblock(0.32, 0.30, 0.14, 0.06), obiMat, [0, by, front + 0.082]);
+    mesh(grp, rblock(0.33, 0.06, 0.15, 0.015), goldMat, [0, by, front + 0.086]);
+    for (const [s, len, ang] of [[-1, 0.66, 0.22], [1, 0.74, -0.24]] as const) {
+      mesh(grp, rblock(0.18, len, 0.055, 0.02), obiMat, [s * 0.16, by - len * 0.48, front + 0.076], [0, 0, ang]);
+      mesh(grp, rblock(0.186, 0.065, 0.062, 0.012), goldMat, [s * (0.16 + Math.sin(Math.abs(ang)) * len * 0.35), by - len * 0.78, front + 0.080], [0, 0, ang]);
+    }
+
+    // Traditional flared lower kimono skirt (hakama/gi apron) draping cleanly over upper hips & thighs!
+    mesh(grp, rblock(w + 0.12, 0.46, d + 0.10, 0.06), giMat, [0, hipY - 0.06, 0]);
+    // Crisp white & gold lower kimono hem trim peeking around the draped skirt!
+    mesh(grp, rblock(w + 0.135, 0.07, d + 0.115, 0.02), collarWhite, [0, hipY - 0.26, 0]);
   }
   return grp;
 };

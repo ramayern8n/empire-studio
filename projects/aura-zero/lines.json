@@ -1,0 +1,322 @@
+[
+ {
+  "n": 1,
+  "who": "kyle",
+  "text": "ZERO! His aura is ZERO!",
+  "seconds": 2.67,
+  "file": "01_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 2,
+  "who": "brian",
+  "text": "That's me. Wearing my lunch.",
+  "seconds": 2.24,
+  "file": "02_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 3,
+  "who": "brian",
+  "text": "At my school, everyone has a number. It's your aura.",
+  "seconds": 3.39,
+  "file": "03_brian.wav",
+  "edge": 0.001
+ },
+ {
+  "n": 4,
+  "who": "brian",
+  "text": "Kyle has nine thousand. The lunch lady has forty. The trash can has one.",
+  "seconds": 4.87,
+  "file": "04_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 5,
+  "who": "brian",
+  "text": "I have less than the trash can.",
+  "seconds": 2.11,
+  "file": "05_brian.wav",
+  "edge": 0.002
+ },
+ {
+  "n": 6,
+  "who": "kyle",
+  "text": "Say thank you, Zero. That spaghetti is an upgrade.",
+  "seconds": 3.36,
+  "file": "06_kyle.wav",
+  "edge": 0.021
+ },
+ {
+  "n": 7,
+  "who": "josh",
+  "text": "Dude. That's the third light today.",
+  "seconds": 2.62,
+  "file": "07_josh.wav",
+  "edge": 0.001
+ },
+ {
+  "n": 8,
+  "who": "brian",
+  "text": "Zeros are unlucky.",
+  "seconds": 1.37,
+  "file": "08_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 9,
+  "who": "josh",
+  "text": "That bird just hit your zero.",
+  "seconds": 1.74,
+  "file": "09_josh.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 10,
+  "who": "brian",
+  "text": "Great. Birds hate me too.",
+  "seconds": 1.84,
+  "file": "10_brian.wav",
+  "edge": 0.001
+ },
+ {
+  "n": 11,
+  "who": "nana",
+  "text": "Sweetie, whatever happens today, do NOT step on the scanner.",
+  "seconds": 4.33,
+  "file": "11_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 12,
+  "who": "brian",
+  "text": "What scanner?",
+  "seconds": 0.7,
+  "file": "12_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 13,
+  "who": "principal",
+  "text": "Welcome to Aura Day! Under one hundred? You're expelled.",
+  "seconds": 4.3,
+  "file": "13_principal.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 14,
+  "who": "brian",
+  "text": "Oh. That scanner.",
+  "seconds": 1.39,
+  "file": "14_brian.wav",
+  "edge": 0.001
+ },
+ {
+  "n": 15,
+  "who": "kyle",
+  "text": "Watch and learn. Nine thousand and ONE!",
+  "seconds": 2.94,
+  "file": "15_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 16,
+  "who": "kyle",
+  "text": "Your turn, Zero. Want help packing?",
+  "seconds": 1.98,
+  "file": "16_kyle.wav",
+  "edge": 0.001
+ },
+ {
+  "n": 17,
+  "who": "brian",
+  "text": "My Nana said no.",
+  "seconds": 1.24,
+  "file": "17_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 18,
+  "who": "principal",
+  "text": "Your Nana doesn't run this school. Step on.",
+  "seconds": 3.0,
+  "file": "18_principal.wav",
+  "edge": 0.024
+ },
+ {
+  "n": 19,
+  "who": "principal",
+  "text": "Zero. As expected. Clean out your locker.",
+  "seconds": 2.84,
+  "file": "19_principal.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 20,
+  "who": "brian",
+  "text": "I should've kept walking.",
+  "seconds": 1.19,
+  "file": "20_brian.wav",
+  "edge": 0.001
+ },
+ {
+  "n": 21,
+  "who": "brian",
+  "text": "You okay? Here. Take my hand.",
+  "seconds": 1.81,
+  "file": "21_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 22,
+  "who": "josh",
+  "text": "Kyle... why was your number cardboard?",
+  "seconds": 2.84,
+  "file": "22_josh.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 23,
+  "who": "kyle",
+  "text": "Don't look at me!",
+  "seconds": 1.22,
+  "file": "23_kyle.wav",
+  "edge": 0.098
+ },
+ {
+  "n": 24,
+  "who": "principal",
+  "text": "It's still counting? Counting WHAT?",
+  "seconds": 2.59,
+  "file": "24_principal.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 25,
+  "who": "josh",
+  "text": "Brian. Don't. Move.",
+  "seconds": 2.55,
+  "file": "25_josh.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 26,
+  "who": "brian",
+  "text": "It was never a zero.",
+  "seconds": 1.59,
+  "file": "26_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 27,
+  "who": "brian",
+  "text": "It was the LAST zero.",
+  "seconds": 1.65,
+  "file": "27_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 28,
+  "who": "kyle",
+  "text": "BRIAN! My best friend! I always said you were special!",
+  "seconds": 3.97,
+  "file": "28_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 29,
+  "who": "brian",
+  "text": "You threw spaghetti at me.",
+  "seconds": 1.41,
+  "file": "29_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 30,
+  "who": "kyle",
+  "text": "SPECIAL spaghetti.",
+  "seconds": 1.33,
+  "file": "30_kyle.wav",
+  "edge": 0.005
+ },
+ {
+  "n": 31,
+  "who": "principal",
+  "text": "Did I say expelled? I meant you're the principal now.",
+  "seconds": 3.71,
+  "file": "31_principal.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 32,
+  "who": "nana",
+  "text": "I told you not to step on that thing.",
+  "seconds": 2.54,
+  "file": "32_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 33,
+  "who": "brian",
+  "text": "Nana... where's YOUR number?",
+  "seconds": 1.97,
+  "file": "33_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 34,
+  "who": "nana",
+  "text": "Look down, sweetie.",
+  "seconds": 1.14,
+  "file": "34_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 35,
+  "who": "brian",
+  "text": "Is that... the planet?",
+  "seconds": 1.58,
+  "file": "35_brian.wav",
+  "edge": 0.032
+ },
+ {
+  "n": 36,
+  "who": "nana",
+  "text": "That's just my last one. Eat your lunch.",
+  "seconds": 2.27,
+  "file": "36_nana.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 37,
+  "who": "kyle",
+  "text": "What are you doing?",
+  "seconds": 0.91,
+  "file": "37_kyle.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 38,
+  "who": "brian",
+  "text": "Just sharing.",
+  "seconds": 0.77,
+  "file": "38_brian.wav",
+  "edge": 0.0
+ },
+ {
+  "n": 39,
+  "who": "kyle",
+  "text": "STOP BEING NICE!",
+  "seconds": 1.38,
+  "file": "39_kyle.wav",
+  "edge": 0.037
+ },
+ {
+  "n": 40,
+  "who": "brian",
+  "text": "I can't!",
+  "seconds": 0.75,
+  "file": "40_brian.wav",
+  "edge": 0.0
+ }
+]

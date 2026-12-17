@@ -1,0 +1,129 @@
+{
+  "student_chloe": {
+    "model": "detailed",
+    "skin": "#f5c49c",
+    "hair": { "style": "ponytail", "color": "#e0b44c" },
+    "outfit": {
+      "torso": { "kind": "hoodie", "color": "#f2b824", "cord": "#fff8e8" },
+      "sleeves": { "color": "#f2b824", "length": 0.85, "cuff": "#fff8e8" },
+      "legs": { "color": "#2f4a75", "shoes": "#f7f5f0", "shoeStripes": ["#f2b824", "#2f4a75"] }
+    },
+    "face": { "brow": "#9c7828", "browWeight": 0.85, "eyeScale": 1.08, "lashes": true, "friendly": true }
+  },
+  "student_liam": {
+    "model": "detailed",
+    "skin": "#f4cba8",
+    "hair": { "style": "quiff", "color": "#5e331c" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#1c6b42", "strip": "#f4f6f2", "trim": "#f4f6f2", "buttons": "#e6b830", "ribbing": true },
+      "sleeves": { "color": "#1c6b42", "length": 0.82, "cuff": "#f4f6f2" },
+      "legs": { "color": "#2c313b", "shoes": "#f2f3f5", "shoeStripes": ["#1c6b42"] }
+    },
+    "face": { "brow": "#452412", "friendly": true }
+  },
+  "student_zoe": {
+    "model": "detailed",
+    "skin": "#8a5230",
+    "hair": { "style": "curly", "color": "#171416" },
+    "outfit": {
+      "torso": { "kind": "overshirt", "color": "#e66432", "strip": "#fff5ee", "trim": "#f2d8c8" },
+      "sleeves": { "color": "#e66432", "length": 0.45 },
+      "legs": { "color": "#344866", "shoes": "#f5f4f0", "shoeStripes": ["#e66432"] }
+    },
+    "face": { "brow": "#171416", "eyeScale": 1.1, "lashes": true, "friendly": true },
+    "accessories": { "hairBow": "#e66432" }
+  },
+  "student_noah": {
+    "model": "detailed",
+    "skin": "#e8ba92",
+    "hair": { "style": "sidePart", "color": "#332218" },
+    "outfit": {
+      "torso": { "kind": "plaid", "color": "#28588c", "color2": "#163254" },
+      "sleeves": { "color": "#28588c", "length": 0.82, "cuff": "#163254" },
+      "legs": { "color": "#a89270", "shoes": "#26282e" }
+    },
+    "face": { "brow": "#2b1c14", "friendly": true },
+    "accessories": { "glasses": "#1b1d22" }
+  },
+  "student_sofia": {
+    "model": "detailed",
+    "skin": "#e6b08a",
+    "hair": { "style": "bob", "color": "#261814" },
+    "outfit": {
+      "torso": { "kind": "hoodie", "color": "#1e9a8a", "cord": "#eef8f6" },
+      "sleeves": { "color": "#1e9a8a", "length": 0.86, "cuff": "#eef8f6" },
+      "legs": { "color": "#293342", "shoes": "#f4f6f6", "shoeStripes": ["#1e9a8a"] }
+    },
+    "face": { "brow": "#241612", "lashes": true, "freckles": true, "friendly": true }
+  },
+  "student_ethan": {
+    "model": "detailed",
+    "skin": "#f6cda8",
+    "hair": { "style": "spikyTop", "color": "#c99242" },
+    "outfit": {
+      "torso": { "kind": "jersey", "color": "#c92b32", "trim": "#ffffff", "letters": { "text": "07", "color": "#ffffff", "outline": "#6e1216" } },
+      "sleeves": { "color": "#c92b32", "length": 0.40 },
+      "legs": { "color": "#222630", "length": 0.58, "stripe": "#ffffff", "socks": "#ffffff", "shoes": "#f4f5f7", "shoeStripes": ["#c92b32"] }
+    },
+    "accessories": { "headband": "#c92b32", "wristbands": "#ffffff" }
+  },
+  "student_lily": {
+    "model": "detailed",
+    "skin": "#fad2b4",
+    "hair": { "style": "long", "color": "#a84624" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#3d8ad4", "color2": "#eef6fc", "bands": 6 },
+      "sleeves": { "color": "#3d8ad4", "length": 0.80, "cuff": "#eef6fc" },
+      "legs": { "color": "#2a3c59", "shoes": "#f7f5f2" }
+    },
+    "face": { "brow": "#783218", "lashes": true, "friendly": true },
+    "accessories": { "glasses": "#c79a2e" }
+  },
+  "student_tyler": {
+    "model": "detailed",
+    "skin": "#b3744a",
+    "hair": { "style": "fade", "color": "#181618" },
+    "outfit": {
+      "torso": { "kind": "bomber", "color": "#2a5d7c", "color2": "#1c222b", "strip": "#f0f2f5", "trim": "#b8c2cc" },
+      "sleeves": { "color": "#2a5d7c", "lower": "#1c222b", "cuff": "#1c222b" },
+      "legs": { "color": "#454a54", "cargo": true, "shoes": "#1b1d22", "sole": "#e8eaee" }
+    },
+    "accessories": { "headphones": "#22252b" }
+  },
+  "student_mia": {
+    "model": "detailed",
+    "skin": "#e8b38c",
+    "hair": { "style": "bun", "color": "#211918" },
+    "outfit": {
+      "torso": { "kind": "stripes", "color": "#e05a74", "color2": "#fff0f4", "bands": 5 },
+      "sleeves": { "color": "#e05a74", "length": 0.45 },
+      "legs": { "color": "#384c6e", "shoes": "#f5f4f2", "shoeStripes": ["#e05a74"] }
+    },
+    "face": { "brow": "#1f1615", "lashes": true, "lips": "#d6526c", "friendly": true },
+    "accessories": { "hairBow": "#1e9a8a" }
+  },
+  "student_sam": {
+    "model": "detailed",
+    "skin": "#f5caa4",
+    "hair": { "style": "beanie", "color": "#b84e22", "hat": "#265c3e" },
+    "outfit": {
+      "torso": { "kind": "overshirt", "color": "#d49824", "strip": "#f5f4f0", "trim": "#d8d6d0" },
+      "sleeves": { "color": "#d49824", "length": 0.78 },
+      "legs": { "color": "#343b47", "shoes": "#e8e4dc" }
+    },
+    "face": { "brow": "#8a3a18", "freckles": true, "friendly": true }
+  },
+  "coach_miller": {
+    "model": "detailed",
+    "build": "big",
+    "skin": "#e8b994",
+    "hair": { "style": "crop", "color": "#6e6c6a" },
+    "outfit": {
+      "torso": { "kind": "varsity", "color": "#1a3059", "strip": "#fcaa00", "trim": "#f4f6fa", "buttons": "#fcaa00", "ribbing": true },
+      "sleeves": { "color": "#1a3059", "length": 0.85, "cuff": "#fcaa00" },
+      "legs": { "color": "#1d2433", "stripe": "#fcaa00", "shoes": "#f0f2f5" }
+    },
+    "face": { "brow": "#545250", "browWeight": 1.3 },
+    "accessories": { "mustache": "#6e6c6a", "whistle": "#d8dee8" }
+  }
+}

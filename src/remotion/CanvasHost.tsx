@@ -4,9 +4,10 @@
 // Motion blur: the engine is drawn at N sub-frame times and the 2D canvas keeps their running average, which gives
 // the stepped multi-sample smear measured on the reference. Supersampling: the 2D copy downsamples the GL canvas.
 import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { AbsoluteFill, continueRender, delayRender, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Engine } from "../engine/Engine";
 import "../engine/programs";
+import { mapsIn, preloadMap } from "../engine/roblox/data";
 
 export const CanvasHost: React.FC<{ program: string; props?: Record<string, unknown>; scale?: number }> = ({ program, props, scale = 2 }) => {
   const frame = useCurrentFrame();
@@ -16,7 +17,14 @@ export const CanvasHost: React.FC<{ program: string; props?: Record<string, unkn
   const engine = useRef<Engine | null>(null);
   const [info, setInfo] = useState("");
 
+  // held until the first frame is drawn: loading the game map takes a while
+  const [boot] = useState(() => delayRender("engine boot", { timeoutInMilliseconds: 600000 }));
+  const booted = useRef(false);
+
   useEffect(() => {
+    let dead = false;
+    const start = () => {
+    if (dead) return;
     const c = document.createElement("canvas");
     glCanvas.current = c;
     const e = new Engine(c, width, height, program, props ?? {}, scale);
@@ -25,7 +33,11 @@ export const CanvasHost: React.FC<{ program: string; props?: Record<string, unkn
     console.log("[engine] " + s);
     if (/swiftshader|llvmpipe|software/i.test(e.info.renderer)) console.error("[engine] SOFTWARE RENDERER in use");
     setInfo(s);
-    return () => { e.dispose(); engine.current = null; };
+    };
+    const maps = mapsIn(props);
+    if (maps.length) preloadMap(maps, staticFile).then(start).catch((err) => { console.error(err); throw err; });
+    else start();
+    return () => { dead = true; engine.current?.dispose(); engine.current = null; };
   }, [width, height, program, scale]);
 
   useLayoutEffect(() => {
@@ -43,6 +55,7 @@ export const CanvasHost: React.FC<{ program: string; props?: Record<string, unkn
     }
     g.globalAlpha = 1;
     continueRender(h);
+    if (!booted.current) { booted.current = true; continueRender(boot); }
   }, [frame, info]);
 
   return (

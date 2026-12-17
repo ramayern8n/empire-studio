@@ -1,0 +1,86 @@
+{
+  "marcus": {
+    "model": "detailed",
+    "skin": "#945732",
+    "hair": {
+      "style": "fade",
+      "color": "#181618"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "soccer",
+        "color": "#1648c4",
+        "trim": "#f6f8fc",
+        "accent": "#e8b42c",
+        "number": "10",
+        "numberColor": "#ffffff",
+        "numberOutline": "#0d2468",
+        "crest": "#0e2b7a"
+      },
+      "sleeves": {
+        "color": "#1648c4",
+        "length": 0.42
+      },
+      "legs": {
+        "color": "#12328c",
+        "length": 0.56,
+        "stripe": "#f6f8fc",
+        "socks": "#f5f7fc",
+        "sockStripe": "#1648c4",
+        "shoes": "#f6f7fa",
+        "shoeStripes": [
+          "#1648c4",
+          "#e8b42c"
+        ]
+      }
+    },
+    "face": {
+      "brow": "#171414",
+      "browWeight": 1.08,
+      "eyeScale": 1.04,
+      "friendly": true
+    }
+  },
+  "erik": {
+    "model": "detailed",
+    "skin": "#f5cfa8",
+    "hair": {
+      "style": "manBun",
+      "color": "#e6c366",
+      "hat": "#1b1e24"
+    },
+    "outfit": {
+      "torso": {
+        "kind": "soccer",
+        "color": "#6ac2ea",
+        "trim": "#ffffff",
+        "accent": "#1b3a6e",
+        "number": "9",
+        "numberColor": "#17325c",
+        "numberOutline": "#ffffff",
+        "crest": "#1c4a8a"
+      },
+      "sleeves": {
+        "color": "#6ac2ea",
+        "length": 0.42
+      },
+      "legs": {
+        "color": "#f4f6fa",
+        "length": 0.56,
+        "stripe": "#6ac2ea",
+        "socks": "#6ac2ea",
+        "sockStripe": "#ffffff",
+        "shoes": "#f7f8fa",
+        "shoeStripes": [
+          "#6ac2ea",
+          "#1b3a6e"
+        ]
+      }
+    },
+    "face": {
+      "brow": "#b59246",
+      "browWeight": 1.15,
+      "eyeScale": 1.04
+    }
+  }
+}

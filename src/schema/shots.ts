@@ -20,6 +20,19 @@ export const actorSpec = z.object({
   /** body size, 1 = a normal avatar; below 1 for babies */
   scale: z.number().positive().max(3).optional(),
   yaw: z.number().optional(), // degrees; 0 faces +Z
+  /** local frame at which the lump accessory pops up (hidden before). Default: always there */
+  bumpAt: z.number().optional(),
+  /** turning over time (a spin): replaces yaw */
+  yawKeys: z.array(z.object({ f: z.number(), v: z.number(), ease: z.string().optional() }).strict()).min(1).optional(),
+  /** somersault: degrees about the body's middle (+ = head goes forward), on top of yaw. pos/path still give the upright feet */
+  pitchKeys: z.array(z.object({ f: z.number(), v: z.number(), ease: z.string().optional() }).strict()).min(1).optional(),
+  /** blow the body / the cheeks up over time (0..1), detailed model */
+  puffKeys: z.array(z.object({ f: z.number(), v: z.number(), ease: z.string().optional() }).strict()).min(1).optional(),
+  /** boneless pancake squash over time (0 = normal, 1 = flattened boneless puddle) */
+  squashKeys: z.array(z.object({ f: z.number(), v: z.number(), ease: z.string().optional() }).strict()).min(1).optional(),
+  /** a hot red face, 0..1 (detailed model) */
+  flushKeys: z.array(z.object({ f: z.number(), v: z.number(), ease: z.string().optional() }).strict()).min(1).optional(),
+  cheekKeys: z.array(z.object({ f: z.number(), v: z.number(), ease: z.string().optional() }).strict()).min(1).optional(),
   /** clips layered in start order: a later clip overrides the channels it animates */
   clips: z.array(z.object({ clip: z.string(), at: z.number() }).strict()).optional(),
   /** face decal swaps: the expression shown from local frame f on */
@@ -34,8 +47,18 @@ export const actorSpec = z.object({
   blink: z.boolean().optional(),
   contactShadow: z.number().min(0).max(1).optional(),
   /** item carried in the right hand */
-  prop: z.enum(["spear", "bottle"]).optional(),
+  prop: z.enum(["spear", "bottle", "golfClub", "lighter", "gift", "mic", "softServe", "phone", "rod", "chopsticks", "lemonade"]).optional(),
   propColor: z.string().optional(),
+  propHideAt: z.number().optional(),
+  /** ride on an effect anchor: `keys` move and turn a pivot inside that anchor's frame (rot in degrees, order Y X Z);
+   *  `offset` places the feet relative to the pivot (so the pivot can sit at the hands). pos/path are then ignored */
+  attach: z.object({
+    to: z.string(),
+    offset: v3.optional(),
+    keys: z.array(z.object({ f: z.number(), pos: v3, rot: v3.optional(), ease: z.string().optional() }).strict()).min(1),
+    /** continuous flapping added to rot: amplitude in degrees per axis and period in frames */
+    flap: z.object({ amp: v3, period: z.number().positive() }).strict().optional(),
+  }).strict().optional(),
 }).strict();
 
 export const shotSpec = z.object({
@@ -45,7 +68,7 @@ export const shotSpec = z.object({
   setParams: z.record(z.unknown()).optional(),
   look: z.string(),
   actors: z.array(actorSpec),
-  camera: z.object({ fov: z.number().min(10).max(100).optional(), keys: z.array(camKey).min(1), shake: z.array(shake).optional(), roll: z.number().optional() }).strict(),
+  camera: z.object({ fov: z.number().min(10).max(100).optional(), keys: z.array(camKey).min(1), shake: z.array(shake).optional(), roll: z.number().optional(), attach: z.string().optional() }).strict(),
   /** where the sun's shadow box sits and how wide it is (studs). Default: around the first actor, 14 studs */
   shadow: z.object({ focus: v3, extent: z.number().positive() }).strict().optional(),
   /** effects: { type: "embers" | "flame" | "fireballs" | "rain" | "steam" | "water", ...parameters } */
