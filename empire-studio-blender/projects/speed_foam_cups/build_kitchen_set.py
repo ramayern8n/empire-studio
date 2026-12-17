@@ -281,12 +281,62 @@ def build_festive_kitchen():
     add_cyl("FK_PendantShade", 0.22, 0.14, (0.0, 0.0, 2.30), col, mat_brass, segs=32)
     add_cyl("FK_PendantBulb", 0.16, 0.04, (0.0, 0.0, 2.23), col, mat_warm_lamp, segs=24)
 
-    # 6. Countertop decor (Poly Haven potted plant if available + fruit bowl for photoreal life!)
+    # 6. Countertop decor, warm bokeh fairy lights, floating right-wall shelves, framed art & dining chairs!
     potted_gltf = STUDIO_ROOT / "assets" / "props" / "potted_plant_01" / "potted_plant_01_2k.gltf"
     if potted_gltf.exists():
         ed.import_gltf_to_collection(potted_gltf, "Set_FestiveKitchen", location=(-1.85, 2.08, 0.93), rotation_deg=(0, 0, 25), scale=0.85)
-    # Ceramic bowl on right counter
+        ed.import_gltf_to_collection(potted_gltf, "Set_FestiveKitchen", location=(3.02, 1.05, 1.88), rotation_deg=(0, 0, -45), scale=0.58)
+    # Ceramic bowl + coffee canister on right counter
     add_cyl("FK_DecorBowl", 0.13, 0.09, (1.12, 2.02, 0.975), col, make_solid_mat("FK_BowlCream", "#ece6d8", roughness=0.18, coat=0.5))
+    add_cyl("FK_CoffeeJar1", 0.055, 0.15, (-0.98, 2.18, 1.005), col, make_solid_mat("FK_JarRed", "#b8242a", roughness=0.16, coat=0.7))
+    add_cyl("FK_CoffeeJar2", 0.048, 0.12, (-0.82, 2.22, 0.990), col, make_solid_mat("FK_JarGold", "#d9a83c", roughness=0.22, metallic=0.85))
+
+    # Rich wooden floating shelves on Right Wall (X=+3.10) so side shots (S6 f=236..276) look 100% lived-in & cinematic!
+    add_box("FK_RightShelf1", (0.24, 1.65, 0.042), (3.08, 0.65, 1.84), col, mat_oak_dark, bevel_w=0.006)
+    add_box("FK_RightShelf2", (0.24, 1.65, 0.042), (3.08, 0.65, 1.38), col, mat_oak_dark, bevel_w=0.006)
+    # Decorative jars, stacked plates & mugs on right shelves
+    mat_cer_w = make_solid_mat("FK_ShelfWhite", "#f2efe8", roughness=0.15, coat=0.7)
+    mat_cer_g = make_solid_mat("FK_ShelfGreen", "#267a48", roughness=0.18, coat=0.6)
+    mat_cer_r = make_solid_mat("FK_ShelfRed", "#c4242c", roughness=0.16, coat=0.7)
+    for j_i, (jy, jz, jr, jh, jm) in enumerate([
+        (0.10, 1.46, 0.055, 0.13, mat_cer_w),
+        (0.28, 1.45, 0.050, 0.11, mat_cer_r),
+        (0.55, 1.43, 0.10, 0.045, mat_cer_w),
+        (0.85, 1.46, 0.052, 0.12, mat_cer_g),
+        (0.25, 1.92, 0.058, 0.14, mat_cer_g),
+        (0.52, 1.90, 0.050, 0.10, mat_cer_r),
+    ]):
+        add_cyl(f"FK_ShelfDecor_{j_i}", jr, jh, (3.06, jy, jz), col, jm)
+
+    # Framed wall painting / Speed #7 art on Right Wall + cozy wooden sideboard below shelves
+    add_box("FK_RightSideboard", (0.44, 1.55, 0.82), (2.98, 0.65, 0.41), col, mat_sage_cab, bevel_w=0.010)
+    add_box("FK_RightSideTop", (0.48, 1.62, 0.04), (2.98, 0.65, 0.84), col, mat_marble, bevel_w=0.006)
+    add_box("FK_WallArtFrame", (0.03, 0.56, 0.68), (3.18, -0.55, 1.62), col, mat_oak_dark, bevel_w=0.006)
+    add_plane("FK_WallArtCanvas", (0.48, 0.60), (3.162, -0.55, 1.62), col, mat_fridge_note, rot_deg=(90, 0, -90))
+
+    # Warm golden festive fairy string lights draped along upper cabinets (creates gorgeous cinematic bokeh orbs!)
+    mat_fairy = make_solid_mat("FK_FairyBulbGlow", "#ffda82", roughness=0.15, emit=14.0)
+    for fi in range(18):
+        fx = -2.15 + fi * 0.255
+        if -0.48 < fx < 0.48:
+            # Arch slightly higher over the fridge cabinet
+            fz = 2.22 + 0.06 * math.sin(fi * 1.1)
+            fy = 1.78
+        else:
+            fz = 1.62 - 0.08 * abs(math.sin(fi * 0.75))
+            fy = 2.04
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=12, ring_count=8, radius=0.016, location=(fx, fy, fz))
+        bulb = bpy.context.active_object
+        bulb.name = f"FK_FairyBulb_{fi:02d}"
+        bulb.data.materials.append(mat_fairy)
+        link_to(bulb, col)
+
+    # Reusable Sculta dining chairs tucked on left & right ends of table (out of blast path, rich realism!)
+    try:
+        sp.load_prop("prop_restaurant_chair", col, location=(-1.12, 0.0, 0.0), rot_z_deg=90.0, scale=0.95, instance_name="FK_ChairLeft")
+        sp.load_prop("prop_restaurant_chair", col, location=(1.12, 0.0, 0.0), rot_z_deg=-90.0, scale=0.95, instance_name="FK_ChairRight")
+    except Exception as ex:
+        print("Chair skip:", ex)
 
     # Pack all textures cleanly into permanent reusable .blend
     bpy.ops.file.pack_all()

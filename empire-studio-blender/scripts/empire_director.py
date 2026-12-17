@@ -7,7 +7,12 @@ from pathlib import Path
 import bpy
 from mathutils import Vector, Euler
 
-STUDIO_ROOT = Path(r"c:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender")
+# Portable root: env var EMPIRE_BLENDER_ROOT > folder that holds this script's parent > legacy Windows path.
+try:
+    _default_root = Path(__file__).resolve().parents[1]
+except NameError:  # script was exec()'d without __file__
+    _default_root = Path(r"c:\Users\Administrador\Desktop\Empire studio videos\empire-studio-blender")
+STUDIO_ROOT = Path(os.environ.get("EMPIRE_BLENDER_ROOT", str(_default_root)))
 ASSETS_DIR = STUDIO_ROOT / "assets"
 CAST_DIR = STUDIO_ROOT / "cast"
 SETS_DIR = STUDIO_ROOT / "sets"
@@ -80,11 +85,12 @@ def setup_render_gpu(
         scene.cycles.use_light_tree = True
         scene.render.use_persistent_data = True
 
-        # Enable RTX OptiX (fallback CUDA)
+        # Enable RTX OptiX (fallback CUDA; on Mac METAL; AMD HIP; Intel ONEAPI)
         prefs = bpy.context.preferences.addons.get("cycles")
+        chosen_backend = None
         if prefs:
             cprefs = prefs.preferences
-            for backend in ("OPTIX", "CUDA"):
+            for backend in ("OPTIX", "CUDA", "METAL", "HIP", "ONEAPI"):
                 try:
                     cprefs.compute_device_type = backend
                     cprefs.get_devices()
@@ -96,9 +102,19 @@ def setup_render_gpu(
                         else:
                             dev.use = False
                     if gpu_found:
+                        chosen_backend = backend
                         break
                 except Exception:
                     continue
+        if chosen_backend != "OPTIX":
+            # The OptiX denoiser only exists with an RTX card; Mac/AMD/CPU use OpenImageDenoise.
+            try:
+                scene.cycles.denoiser = "OPENIMAGEDENOISE"
+                scene.cycles.denoising_input_passes = "RGB_ALBEDO_NORMAL"
+            except Exception:
+                pass
+            if chosen_backend is None:
+                scene.cycles.device = "CPU"
     else:
         # BLENDER_EEVEE (5.x raytraced)
         if hasattr(scene.eevee, "taa_render_samples"):

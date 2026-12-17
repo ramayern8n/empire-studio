@@ -2,6 +2,8 @@
 
 > Este arquivo está no GitHub (`studio-root`). O chat do Claude/GPT do Mac começa **sem memória**: o contexto vem dos arquivos abaixo.
 
+> **Guia completo (PDF, do zero, com MCPs, Blender e skills):** Drive pessoal Empire Studio Assets/mac-setup/GUIA-INSTALACAO-MAC.pdf (+ `mac-setup-pack.zip` com o instalador de skills). Ele substitui as seções 2 e 3 abaixo; o prompt de retomada da seção 5 continua valendo.
+
 ## 1. Onde está cada coisa
 
 | O quê | Onde | Observação |

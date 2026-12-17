@@ -710,9 +710,9 @@ def apply_frame(S: dict, f: int):
         speed["world"].rotation_euler = Euler((0, 0, math.radians(-5.0)), "XYZ")
 
         if f <= 36:
-            # Blowing softly into Cup 3 with yellow striped straw
+            # Blowing softly into Cup 3 with yellow striped straw entering from bottom-right (exact match to hook-2.mp4!)
             blow_t = math.sin(clamp01((f - 6) / 22.0) * math.pi)
-            set_cup_mouth(S["cup_green"], 0.14 + 0.55 * blow_t)
+            set_cup_mouth(S["cup_green"], 0.14 + 0.58 * blow_t)
             set_cup_mouth(S["cup_pink"], 0.10)
             set_cup_mouth(S["cup_lime"], 0.10)
             set_eye_look(S["cup_green"]["eye_l"], 0.0, -0.35 * blow_t)
@@ -720,32 +720,40 @@ def apply_frame(S: dict, f: int):
 
             cc.pose_joint(speed, "lean", (14.0 + breath, 0, 0))
             cc.pose_joint(speed, "head", (-14.0, 0, 0))
-            cc.pose_joint(speed, "shoulder_R", (-52.0, 12.0, -10.0))
-            cc.pose_joint(speed, "fore_R", (-36.0, 0, 0))
+            cc.pose_joint(speed, "shoulder_R", (-54.0, 14.0, -10.0))
+            cc.pose_joint(speed, "fore_R", (-38.0, 0, 0))
             cc.pose_joint(speed, "shoulder_L", (-24.0, -14.0, 0))
             cc.set_canonical_face(speed, "confident")
+
+            # Align yellow-striped straw from bottom-right straight into Cup 3's open cocoa mouth!
+            p_mouth = Vector((-0.148, -0.028, 0.952))
+            p_tip = Vector((0.085, -0.145, 1.075))
+            S["hero_straw"].location = (p_mouth + p_tip) * 0.5
+            S["hero_straw"].rotation_euler = (p_tip - p_mouth).to_track_quat("Z", "Y").to_euler()
         else:
-            # Weak puff ends -> Speed straightens up and hits iconic DEADPAN SIDE-EYE!
+            # Weak puff ends -> Speed straightens up holding straw in right hand & hits iconic DEADPAN SIDE-EYE!
             snap_t = ease_out((f - 36) / 10.0)
             set_cup_mouth(S["cup_green"], 0.12)
             set_cup_mouth(S["cup_pink"], 0.10)
             set_cup_mouth(S["cup_lime"], 0.10)
             cc.pose_joint(speed, "lean", (lerp(14.0, 4.0, snap_t) + breath, 0, 0))
             cc.pose_joint(speed, "head", (lerp(-14.0, 4.0, snap_t), lerp(0.0, -8.0, snap_t), lerp(0.0, 14.0, snap_t)))
-            cc.pose_joint(speed, "shoulder_R", (lerp(-52.0, -34.0, snap_t), 12.0, -10.0))
+            cc.pose_joint(speed, "shoulder_R", (lerp(-54.0, -40.0, snap_t), 12.0, -10.0))
             cc.pose_joint(speed, "fore_R", (-34.0, 0, 0))
             cc.pose_joint(speed, "shoulder_L", (-14.0, -16.0, 0))
             cc.set_canonical_face(speed, "speedSideEye")
 
-        # Yellow striped straw entering cleanly toward Cup 3 foam!
-        S["hero_straw"].location = Vector((-0.095, 0.105, 1.030))
-        S["hero_straw"].rotation_euler = Euler((math.radians(-58.0), math.radians(16.0), math.radians(-18.0)), "XYZ")
+            # Physically lock straw to Speed's actual right hand!
+            hand_r = cc.get_hand_world_pos(speed, "R")
+            p_end = Vector((-0.155, -0.02, 0.96))
+            S["hero_straw"].location = hand_r.lerp(p_end, 0.32)
+            S["hero_straw"].rotation_euler = (hand_r - p_end).to_track_quat("Z", "Y").to_euler()
 
-        # Camera starts matching hook-2.mp4 overhead macro (f=1..22), then smoothly arcs down & back to reveal Speed!
+        # Camera starts matching hook-2.mp4 overhead macro on Cup 3 (f=1..22), then smoothly arcs back to reveal Speed!
         t_cam = smoothstep((f - 18) / 34.0)
-        c_loc = lerp_vec((-0.02, -0.36, 1.46), (0.14, -1.32, 1.32), t_cam)
-        c_tgt = lerp_vec((-0.02, -0.02, 0.91), (-0.02, 0.45, 1.15), t_cam)
-        lens = lerp(46.0, 38.0, t_cam)
+        c_loc = lerp_vec((-0.12, -0.34, 1.42), (0.14, -1.32, 1.32), t_cam)
+        c_tgt = lerp_vec((-0.14, -0.02, 0.91), (-0.02, 0.45, 1.15), t_cam)
+        lens = lerp(48.0, 38.0, t_cam)
         shake = 0.012 * math.exp(-(f - 40) / 5.0) if f >= 40 else 0.0
         aim_camera(cam, c_loc, c_tgt, lens=lens, dof_fstop=3.2, shake_amp=shake, f=f)
 
@@ -794,7 +802,7 @@ def apply_frame(S: dict, f: int):
             shake = 0.025 * math.exp(-(f - 80) / 4.5) if f >= 80 else 0.0
             aim_camera(cam, (0.34, -1.62, 1.44), (0.0, 0.22, 1.15), lens=34.0, dof_fstop=3.2, shake_amp=shake, f=f)
 
-        # Phase 2B (93..129): Speed hoists Red Turbo Leaf Blower on MAX prominently on the right aimed at Mega Mug!
+        # Phase 2B (93..129): Speed PHYSICALLY GRIPS Red Turbo Leaf Blower WITH BOTH HANDS aimed at Mega Mug!
         else:
             set_tree_visible(S["blower"], True)
             S["mega_cup"]["root"].location = Vector((0.0, -0.14, 0.800))
@@ -802,29 +810,31 @@ def apply_frame(S: dict, f: int):
             set_cup_mouth(S["mega_cup"], 0.20)
 
             lift_t = ease_out((f - 93) / 18.0)
-            rev_j = 0.008 * math.sin(f * 4.5) if f >= 112 else 0.0
-            # Hold blower clearly visible on Speed's right side (camera right -> +X) angled across toward Mega Mug!
-            bx = lerp(0.68, 0.44, lift_t) + rev_j
-            by = lerp(0.55, 0.40, lift_t)
-            bz = lerp(1.00, 1.48, lift_t) + rev_j * 0.6
-            S["blower"].location = Vector((bx, by, bz))
-            S["blower"].rotation_euler = Euler((math.radians(lerp(-10.0, 22.0, lift_t)), math.radians(12.0), math.radians(lerp(120.0, 138.0, lift_t))), "XYZ")
+            rev_j = 0.006 * math.sin(f * 4.5) if f >= 112 else 0.0
 
+            # Pose Speed's arms FIRST so left hand holds rear trigger handle & right hand supports front assist bar!
             cc.pose_joint(speed, "lean", (6.0 + breath, 0, -10.0))
             cc.pose_joint(speed, "head", (-4.0, 0, 10.0))
-            cc.pose_joint(speed, "shoulder_R", (-74.0, 18.0, -14.0))
-            cc.pose_joint(speed, "fore_R", (-32.0, 0, 0))
-            cc.pose_joint(speed, "shoulder_L", (-52.0, -28.0, 22.0))
-            cc.pose_joint(speed, "fore_L", (-36.0, 0, 0))
+            cc.pose_joint(speed, "shoulder_L", (lerp(-40.0, -96.0, lift_t), -16.0, 12.0))
+            cc.pose_joint(speed, "fore_L", (lerp(-20.0, -34.0, lift_t), 0, 0))
+            cc.pose_joint(speed, "shoulder_R", (lerp(-30.0, -78.0, lift_t), 28.0, -32.0))
+            cc.pose_joint(speed, "fore_R", (-44.0, 0, 0))
             cc.set_canonical_face(speed, "speedCrazyGrin" if f < 114 else "speedSiuuu")
             if f >= 114:
                 for m in S["speed_hair"]:
                     m.height = 0.075
 
+            # PHYSICALLY LOCK leaf blower's top trigger handle (local 0, -0.025, 0.325) DIRECTLY INSIDE Speed's Left Hand!
+            hand_l = cc.get_hand_world_pos(speed, "L") + Vector((rev_j, 0.0, rev_j * 0.6))
+            b_tgt = Vector((0.0, -0.14, lerp(1.42, 1.15, lift_t)))
+            q_bl = (b_tgt - hand_l).to_track_quat("Y", "Z")
+            S["blower"].rotation_euler = q_bl.to_euler()
+            S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025, 0.325)))
+
             t_push = smoothstep((f - 93) / 36.0)
-            c_loc = lerp_vec((0.34, -1.62, 1.44), (-0.52, -1.62, 1.46), t_push)
-            c_tgt = lerp_vec((0.0, 0.22, 1.15), (0.10, 0.24, 1.24), t_push)
-            aim_camera(cam, c_loc, c_tgt, lens=32.0, dof_fstop=3.2, shake_amp=0.005 if f >= 114 else 0.0, f=f)
+            c_loc = lerp_vec((0.34, -1.62, 1.44), (-0.42, -1.72, 1.46), t_push)
+            c_tgt = lerp_vec((0.0, 0.22, 1.15), (0.12, 0.24, 1.24), t_push)
+            aim_camera(cam, c_loc, c_tgt, lens=32.0, dof_fstop=3.4, shake_amp=0.005 if f >= 114 else 0.0, f=f)
 
     # ------------------------------------------------------------------
     # S3 (130..186): MACRO ON MEGA MUG — BLOWER BLAST OPENS HUGE MOUTH!
@@ -837,17 +847,21 @@ def apply_frame(S: dict, f: int):
         speed["world"].location = Vector((0.0, 0.72, 0.0))
         speed["world"].rotation_euler = Euler((0, 0, 0), "XYZ")
         cc.pose_joint(speed, "lean", (14.0, 0, -8.0))
-        cc.pose_joint(speed, "shoulder_R", (-70.0, 14.0, -12.0))
-        cc.pose_joint(speed, "fore_R", (-30.0, 0, 0))
-        cc.pose_joint(speed, "shoulder_L", (-52.0, -24.0, 18.0))
+        cc.pose_joint(speed, "shoulder_L", (-98.0, -14.0, 12.0))
+        cc.pose_joint(speed, "fore_L", (-32.0, 0, 0))
+        cc.pose_joint(speed, "shoulder_R", (-78.0, 26.0, -30.0))
+        cc.pose_joint(speed, "fore_R", (-42.0, 0, 0))
         cc.set_canonical_face(speed, "speedSiuuu")
         for m in S["speed_hair"]:
             m.height = lerp(0.08, 0.14, t3)
 
-        # Leaf blower vibrating hard at MAX aimed right at Mega Mug foam
-        j_amp = lerp(0.006, 0.016, t3)
-        S["blower"].location = Vector((0.40 + math.sin(f * 5.2) * j_amp, 0.34, 1.54 + math.cos(f * 6.3) * j_amp))
-        S["blower"].rotation_euler = Euler((math.radians(32.0), math.radians(10.0), math.radians(138.0)), "XYZ")
+        # Leaf blower LOCKED directly inside Speed's Left Hand, vibrating at MAX aimed straight into Mega Mug foam!
+        j_amp = lerp(0.005, 0.014, t3)
+        hand_l = cc.get_hand_world_pos(speed, "L") + Vector((math.sin(f * 5.2) * j_amp, 0.0, math.cos(f * 6.3) * j_amp))
+        b_tgt = Vector((0.0, -0.14, 1.21))
+        q_bl = (b_tgt - hand_l).to_track_quat("Y", "Z")
+        S["blower"].rotation_euler = q_bl.to_euler()
+        S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025, 0.325)))
 
         # Mega mug rattles violently & swells slightly under extreme air pressure!
         cup_jx = math.sin(f * 7.1) * lerp(0.002, 0.010, t3)
@@ -899,13 +913,16 @@ def apply_frame(S: dict, f: int):
         S["mega_cup"]["root"].location = Vector((0.0, -0.14, 0.800))
         S["mega_cup"]["root"].scale = (1.09, 1.09, 1.04)
         set_cup_mouth(S["mega_cup"], 1.75)
-        S["blower"].location = Vector((0.40, 0.34, 1.52))
-        S["blower"].rotation_euler = Euler((math.radians(32.0), math.radians(10.0), math.radians(138.0)), "XYZ")
+        # Lock leaf blower cleanly to Speed's hand in S4 too!
+        hand_l = cc.get_hand_world_pos(speed, "L")
+        q_bl = (Vector((0.0, -0.14, 1.22)) - hand_l).to_track_quat("Y", "Z")
+        S["blower"].rotation_euler = q_bl.to_euler()
+        S["blower"].location = hand_l - (q_bl @ Vector((0.0, -0.025, 0.325)))
 
-        # Clean unobstructed tight close-up on Speed's hyped face (camera cleanly ABOVE & in front of mug!)
-        c_loc = lerp_vec((0.22, -0.34, 1.52), (0.14, -0.22, 1.48), t4)
-        c_tgt = (0.0, 0.68, 1.32)
-        aim_camera(cam, c_loc, c_tgt, lens=lerp(52.0, 58.0, t4), dof_fstop=2.4, shake_amp=0.006, f=f)
+        # Clean razor-sharp tight close-up on Speed's hyped face (full face + waving dreads + shoulders!)
+        c_loc = lerp_vec((0.18, -0.68, 1.48), (0.12, -0.54, 1.45), t4)
+        c_tgt = (0.0, 0.72, 1.26)
+        aim_camera(cam, c_loc, c_tgt, lens=lerp(46.0, 50.0, t4), dof_fstop=3.2, shake_amp=0.005, f=f)
 
     # ------------------------------------------------------------------
     # S5 (211..228): 0.18s DEAD SILENCE + MEGA MUG INHALES & EYE-LOCKS!
@@ -970,28 +987,30 @@ def apply_frame(S: dict, f: int):
                 gx = g["ox"] * (0.25 + 1.25 * gt)
                 g["obj"].location = Vector((gx, gy, gz))
 
-        bt = clamp01((f - 231) / 36.0)
-        S["blower"].location = Vector((lerp(0.38, 1.85, bt), lerp(0.36, 1.65, bt), lerp(1.48, 0.65, bt) + 0.55 * math.sin(bt * math.pi)))
-        S["blower"].rotation_euler = Euler((math.radians(34 + 320 * bt), math.radians(180 * bt), math.radians(138 + 240 * bt)), "XYZ")
+        # Leaf blower flies out of Speed's hands backward-right onto the floor (natural ballistic tumble, never hovering!)
+        bt = clamp01((f - 231) / 34.0)
+        S["blower"].location = Vector((lerp(0.32, 1.65, bt), lerp(0.42, 1.45, bt), lerp(1.18, 0.18, bt * bt) + 0.25 * math.sin(bt * math.pi)))
+        S["blower"].rotation_euler = Euler((math.radians(-20 + 260 * bt), math.radians(140 * bt), math.radians(145 + 190 * bt)), "XYZ")
 
         fly_t = clamp01((f - 232) / 42.0)
         if f < 274:
             sy = lerp(0.72, 1.48, ease_out(fly_t))
-            sz = 0.28 * math.sin(fly_t * math.pi)
+            sz = 0.24 * math.sin(fly_t * math.pi)
             speed["world"].location = Vector((0.0, sy, sz))
-            speed["world"].rotation_euler = Euler((math.radians(lerp(0.0, -28.0, math.sin(fly_t * math.pi))), 0, 0), "XYZ")
-            cc.pose_joint(speed, "lean", (-26.0, 0, 0))
-            cc.pose_joint(speed, "head", (-18.0, 0, 0))
+            speed["world"].rotation_euler = Euler((math.radians(lerp(0.0, -24.0, math.sin(fly_t * math.pi))), 0, 0), "XYZ")
+            cc.pose_joint(speed, "lean", (-24.0, 0, 0))
+            cc.pose_joint(speed, "head", (-16.0, 0, 0))
             cc.pose_joint(speed, "shoulder_L", (-135.0, -32.0, 0))
             cc.pose_joint(speed, "shoulder_R", (-135.0, 32.0, 0))
             cc.pose_joint(speed, "hip_L", (-42.0, 0, 0))
             cc.pose_joint(speed, "hip_R", (-24.0, 0, 0))
             cc.set_canonical_face(speed, "hollowShock" if f < 246 else "terror")
         else:
-            # IMPACT ON FRIDGE DOOR (f=274..306) + big foam splats appear cleanly aligned with Speed!
+            # IMPACT ON FRIDGE DOOR (f=274..306) + big foam splats ride smoothly with Speed's slump!
             set_tree_visible(S["splat_root"], True)
             imp_t = clamp01((f - 274) / 32.0)
             slump_z = lerp(0.08, -0.06, ease_out(imp_t))
+            S["splat_root"].location = Vector((0.0, 0.0, slump_z + 0.06))
             speed["world"].location = Vector((0.0, 1.44, slump_z))
             speed["world"].rotation_euler = Euler((0, 0, 0), "XYZ")
             cc.pose_joint(speed, "lean", (-8.0, 0, 0))
@@ -1005,19 +1024,20 @@ def apply_frame(S: dict, f: int):
         for m in S["speed_hair"]:
             m.height = 0.18
 
-        # Wider kinetic side-3/4 tracking camera so BOTH Mega Mug erupting AND Speed flying into fridge fit cleanly!
+        # Wider kinetic side-3/4 tracking camera so BOTH Mega Mug erupting AND Speed's FULL head/body flying fit cleanly!
         cam_t = smoothstep((f - 229) / 60.0)
-        c_loc = lerp_vec((-2.32, 0.35, 1.24), (-1.72, 0.55, 1.18), cam_t)
-        c_tgt = lerp_vec((0.0, 0.45, 1.18), (0.0, 1.38, 1.14), cam_t)
+        c_loc = lerp_vec((-2.68, 0.85, 1.24), (-1.92, 0.68, 1.18), cam_t)
+        c_tgt = lerp_vec((0.0, 0.62, 1.14), (0.0, 1.38, 1.14), cam_t)
         sh_blast = 0.040 * math.exp(-(f - 231) / 8.0) if f >= 231 else 0.0
         sh_wall = 0.034 * math.exp(-(f - 274) / 6.0) if f >= 274 else 0.0
-        aim_camera(cam, c_loc, c_tgt, lens=26.0, dof_fstop=3.5, roll_deg=-5.0 * (1.0 - cam_t), shake_amp=sh_blast + sh_wall, f=f)
+        aim_camera(cam, c_loc, c_tgt, lens=23.0, dof_fstop=3.6, roll_deg=-4.5 * (1.0 - cam_t), shake_amp=sh_blast + sh_wall, f=f)
 
     # ------------------------------------------------------------------
     # S7 (307..378): HELD 2.40s FINAL REACTION CLOSE-UP ON FOAM-COVERED SPEED!
     # ------------------------------------------------------------------
     else:
         set_tree_visible(S["splat_root"], True)
+        S["splat_root"].location = Vector((0.0, 0.0, 0.0))
         t7 = clamp01((f - 307) / 71.0)
 
         speed["world"].location = Vector((0.0, 1.44, -0.06))
